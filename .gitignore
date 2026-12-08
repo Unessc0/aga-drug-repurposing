@@ -1,0 +1,12 @@
+# raw public data: re-download with scripts/01_download.py
+data/raw/
+data/processed/
+# environments
+.venv/
+renv/library/
+renv/staging/
+renv/local/
+.Rhistory
+.RData
+__pycache__/
+*.pyc
