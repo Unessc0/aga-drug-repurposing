@@ -13,7 +13,8 @@ dir.create("data/processed", recursive = TRUE, showWarnings = FALSE)
 raw <- "data/raw/GSE36169"
 
 # ---- sample sheet from GEO metadata (not from file names) ----
-gse <- getGEO(filename = file.path(raw, "GSE36169_series_matrix.txt.gz"), getGPL = FALSE)
+gse <- getGEO(filename = file.path(raw, "GSE36169_series_matrix.txt.gz"), getGPL = FALSE,
+              returnType = "ExpressionSet")
 pd <- pData(gse)
 samples <- data.frame(
   gsm     = pd$geo_accession,
@@ -28,7 +29,7 @@ cels <- list.files(file.path(raw, "raw_files"), pattern = "\\.CEL\\.gz$", full.n
 names(cels) <- sub("_.*", "", basename(cels))
 stopifnot(setequal(names(cels), samples$gsm))
 # cross-check: file names say the same status as the GEO metadata
-stopifnot(all(grepl(samples$status, basename(cels[samples$gsm]))))
+stopifnot(all(mapply(grepl, samples$status, basename(cels[samples$gsm]))))
 
 # ---- RMA: background correction + quantile normalisation + probe-set summary (log2) ----
 ab <- ReadAffy(filenames = cels[samples$gsm], sampleNames = samples$gsm)
