@@ -1,0 +1,4 @@
+dataset,status_share,status_null_expectation,person_share,person_null_expectation
+GSE36169,0.158,0.111,0.688,0.444
+GSE90594,0.099,0.037,,
+GSE78722,0.039,0.059,0.646,0.294
