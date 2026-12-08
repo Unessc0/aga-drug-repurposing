@@ -1,0 +1,10 @@
+signature_set,gwas_set,n_signature,n_gwas,n_background,overlap,expected_overlap,fold_enrichment,odds_ratio,fisher_p,length_matched_null_mean,length_matched_perm_p,fisher_fdr_bh,perm_fdr_bh,primary
+consensus_signature,nearest,1132,321,9508,65,38.22,1.701,1.932,9.195e-06,40.93,9.999e-05,8.275e-05,0.0008999,True
+consensus_signature,skin_eqtl,1132,193,9508,25,22.98,1.088,1.103,0.3573,23.24,0.3771,0.4168,0.4848,False
+consensus_signature,nearest_or_skin_eqtl,1132,427,9508,75,50.84,1.475,1.617,0.0002899,53.41,0.0012,0.001304,0.005399,False
+robust_both_datasets,nearest,89,321,9508,5,3.005,1.664,1.715,0.1818,3.396,0.2539,0.3272,0.4173,False
+robust_both_datasets,skin_eqtl,89,193,9508,1,1.807,0.5535,0.5461,0.8402,1.868,0.85,0.8402,0.85,False
+robust_both_datasets,nearest_or_skin_eqtl,89,427,9508,5,3.997,1.251,1.269,0.3705,4.382,0.4486,0.4168,0.5046,False
+clue_lists_300,nearest,300,321,9508,21,10.13,2.073,2.235,0.001244,11.37,0.005999,0.003733,0.018,False
+clue_lists_300,skin_eqtl,300,193,9508,8,6.09,1.314,1.336,0.265,6.191,0.2782,0.3975,0.4173,False
+clue_lists_300,nearest_or_skin_eqtl,300,427,9508,23,13.47,1.707,1.809,0.008529,14.61,0.0192,0.01919,0.0432,False

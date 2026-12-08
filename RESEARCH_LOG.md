@@ -194,3 +194,103 @@ The GSE36169 code was moved into `scripts/R/gse36169_de.R` so 02 and 06 share it
   **LEF1** (the only Wnt gene that passed the phase-1 sanity check; kept in only 2/5 reruns → treat it as weak),
   KRT5, KRT17, IVL, MYCN. Details: `results/loo/dropped_without_S1.csv`, per-gene `results/loo/list_stability.csv`.
 - Decision: keep the original lists. Suggest Track A in phase 3 also runs the query with the 103/110 always-kept genes as a check.
+
+## 2026-12-07 — Phase 2: GWAS data
+
+Background for non-biologists: a GWAS scans the genome for DNA variants (SNPs) that are more common in
+balding men. A hit marks a region ("locus"), not a gene; the gene responsible is usually guessed as the
+nearest gene, or as a gene whose expression that SNP changes (an "eQTL").
+
+- Source: GWAS Catalog REST API v2 (the legacy API is retired). Studies taken: every study under
+  EFO_0007825 "balding measurement" and MONDO_0005339 "androgenetic alopecia", plus Hagenaars 2017 (GCST006661, PMID 28196072),
+  which the Catalog files under the broad trait "alopecia" (that trait also contains alopecia areata, an autoimmune
+  disease, so it was not taken whole). Dropped: CNV, structural-variant and gene-based-test studies (not SNP hits).
+- Main contributors at p<5e-8: Yap 2018 (GCST007020, 205k men, 620 hits), GCST007038 (PMID 30595370, UKB balding type 1, 336),
+  Hagenaars 2017 (323), Heilmann-Heimbach 2017 (GCST007815, 63), Pirastu 2017 (GCST005116, 58), GCST003983 (43), and a few small older studies.
+  Total 1,462 genome-wide significant associations, 1,217 unique SNPs.
+  The newer UKB hair-pattern studies (GCST9004361x, GCST9007894x) have 0–3 associations listed in the Catalog
+  (summary statistics only), so in practice the loci come from 2017–2019 studies.
+- Gene annotation: GENCODE release 46 (GRCh38), basic set; Ensembl→Entrez via GENCODE's EntrezGene table.
+- eQTLs: GTEx v10 significant single-tissue eQTLs (GTEx portal API), per SNP; skin tissues used:
+  Skin_Sun_Exposed_Lower_leg, Skin_Not_Sun_Exposed_Suprapubic. GTEx has no scalp tissue.
+
+### Phase 2 analysis plan (fixed before looking at any overlap)
+
+- SNPs: p<5e-8, with an rsID and a GRCh38 position in the Catalog. Loci = SNPs merged when <500 kb apart (descriptive).
+- Nearest gene: for every SNP, the protein-coding gene whose gene body is closest (0 if the SNP is inside it; ties keep all).
+- Skin eQTL gene: any gene with a significant GTEx v10 eQTL for that SNP in either skin tissue.
+  Caveat: the reported lead SNP being an eQTL is weaker evidence than formal colocalization.
+- Gene sets: N = nearest genes, E = skin eQTL genes, N∪E.
+- Background: genes measured in both expression datasets (the 9,617 consensus genes) that map to a GENCODE gene.
+  This already restricts to genes expressed in scalp, so "GWAS genes tend to be skin genes" cannot drive the result.
+- Signature sets: (1) consensus signature: FDR<0.05 and same direction (1,140 genes); (2) robust genes: FDR<0.05 in
+  GSE36169 and in GSE90594 separately, same direction; (3) the two CLUE lists combined (300 genes).
+- **Primary test: set (1) vs N**, one-sided Fisher's exact test. The other 8 combinations are secondary; BH across all 9.
+- Gene-length control: long genes are more often "nearest" to a random SNP. Permutation test (10,000 draws) of random
+  background sets matched to the signature set on gene-length deciles; empirical p = share of draws with overlap ≥ observed.
+
+## 2026-12-07 — Phase 2 results: GWAS genes vs balding signature
+
+### SNPs → loci → genes (`scripts/09_gwas_genes.py`, `results/gwas/`)
+
+- 1,211 genome-wide significant SNPs (6 association rows skipped: no rsID/position or multi-SNP records) in
+  **381 loci** (SNPs merged when <500 kb apart). Median SNP-to-nearest-gene distance 13.7 kb; 42 % of SNPs lie inside a gene.
+- Nearest protein-coding genes: **523**. Our nearest gene is among the Catalog's own mapped genes for 63 % of SNPs
+  (the Catalog also counts non-coding genes and lists both neighbours for SNPs between genes).
+- GTEx v10: 1,170/1,211 SNPs are in GTEx; **316 are significant eQTLs in skin**, pointing to **346 genes**.
+  122 genes are both nearest gene and skin-eQTL gene. Total GWAS genes: **747**.
+- Positive control: **AR** (androgen receptor) is the top GWAS gene (best p ≈ 1e-320, 14 SNPs), with EDA2R at the same X-chromosome locus. ✔
+
+### Enrichment (`scripts/10_gwas_enrichment.py`, `results/gwas/enrichment.csv`)
+
+Background: 9,508 protein-coding genes measured in both expression datasets. (Clarification of the plan: background
+restricted to *protein-coding* genes because the nearest-gene set is protein-coding by construction.)
+Gene length check: GWAS nearest genes are long (median 90 kb vs 33 kb background); signature sets are not (34–35 kb).
+So the length-matched permutation matters for the GWAS side, and it gives the same answer as Fisher.
+
+| Signature set | GWAS set | Overlap | Expected | Fold | Fisher p | Length-matched perm. p | BH FDR (Fisher) |
+|---|---|---|---|---|---|---|---|
+| **consensus (1,132)** | **nearest (321)** | **65** | **38.2** | **1.70** | **9e-6** | **<1e-4** (0/10,000) | **1e-4** ← primary |
+| consensus | skin eQTL (193) | 25 | 23.0 | 1.09 | 0.36 | 0.38 | 0.42 |
+| consensus | either (427) | 75 | 50.8 | 1.48 | 3e-4 | 0.0012 | 0.0013 |
+| robust (89) | nearest | 5 | 3.0 | 1.66 | 0.18 | 0.25 | 0.33 |
+| robust | skin eQTL | 1 | 1.8 | 0.55 | 0.84 | 0.85 | 0.84 |
+| robust | either | 5 | 4.0 | 1.25 | 0.37 | 0.45 | 0.42 |
+| CLUE lists (300) | nearest | 21 | 10.1 | 2.07 | 0.0012 | 0.006 | 0.004 |
+| CLUE lists | skin eQTL | 8 | 6.1 | 1.31 | 0.27 | 0.28 | 0.40 |
+| CLUE lists | either | 23 | 13.5 | 1.71 | 0.0085 | 0.019 | 0.019 |
+
+- **Primary test positive**: signature genes are 1.7× more often nearest-to-a-baldness-SNP than other scalp-expressed
+  genes, and this survives gene-length matching. The 65 overlapping genes come from 64 different loci, so a few
+  gene-dense loci don't drive it.
+- **Skin-eQTL genes show no enrichment.** Possible reasons: GTEx skin is leg/abdomen skin, not scalp, and has no hair
+  follicles in the growth phase; and a lead SNP being an eQTL is weak evidence (no colocalization was done).
+- **Robust genes (89)**: 5 overlaps vs 3 expected, not significant; the set is too small to tell either way.
+
+### Overlap genes (`results/gwas/overlap_genes.csv`: 75 genes, 40 up / 35 down in balding)
+
+Examples, grouped (direction in balding scalp):
+- Hair-follicle structure/identity, down: KRT32, TCHH (hair-shaft proteins), LHX2 (follicle stem-cell regulator), EDN2, EHD3.
+- **Wnt pathway** (the main hair-growth signal): CTNNB1 ↓, FZD7 ↓, TLE1 ↓, and the Wnt *inhibitor* DKK2 ↑ — all point the
+  same way, toward less Wnt signalling. Also BMP2 ↓, TGFB2 ↓, JAG1 ↓ (Notch).
+- Dermal/mesenchymal transcription factors, up: TWIST1, PRRX1.
+- Pigmentation genes: IRF4 ↑, ASIP ↑ (baldness GWAS share some loci with hair-colour genes).
+- **AR ↑**, weak: logFC +0.19, consensus FDR 0.03, but not significant in either dataset alone.
+- Robust (both datasets) and GWAS: **EHD3, LHX2, EDN2, PREP, TWIST1**.
+
+### How much this proves (caveats)
+
+- The enrichment says the expression signature and the genetics **point at the same biology**. It does not show
+  that these genes cause balding, or that changing their expression would reverse it. A shared confound is likely:
+  bald scalp loses hair-follicle cells, so follicle genes drop in expression; and baldness GWAS hits sit near
+  follicle-development genes. Both would then highlight follicle genes without one explaining the other.
+- Nearest gene is a crude guess; for many loci the real target gene is a different one.
+- The loci come from overlapping UK Biobank analyses (Hagenaars, Yap, Kichaev all use UKB), so they are not independent
+  replications of each other; using genes (deduplicated) rather than association rows avoids double counting.
+
+### Track B input
+
+`results/robust_genes.csv`: 89 genes significant (FDR<0.05) in both datasets, same direction (31 up, 58 down in balding),
+plus `results/gwas/gwas_genes.csv` (747 GWAS genes).
+
+### Phase 2 status: done. Phase 3 not started (waiting for go-ahead). `claude.md` updated with Track A / Track B.

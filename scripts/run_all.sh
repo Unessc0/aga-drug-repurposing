@@ -14,3 +14,9 @@ unset SSLKEYLOGFILE   # if set, it crashes Python's OpenSSL on Windows
 "$RSCRIPT" scripts/03_de_agilent.R     # Agilent datasets, limma
 "$PY" scripts/04_signature.py          # consensus signature + CLUE lists
 "$PY" scripts/05_sanity_checks.py      # PCA + known genes
+"$RSCRIPT" scripts/06_loo_GSE36169.R   # leave-one-man-out reruns of GSE36169
+"$PY" scripts/07_loo_signature.py      # list stability (Jaccard)
+# phase 2
+"$PY" scripts/08_gwas_download.py      # GWAS Catalog, GENCODE, GTEx eQTLs -> data/raw/ (cached)
+"$PY" scripts/09_gwas_genes.py         # SNPs -> loci -> nearest / skin-eQTL genes
+"$PY" scripts/10_gwas_enrichment.py    # overlap with signature + enrichment tests
