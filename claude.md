@@ -6,13 +6,15 @@ androgenetic alopecia (pattern baldness), using only public data.
 I'm a software developer, not a biologist: explain biology briefly when it matters.
 
 ## Pipeline (current phase in bold)
-1. **Build the balding signature: genes up/down in balding vs haired scalp**
-2. Cross-check against baldness GWAS genes (UK Biobank, Hagenaars 2017)
-3. Query LINCS/CMap for drugs that reverse the signature
+1. Build the balding signature: genes up/down in balding vs haired scalp — done
+2. Cross-check against baldness GWAS genes (UK Biobank, Hagenaars 2017 and newer) — done
+3. **Find candidate drugs, two tracks (A: LINCS/CLUE, B: target-based) — not started, needs go-ahead**
 4. Validate (minoxidil/finasteride-like hits should rank well), check PubMed/ClinicalTrials.gov
 5. Write up (GitHub + bioRxiv preprint)
 
-## Phase 1 tasks
+Results and decisions so far: `RESEARCH_LOG.md`.
+
+## Phase 1 tasks (done)
 - Download GEO dataset GSE36169 (Garza et al. 2012, Sci Transl Med: balding vs
   haired scalp from the same men). First confirm the dataset really is that study,
   and record the platform, sample count and pairing.
@@ -25,6 +27,33 @@ I'm a software developer, not a biologist: explain biology briefly when it matte
   (this is the input format LINCS/CLUE expects).
 - Sanity checks: a PCA plot (do samples split by balding status or by person?),
   and do known genes (PTGDS for PGD2, AR, Wnt pathway genes) move in the expected direction?
+- Leave-one-man-out on GSE36169: Jaccard of each top-150 list vs the original,
+  flag genes that drop out without Subject 1.
+
+## Phase 2 tasks (done)
+- Published AGA GWAS loci (Hagenaars 2017 and newer, GWAS Catalog). Map loci to genes:
+  nearest gene + skin eQTL evidence (GTEx).
+- Report which signature genes overlap, with an enrichment test vs background genes.
+
+## Phase 3 tasks: two tracks
+Track A — signature reversal (LINCS/CLUE):
+- Query CLUE with `results/top150_up.txt` / `results/top150_down.txt`.
+- Report how many signature genes are in CLUE's scored gene space (the L1000 "BING" genes),
+  for the full consensus signature and for the lists.
+
+Track B — target-based lookup:
+- Inputs: the robust genes (FDR<0.05 in both datasets, same direction: `results/robust_genes.csv`)
+  plus the GWAS genes (`results/gwas/gwas_genes.csv`).
+- Look up approved drugs that act on them in Open Targets, DGIdb and ChEMBL.
+- Match the drug's action to the gene's direction: genes up in balding need inhibitors/antagonists,
+  genes down in balding need activators/agonists. GWAS alone gives no direction; say so.
+
+## Environment notes
+- R 4.6.2 is installed per-user and not on PATH:
+  `C:\Users\cernu\AppData\Local\Programs\R\R-4.6.2\bin\Rscript.exe`. Python: `.venv`.
+- This shell sets `SSLKEYLOGFILE`, which crashes Python's HTTPS on Windows: unset it before running Python.
+  `uv pip` needs `--system-certs`.
+- Full rerun: `RSCRIPT=<path above> bash scripts/run_all.sh`.
 
 ## Rules
 - Never invent or estimate results. If a download or step fails, say so.
@@ -35,4 +64,4 @@ I'm a software developer, not a biologist: explain biology briefly when it matte
 - Sample sizes are small: report effect sizes and FDR, and flag weak findings
   instead of overselling them.
 - Use git and commit after each working step.
-- Stop and summarize at the end of the phase. Don't start phase 2 unasked.
+- Stop and summarize at the end of each phase. Don't start the next phase unasked.
