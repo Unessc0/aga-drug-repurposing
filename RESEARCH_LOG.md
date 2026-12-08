@@ -166,4 +166,31 @@ datasets keeps only 62/150 up and 45/150 down genes, so **the lists depend on wh
 
 `bash scripts/run_all.sh` reruns everything from raw data; a full rerun gave byte-identical result files.
 
-### Phase 1 status: done. Phase 2 not started (waiting for go-ahead).
+### Phase 1 status: done.
+
+## 2026-12-07 — Robustness: leave-one-man-out on GSE36169 (requested before phase 2)
+
+Method: the whole GSE36169 analysis (RMA, expression filter with ≥4 arrays, paired limma) was rerun 5 times, each
+time without one man's two arrays (`scripts/06_loo_GSE36169.R`). Each rerun was combined with the unchanged
+GSE90594 exactly as in `04_signature.py`, and new top-150 lists were built (`scripts/07_loo_signature.py`).
+The GSE36169 code was moved into `scripts/R/gse36169_de.R` so 02 and 06 share it; 02's outputs are byte-identical after the move.
+
+| Man left out | GSE36169 genes FDR<0.05 | Up list Jaccard vs original | Down list Jaccard | Lost genes that are still significant (up / down) |
+|---|---|---|---|---|
+| S1 | 423 | 0.685 | 0.657 | 28/28, 31/31 |
+| S2 | 204 | 0.754 | 0.807 | 20/21, 16/16 |
+| S3 | 165 | 0.744 | 0.807 | 20/22, 15/16 |
+| S4 | 144 | 0.829 | 0.875 | 12/14, 10/10 |
+| S5 | 197 | 0.807 | 0.714 | 15/16, 24/25 |
+
+(Full data: 325 genes at FDR<0.05.)
+
+- Lists are moderately stable: **103/150 up and 110/150 down genes survive all 5 reruns**; 17 up and 18 down
+  survive ≤2. Unstable genes sit mostly at the bottom of the lists (rank >120); exceptions RUNX3 (rank 47) and ADCY7 (rank 61).
+- **Subject 1**: removing him changes the lists most, but *raises* the number of significant GSE36169 genes
+  (325 → 423), so his bald-vs-haired difference is noisier than the others', not the source of the signal.
+  All 59 list genes that drop out without S1 are still significant; they only slip below rank 150.
+  Dropped up genes include immune genes (HLA-C, HLA-DQA1, CD14, IFITM2/3, IL10RB); dropped down genes include
+  **LEF1** (the only Wnt gene that passed the phase-1 sanity check; kept in only 2/5 reruns → treat it as weak),
+  KRT5, KRT17, IVL, MYCN. Details: `results/loo/dropped_without_S1.csv`, per-gene `results/loo/list_stability.csv`.
+- Decision: keep the original lists. Suggest Track A in phase 3 also runs the query with the 103/110 always-kept genes as a check.

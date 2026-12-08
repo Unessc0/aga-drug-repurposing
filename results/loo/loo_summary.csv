@@ -1,0 +1,6 @@
+left_out,GSE36169_fdr05_genes,consensus_eligible_genes,up_n,up_jaccard,up_retained,up_lost_but_still_eligible,down_n,down_jaccard,down_retained,down_lost_but_still_eligible
+S1,423,1166,150,0.685,122,28,150,0.657,119,31
+S2,204,972,150,0.754,129,20,150,0.807,134,16
+S3,165,901,150,0.744,128,20,150,0.807,134,15
+S4,144,798,150,0.829,136,12,150,0.875,140,10
+S5,197,941,150,0.807,134,15,150,0.714,125,24
