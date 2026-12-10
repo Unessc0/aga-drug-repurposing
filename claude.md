@@ -8,8 +8,8 @@ I'm a software developer, not a biologist: explain biology briefly when it matte
 ## Pipeline (current phase in bold)
 1. Build the balding signature: genes up/down in balding vs haired scalp — done
 2. Cross-check against baldness GWAS genes (UK Biobank, Hagenaars 2017 and newer) — done
-3. **Find candidate drugs, two tracks (A: LINCS/CLUE, B: target-based) — not started, needs go-ahead**
-4. Validate (minoxidil/finasteride-like hits should rank well), check PubMed/ClinicalTrials.gov
+3. Find candidate drugs, two tracks (A: LINCS/CLUE, B: target-based) — done
+4. **Validate (minoxidil/finasteride-like hits should rank well), check PubMed/ClinicalTrials.gov — not started, needs go-ahead**
 5. Write up (GitHub + bioRxiv preprint)
 
 Results and decisions so far: `RESEARCH_LOG.md`.
