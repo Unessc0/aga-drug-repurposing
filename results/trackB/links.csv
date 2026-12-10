@@ -1,0 +1,741 @@
+entrez,drug,action_class,curated,sources,n_sources,actions_raw,mechanism,dgidb_sources,target_types,symbol,tier,direction,wanted_action,usable,consensus_z,drug_name,max_phase,withdrawn,approved,direction_check,group_target_only
+367,CHEMBL230156,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,(2-NITROVINYL)BENZENE,0,False,False,unclear,False
+367,CHEMBL63560,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,(R)-BICALUTAMIDE,0,False,False,unclear,False
+367,CHEMBL172,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,"(S,R)-MEFLOQUINE",0,False,False,unclear,False
+367,CHEMBL1381098,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,1-NAPHTHYLISOTHIOCYANATE,0,False,False,unclear,False
+367,CHEMBL273386,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,"2,4-DINITROPHENOL",2,False,False,unclear,False
+367,CHEMBL311469,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,2-ACETYLAMINOFLUORENE,0,False,False,unclear,False
+367,CHEMBL70141,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,2-MERCAPTOBENZIMIDAZOLE,0,False,False,unclear,False
+367,CHEMBL291338,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,"3,3',4',5-TETRACHLOROSALICYLANILIDE",4,True,False,unclear,False
+367,CHEMBL31929,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,4'-DEMETHYLEPIPODOPHYLLOTOXIN,0,False,False,unclear,False
+367,CHEMBL1142,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,4-AMINOPHENOL,0,False,False,unclear,False
+367,CHEMBL575867,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,4-CHLOROMERCURIBENZOIC ACID,0,False,False,unclear,False
+367,CHEMBL14282,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,4-NITROANILINE,0,False,False,unclear,False
+367,CHEMBL3215298,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ABAMECTIN,3,False,False,unclear,False
+367,CHEMBL254328,inhibit,True,ChEMBL;OpenTargets,2,ANTAGONIST,Androgen Receptor antagonist,,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,ABIRATERONE,4,False,True,match,False
+367,CHEMBL271227,inhibit,False,DGIdb,1,inhibitor,,CGI;CIViC;ChEMBL,,AR,1,up_in_balding,inhibit,True,2.952,ABIRATERONE ACETATE,4,False,True,match,False
+367,CHEMBL1517425,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ACETOCHLOR,0,False,False,unclear,False
+367,CHEMBL2105918,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,AFLOQUALONE,2,False,False,unclear,False
+367,CHEMBL1414154,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ALACHLOR,0,False,False,unclear,False
+367,CHEMBL578063,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ALAZANINE,2,False,False,unclear,False
+367,CHEMBL94081,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ALCLOFENAC,4,True,False,unclear,False
+367,CHEMBL1200989,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ALCLOMETASONE DIPROPIONATE,4,False,True,unclear,False
+367,CHEMBL1195210,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ALEXIDINE,2,False,False,unclear,False
+367,CHEMBL593429,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ALLANTOIN,2,False,False,unclear,False
+367,CHEMBL504381,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ALLISAN,0,False,False,unclear,False
+367,CHEMBL90017,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ALPHA-TERTHIENYL,0,False,False,unclear,False
+367,CHEMBL1315492,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ALTRENOGEST,2,False,False,unclear,False
+367,CHEMBL428690,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ALVOCIDIB,3,False,False,unclear,False
+367,CHEMBL2103762,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,AMBAZONE,2,False,False,unclear,False
+367,CHEMBL633,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,AMIODARONE,4,False,True,unclear,False
+367,CHEMBL1491,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,AMLODIPINE,4,False,True,unclear,False
+367,CHEMBL1079935,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,AMPEROZIDE,2,False,False,unclear,False
+367,CHEMBL1566249,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,AMPIROXICAM,2,False,False,unclear,False
+367,CHEMBL43,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,AMSACRINE,4,False,True,unclear,False
+367,CHEMBL440283,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ANDROSTENEDIOL,-1,False,False,unclear,False
+367,CHEMBL2106613,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ANECORTAVE ACETATE,3,False,False,unclear,False
+367,CHEMBL178862,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ANETHOLTRITHION,-1,False,False,unclear,False
+367,CHEMBL3183409,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,ANTAGONIST;inhibitor,Androgen Receptor antagonist,CGI;CIViC;ChEMBL;Drug Repurposing Hub;GuideToPharmacology;TTD;TdgClinicalTrial,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,APALUTAMIDE,4,False,True,match,False
+367,CHEMBL37676,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,ANTAGONIST;inhibitor,Androgen Receptor antagonist,ChEMBL;Drug Repurposing Hub;TTD;TdgClinicalTrial,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,APC-100,1,False,False,match,False
+367,CHEMBL1255794,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,APLAVIROC,3,False,False,unclear,False
+367,CHEMBL1213033,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,APRINDINE,2,False,False,unclear,False
+367,CHEMBL1867031,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,AZAMETHIPHOS,-1,False,False,unclear,False
+367,CHEMBL515914,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,AZARIBINE,4,True,False,unclear,False
+367,CHEMBL1095699,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,AZASERINE,2,False,False,unclear,False
+367,CHEMBL2346976,unclear,False,ChEMBL;DGIdb;OpenTargets,3,MODULATOR;modulator,Androgen Receptor modulator,ChEMBL;Drug Repurposing Hub;TTD,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,AZD3514,1,False,False,unclear,False
+367,CHEMBL1886341,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,AZINPHOS-ETHYL,0,False,False,unclear,False
+367,CHEMBL230001,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,AZOXYSTROBIN,0,False,False,unclear,False
+367,CHEMBL1872535,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,Allethrin,0,False,False,unclear,False
+367,CHEMBL1482516,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BATILOL,2,False,False,unclear,False
+367,CHEMBL838,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BENAZEPRIL,4,False,True,unclear,False
+367,CHEMBL400599,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BENFLUOREX,4,True,False,unclear,False
+367,CHEMBL2252178,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BENFURACARB,0,False,False,unclear,False
+367,CHEMBL162036,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BENORILATE,4,False,True,unclear,False
+367,CHEMBL1895252,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BENSULIDE,0,False,False,unclear,False
+367,CHEMBL1182210,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BENZETHONIUM,2,False,False,unclear,False
+367,CHEMBL1907001,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BENZODODECINIUM,2,False,False,unclear,False
+367,CHEMBL363614,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BENZOFURAN,0,False,False,unclear,False
+367,CHEMBL90039,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BENZOPHENONE,0,False,False,unclear,False
+367,CHEMBL1170610,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BENZOXIQUINE,2,False,False,unclear,False
+367,CHEMBL295124,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BERBERINE,4,True,False,unclear,False
+367,CHEMBL1697785,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BETAMETHASONE BUTYRATE PROPIONATE,-1,False,False,unclear,False
+367,CHEMBL1200384,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BETAMETHASONE DIPROPIONATE,4,False,True,unclear,False
+367,CHEMBL1201207,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BETAMETHASONE PHOSPHORIC ACID,4,False,True,unclear,False
+367,CHEMBL1497,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BETAMETHASONE VALERATE,4,False,True,unclear,False
+367,CHEMBL409,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,ANTAGONIST;inhibitor,Androgen Receptor antagonist,CGI;CIViC;ChEMBL;DTC;Drug Repurposing Hub;GuideToPharmacology;TEND;TTD;TdgClinicalTrial,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,BICALUTAMIDE,4,False,True,match,False
+367,CHEMBL1872845,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BIFENAZATE,0,False,False,unclear,False
+367,CHEMBL449928,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BIFENOX,0,False,False,unclear,False
+367,CHEMBL1887350,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BIOALLETHRIN S-CYCLOPENTENYL ISOMER,0,False,False,unclear,False
+367,CHEMBL571700,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BIS(DIMETHYLAMINETHIOCARBONYL)MONOSULFIDE,0,False,False,unclear,False
+367,CHEMBL121516,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BIS(PIPERIDINYLTHIOCARBONYL)DISULFIDE,0,False,False,unclear,False
+367,CHEMBL290106,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BITHIONOL,4,True,False,unclear,False
+367,CHEMBL2106594,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BROMEBRIC ACID,2,False,False,unclear,False
+367,CHEMBL493,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BROMOCRIPTINE,4,False,True,unclear,False
+367,CHEMBL453905,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BROMOXYNIL,0,False,False,unclear,False
+367,CHEMBL271579,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BROMUCONAZOLE,0,False,False,unclear,False
+367,CHEMBL1394319,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BROQUINALDOL,2,False,False,unclear,False
+367,CHEMBL250172,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BUFOGENIN,2,False,False,unclear,False
+367,CHEMBL1355596,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BUNAMIDINE,2,False,False,unclear,False
+367,CHEMBL3183902,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BUPIRIMATE,0,False,False,unclear,False
+367,CHEMBL511142,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BUPRENORPHINE,4,False,True,unclear,False
+367,CHEMBL1399036,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BUTACHLOR,0,False,False,unclear,False
+367,CHEMBL8514,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BUTACLAMOL,2,False,False,unclear,False
+367,CHEMBL127516,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BUTAMBEN,4,True,False,unclear,False
+367,CHEMBL1570266,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,BUTONATE,2,False,False,unclear,False
+367,CHEMBL2269059,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,Benoxacor,0,False,False,unclear,False
+367,CHEMBL1458880,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CADMIUM DICHLORIDE,0,False,False,unclear,False
+367,CHEMBL113,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CAFFEINE,4,False,True,unclear,False
+367,CHEMBL290578,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CAMBENDAZOLE,2,False,False,unclear,False
+367,CHEMBL1616951,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CANRENOATE,3,False,False,unclear,False
+367,CHEMBL388676,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CAPTAN,0,False,False,unclear,False
+367,CHEMBL46917,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CARBARIL,4,True,False,unclear,False
+367,CHEMBL224214,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CARBONYL CYANIDE M-CHLOROPHENYLHYDRAZONE,0,False,False,unclear,False
+367,CHEMBL2228572,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CARBOSULFAN,0,False,False,unclear,False
+367,CHEMBL474260,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CARUBICIN,2,False,False,unclear,False
+367,CHEMBL1601,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CEFONICID,4,False,True,unclear,False
+367,CHEMBL1477,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CERIVASTATIN,4,True,False,unclear,False
+367,CHEMBL1624075,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CETALKONIUM,2,False,False,unclear,False
+367,CHEMBL1183605,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CETRIMONIUM,2,False,False,unclear,False
+367,CHEMBL305906,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CETYLPYRIDINIUM,3,False,False,unclear,False
+367,CHEMBL1047,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1047,0,False,False,unclear,False
+367,CHEMBL1099140,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1099140,0,False,False,unclear,False
+367,CHEMBL1179998,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1179998,0,False,False,unclear,False
+367,CHEMBL1180003,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1180003,0,False,False,unclear,False
+367,CHEMBL1180004,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1180004,0,False,False,unclear,False
+367,CHEMBL118280,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL118280,0,False,False,unclear,False
+367,CHEMBL1184109,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1184109,0,False,False,unclear,False
+367,CHEMBL1185708,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1185708,0,False,False,unclear,False
+367,CHEMBL1195735,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1195735,0,False,False,unclear,False
+367,CHEMBL1198008,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1198008,0,False,False,unclear,False
+367,CHEMBL1198053,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1198053,0,False,False,unclear,False
+367,CHEMBL1198106,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1198106,0,False,False,unclear,False
+367,CHEMBL1198668,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1198668,0,False,False,unclear,False
+367,CHEMBL1208358,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1208358,0,False,False,unclear,False
+367,CHEMBL1231723,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1231723,0,False,False,unclear,False
+367,CHEMBL1235854,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1235854,0,False,False,unclear,False
+367,CHEMBL1237202,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1237202,0,False,False,unclear,False
+367,CHEMBL135115,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL135115,0,False,False,unclear,False
+367,CHEMBL1436543,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1436543,0,False,False,unclear,False
+367,CHEMBL1474,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1474,0,False,False,unclear,False
+367,CHEMBL1521156,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1521156,0,False,False,unclear,False
+367,CHEMBL168075,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL168075,0,False,False,unclear,False
+367,CHEMBL1738936,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1738936,0,False,False,unclear,False
+367,CHEMBL1738937,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1738937,0,False,False,unclear,False
+367,CHEMBL1784521,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1784521,0,False,False,unclear,False
+367,CHEMBL184450,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL184450,0,False,False,unclear,False
+367,CHEMBL1873684,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1873684,0,False,False,unclear,False
+367,CHEMBL1889399,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1889399,0,False,False,unclear,False
+367,CHEMBL1923999,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1923999,0,False,False,unclear,False
+367,CHEMBL1946013,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1946013,0,False,False,unclear,False
+367,CHEMBL1946014,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1946014,0,False,False,unclear,False
+367,CHEMBL1946449,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL1946449,0,False,False,unclear,False
+367,CHEMBL194881,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL194881,0,False,False,unclear,False
+367,CHEMBL2059711,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL2059711,0,False,False,unclear,False
+367,CHEMBL2164761,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL2164761,0,False,False,unclear,False
+367,CHEMBL224318,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL224318,0,False,False,unclear,False
+367,CHEMBL225563,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL225563,0,False,False,unclear,False
+367,CHEMBL229264,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL229264,0,False,False,unclear,False
+367,CHEMBL259327,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL259327,0,False,False,unclear,False
+367,CHEMBL297304,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL297304,0,False,False,unclear,False
+367,CHEMBL306147,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL306147,0,False,False,unclear,False
+367,CHEMBL329673,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL329673,0,False,False,unclear,False
+367,CHEMBL333177,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL333177,0,False,False,unclear,False
+367,CHEMBL375971,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL375971,0,False,False,unclear,False
+367,CHEMBL423081,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL423081,0,False,False,unclear,False
+367,CHEMBL44011,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL44011,0,False,False,unclear,False
+367,CHEMBL458602,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL458602,0,False,False,unclear,False
+367,CHEMBL480626,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL480626,0,False,False,unclear,False
+367,CHEMBL528316,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL528316,0,False,False,unclear,False
+367,CHEMBL561679,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL561679,0,False,False,unclear,False
+367,CHEMBL577673,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL577673,0,False,False,unclear,False
+367,CHEMBL593366,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL593366,0,False,False,unclear,False
+367,CHEMBL73380,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL73380,0,False,False,unclear,False
+367,CHEMBL76012,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL76012,0,False,False,unclear,False
+367,CHEMBL77675,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL77675,0,False,False,unclear,False
+367,CHEMBL83159,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL83159,0,False,False,unclear,False
+367,CHEMBL84472,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHEMBL84472,0,False,False,unclear,False
+367,CHEMBL144530,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHLORALIN,0,False,False,unclear,False
+367,CHEMBL1506,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHLORAMPHENICOL PALMITATE,0,False,False,unclear,False
+367,CHEMBL192627,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHLORANIL,0,False,False,unclear,False
+367,CHEMBL1275654,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHLORBROMURON,0,False,False,unclear,False
+367,CHEMBL1869551,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHLORFENAPYR,0,False,False,unclear,False
+367,CHEMBL790,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHLORHEXIDINE,4,True,False,unclear,False
+367,CHEMBL1697830,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHLORMADINONE,0,False,False,unclear,False
+367,CHEMBL110691,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHLORMADINONE ACETATE,4,True,False,unclear,False
+367,CHEMBL152649,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHLORMIDAZOLE,2,False,False,unclear,False
+367,CHEMBL539904,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHLOROBENZILATE,0,False,False,unclear,False
+367,CHEMBL1874081,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHLOROPHACINONE,0,False,False,unclear,False
+367,CHEMBL468167,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHLOROTHALONIL,0,False,False,unclear,False
+367,CHEMBL1568699,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHLOROXURON,0,False,False,unclear,False
+367,CHEMBL71,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHLORPROMAZINE,4,False,True,unclear,False
+367,CHEMBL224325,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CHLORQUINALDOL,2,False,False,unclear,False
+367,CHEMBL1413,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CICLOPIROX,4,False,True,unclear,False
+367,CHEMBL1231700,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CITICOLINE,3,False,False,unclear,False
+367,CHEMBL3590187,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,ANTAGONIST;inhibitor,Androgen Receptor antagonist,ChEMBL;Drug Repurposing Hub;GuideToPharmacology;TTD;TdgClinicalTrial,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,CLASCOTERONE,4,False,True,match,False
+367,CHEMBL1201362,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CLOBETASOL,3,False,False,unclear,False
+367,CHEMBL1200975,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CLOCORTOLONE PIVALATE,4,False,True,unclear,False
+367,CHEMBL9484,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CLOFILIUM,2,False,False,unclear,False
+367,CHEMBL1981438,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CLOFLUCARBAN,2,False,False,unclear,False
+367,CHEMBL415,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CLOMIPRAMINE,4,False,True,unclear,False
+367,CHEMBL1328919,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CLOROPHENE,2,False,False,unclear,False
+367,CHEMBL2106571,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CLOSTEBOL,2,False,False,unclear,False
+367,CHEMBL225164,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CLOXYQUIN,2,False,False,unclear,False
+367,CHEMBL251680,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,COUMAPHOS,2,False,False,unclear,False
+367,CHEMBL3545092,activate,True,ChEMBL;DGIdb;OpenTargets,3,AGONIST;agonist,Androgen Receptor agonist,ChEMBL,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,CR 1447,2,False,False,MISMATCH,False
+367,CHEMBL1569545,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CRIDANIMOD,3,False,False,unclear,False
+367,CHEMBL428880,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CROMOLYN,4,False,True,unclear,False
+367,CHEMBL1880767,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CRUFOMATE,2,False,False,unclear,False
+367,CHEMBL521027,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,CYPRODINIL,0,False,False,unclear,False
+367,CHEMBL139835,inhibit,True,ChEMBL;OpenTargets,2,ANTAGONIST,Androgen Receptor antagonist,,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,CYPROTERONE ACETATE,3,False,False,match,False
+367,CHEMBL1863429,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,Cyazofamid,0,False,False,unclear,False
+367,CHEMBL1479,activate,True,ChEMBL;DGIdb;OpenTargets,3,AGONIST;agonist,Androgen Receptor agonist,ChEMBL;DTC;Drug Repurposing Hub,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,DANAZOL,4,False,True,MISMATCH,False
+367,CHEMBL275835,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DARBUFELONE,2,False,False,unclear,False
+367,CHEMBL4297185,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,ANTAGONIST;inhibitor,Androgen Receptor antagonist,CancerCommons;ChEMBL;Drug Repurposing Hub;GuideToPharmacology,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,DAROLUTAMIDE,4,False,True,match,False
+367,CHEMBL1421,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DASATINIB ANHYDROUS,4,False,True,unclear,False
+367,CHEMBL178,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DAUNORUBICIN,4,False,True,unclear,False
+367,CHEMBL1407826,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DAZOMET,0,False,False,unclear,False
+367,CHEMBL333826,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DEQUALINIUM,4,True,False,unclear,False
+367,CHEMBL1200542,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DESOXYCORTICOSTERONE ACETATE,4,False,True,unclear,False
+367,CHEMBL1200592,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DESOXYCORTICOSTERONE PIVALATE,4,False,True,unclear,False
+367,CHEMBL9506,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DEVAZEPIDE,2,False,False,unclear,False
+367,CHEMBL1697788,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DEXAMETHASONE DIPROPIONATE,-1,False,False,unclear,False
+367,CHEMBL1378167,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DEXAMETHASONE VALARATE,0,False,False,unclear,False
+367,CHEMBL2110662,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DEXBUDESONIDE,2,False,False,unclear,False
+367,CHEMBL371523,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DIBENZOYLMETHANE,-1,False,False,unclear,False
+367,CHEMBL1088184,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DIBUTYLDICHLOROSTANNANE,0,False,False,unclear,False
+367,CHEMBL1269177,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DICHLOFLUANID,0,False,False,unclear,False
+367,CHEMBL1076891,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DICHLORODIMETHYLSTANNANE,0,False,False,unclear,False
+367,CHEMBL33845,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DICHLOROPHEN,2,False,False,unclear,False
+367,CHEMBL205061,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DICHLOROTRIPHENYLBISMUTHANE,0,False,False,unclear,False
+367,CHEMBL2104302,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DICHLOROXYLENOL,2,False,False,unclear,False
+367,CHEMBL167911,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DICHLORVOS,2,False,False,unclear,False
+367,CHEMBL228511,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DICOFOL,0,False,False,unclear,False
+367,CHEMBL162598,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DICYCLOHEXYLCARBODIIMIDE,0,False,False,unclear,False
+367,CHEMBL1182247,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DIDECYLDIMETHYLAMMONIUM,-1,False,False,unclear,False
+367,CHEMBL1873703,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DIELDRIN,2,False,False,unclear,False
+367,CHEMBL684,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DIETHYLCARBAMAZINE,4,False,True,unclear,False
+367,CHEMBL466426,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DIFENOCONAZOLE,0,False,False,unclear,False
+367,CHEMBL6259,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DIFLOXACIN,2,False,False,unclear,False
+367,CHEMBL2358130,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DIFLUCORTOLONE 21-VALERATE,0,False,False,unclear,False
+367,CHEMBL601773,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DIHYDROERGOCRISTINE,-1,False,False,unclear,False
+367,CHEMBL1565335,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DIMETHENAMID,0,False,False,unclear,False
+367,CHEMBL127643,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DIMETHISOQUIN,2,False,False,unclear,False
+367,CHEMBL3138617,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DIMETHOMORPH,0,False,False,unclear,False
+367,CHEMBL1135,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DIMETHYLAMINOETHANOL,2,False,False,unclear,False
+367,CHEMBL128748,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,DEGRADER;cleavage,Androgen Receptor degrader,ChEMBL,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,DIMETHYLCURCUMIN,2,False,False,match,False
+367,CHEMBL1351761,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DINALINE,-1,False,False,unclear,False
+367,CHEMBL1223066,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DINITRAMINE,0,False,False,unclear,False
+367,CHEMBL419564,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DINITRO CRESOL,0,False,False,unclear,False
+367,CHEMBL1892987,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DINOSEB,0,False,False,unclear,False
+367,CHEMBL1994620,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DINOTERB,0,False,False,unclear,False
+367,CHEMBL1201294,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DIPHENOXYLATE,4,False,True,unclear,False
+367,CHEMBL549473,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DIPYRITHIONE,2,False,False,unclear,False
+367,CHEMBL2228641,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DITHIANON,0,False,False,unclear,False
+367,CHEMBL1185568,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DITHIAZANINE,4,True,False,unclear,False
+367,CHEMBL582932,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DITHIODIMORPHOLINE,0,False,False,unclear,False
+367,CHEMBL961,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DITIOCARB,2,False,False,unclear,False
+367,CHEMBL304818,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DOCEBENONE,2,False,False,unclear,False
+367,CHEMBL1477036,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DOCUSATE,4,False,True,unclear,False
+367,CHEMBL16121,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DODECYL GALLATE,0,False,False,unclear,False
+367,CHEMBL74474,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DODINE,0,False,False,unclear,False
+367,CHEMBL1187011,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DOMIPHEN,2,False,False,unclear,False
+367,CHEMBL1582,activate,False,DGIdb,1,agonist,,ChEMBL;GuideToPharmacology;TEND;TTD;TdgClinicalTrial,,AR,1,up_in_balding,inhibit,True,2.952,DROMOSTANOLONE,-1,False,False,MISMATCH,False
+367,CHEMBL1201048,activate,True,ChEMBL,1,AGONIST,Androgen Receptor agonist,,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,DROMOSTANOLONE PROPIONATE,4,False,True,MISMATCH,False
+367,CHEMBL1175,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DULOXETINE,4,False,True,unclear,False
+367,CHEMBL1201217,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,DYCLONINE,4,False,True,unclear,False
+367,CHEMBL318782,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,Dichlon,0,False,False,unclear,False
+367,CHEMBL242080,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,E319,0,False,False,unclear,False
+367,CHEMBL808,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ECONAZOLE,4,False,True,unclear,False
+367,CHEMBL57895,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,EFAROXAN,2,False,False,unclear,False
+367,CHEMBL50588,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,EMETINE,4,True,False,unclear,False
+367,CHEMBL289277,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,EMODIN,0,False,False,unclear,False
+367,CHEMBL194399,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ENDOSULFAN,0,False,False,unclear,False
+367,CHEMBL2272380,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ENDOSULFAN SULFATE,0,False,False,unclear,False
+367,CHEMBL356918,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ENILCONAZOLE,2,False,False,unclear,False
+367,CHEMBL1738889,unclear,False,ChEMBL;DGIdb;OpenTargets,3,MODULATOR;modulator,Androgen Receptor modulator,ChEMBL;DTC;Drug Repurposing Hub,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,ENOBOSARM,3,False,False,unclear,False
+367,CHEMBL1082407,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,ANTAGONIST;inhibitor,Androgen Receptor antagonist,CGI;CIViC;CancerCommons;ChEMBL;DTC;Drug Repurposing Hub;GuideToPharmacology;TTD;TdgClinicalTrial,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,ENZALUTAMIDE,4,False,True,match,False
+367,CHEMBL196228,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,EPITESTOSTERONE,0,False,False,unclear,False
+367,CHEMBL2106161,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,EPITIOSTANOL,2,False,False,unclear,False
+367,CHEMBL482581,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ESCULIN,0,False,False,unclear,False
+367,CHEMBL282575,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ESTRADIOL BENZOATE,2,False,False,unclear,False
+367,CHEMBL1697791,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ESTRADIOL DIPROPIONATE,-1,False,False,unclear,False
+367,CHEMBL1697792,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ESTRADIOL ENANTHATE,-1,False,False,unclear,False
+367,CHEMBL1642763,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ESTRADIOL PHOSPHATE,0,False,False,unclear,False
+367,CHEMBL2356687,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ESTRADIOL PROPIONATE,0,False,False,unclear,False
+367,CHEMBL1756,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ESTRAMUSTINE PHOSPHATE,4,False,True,unclear,False
+367,CHEMBL241694,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ETHISTERONE,3,False,False,unclear,False
+367,CHEMBL2133153,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ETHOFUMESATE,0,False,False,unclear,False
+367,CHEMBL1200623,activate,True,ChEMBL;DGIdb;OpenTargets,3,AGONIST;agonist,Androgen Receptor agonist,ChEMBL;DTC;GuideToPharmacology;TTD,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,ETHYLESTRENOL,4,False,True,MISMATCH,False
+367,CHEMBL1889451,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ETOCRYLENE,2,False,False,unclear,False
+367,CHEMBL1405973,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,EXALAMIDE,2,False,False,unclear,False
+367,CHEMBL329522,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,EXIFONE,4,True,False,unclear,False
+367,CHEMBL2110610,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FANDOSENTAN,2,False,False,unclear,False
+367,CHEMBL1993793,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FANETIZOLE,2,False,False,unclear,False
+367,CHEMBL1080983,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FEBANTEL,2,False,False,unclear,False
+367,CHEMBL1232792,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FENAMIDONE,0,False,False,unclear,False
+367,CHEMBL28971,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FENARIMOL,0,False,False,unclear,False
+367,CHEMBL1879687,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FENBUCONAZOLE,0,False,False,unclear,False
+367,CHEMBL2229892,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FENCHLORAZOL-ETHYL,0,False,False,unclear,False
+367,CHEMBL254832,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FENDILINE,2,False,False,unclear,False
+367,CHEMBL1688541,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FENHEXAMID,0,False,False,unclear,False
+367,CHEMBL1512949,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FENOVERINE,3,False,False,unclear,False
+367,CHEMBL365100,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FENPYROXYMATE,0,False,False,unclear,False
+367,CHEMBL473535,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FENTICLOR,2,False,False,unclear,False
+367,CHEMBL1452696,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FEPRAZONE,4,True,False,unclear,False
+367,CHEMBL460100,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FERBAM,0,False,False,unclear,False
+367,CHEMBL1256183,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FIDUXOSIN,2,False,False,unclear,False
+367,CHEMBL254857,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FIPEXIDE,4,True,False,unclear,False
+367,CHEMBL101326,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FIPRONIL,-1,False,False,unclear,False
+367,CHEMBL92281,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FLUACIZINE,2,False,False,unclear,False
+367,CHEMBL1878267,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FLUAZINAM,0,False,False,unclear,False
+367,CHEMBL485833,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FLUDIOXONIL,0,False,False,unclear,False
+367,CHEMBL1886718,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FLUFENACET,0,False,False,unclear,False
+367,CHEMBL2287680,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FLUFENOXURON,0,False,False,unclear,False
+367,CHEMBL1201392,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FLUMETHASONE,2,False,False,unclear,False
+367,CHEMBL1892429,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FLUORODIFEN,0,False,False,unclear,False
+367,CHEMBL283552,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FLUOROSALAN,2,False,False,unclear,False
+367,CHEMBL1902591,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FLUOXASTROBIN,0,False,False,unclear,False
+367,CHEMBL41,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FLUOXETINE,4,False,True,unclear,False
+367,CHEMBL1445,activate,True,ChEMBL;DGIdb;OpenTargets,3,AGONIST;agonist,Androgen Receptor agonist,ChEMBL;DTC;GuideToPharmacology;TEND;TTD;TdgClinicalTrial,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,FLUOXYMESTERONE,4,False,True,MISMATCH,False
+367,CHEMBL1200774,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FLUPREDNISOLONE,4,False,True,unclear,False
+367,CHEMBL2272973,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FLUROCHLORIDONE,0,False,False,unclear,False
+367,CHEMBL2106773,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FLUROGESTONE ACETATE,2,False,False,unclear,False
+367,CHEMBL1900522,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FLUSILAZOLE,0,False,False,unclear,False
+367,CHEMBL806,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,ANTAGONIST;inhibitor,Androgen Receptor antagonist,CGI;CIViC;ChEMBL;DTC;Drug Repurposing Hub;GuideToPharmacology;TEND;TTD;TdgClinicalTrial,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,FLUTAMIDE,4,False,True,match,False
+367,CHEMBL487185,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FLUTOLANIL,0,False,False,unclear,False
+367,CHEMBL1883819,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FOLPET,0,False,False,unclear,False
+367,CHEMBL128988,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FRENTIZOLE,2,False,False,unclear,False
+367,CHEMBL1555183,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FUDOSTEINE,2,False,False,unclear,False
+367,CHEMBL1893554,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FURAZABOL,2,False,False,unclear,False
+367,CHEMBL189362,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,FURFURAL,0,False,False,unclear,False
+367,CHEMBL2105738,inhibit,True,ChEMBL;OpenTargets,2,ANTAGONIST,Androgen Receptor antagonist,,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,GALETERONE,3,False,False,match,False
+367,CHEMBL888,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,GEMCITABINE,4,False,True,unclear,False
+367,CHEMBL1868702,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,GESTRINONE,2,False,False,unclear,False
+367,CHEMBL486193,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,GILRETINOL ACETATE,1,False,False,unclear,False
+367,CHEMBL1377940,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,GIPARMEN,2,False,False,unclear,False
+367,CHEMBL2178100,unclear,False,ChEMBL;DGIdb;OpenTargets,3,MODULATOR;modulator,Androgen Receptor modulator,ChEMBL;Drug Repurposing Hub;TTD;TdgClinicalTrial,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,GLPG0492,1,False,False,unclear,False
+367,CHEMBL373496,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,GRAMICIDIN S,2,False,False,unclear,False
+367,CHEMBL3545046,unclear,False,ChEMBL;DGIdb;OpenTargets,3,MODULATOR;modulator,Androgen Receptor modulator,ChEMBL,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,GSK2849466,1,False,False,unclear,False
+367,CHEMBL3545174,unclear,False,ChEMBL;DGIdb;OpenTargets,3,MODULATOR;modulator,Androgen Receptor modulator,ChEMBL,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,GSK2881078,2,False,False,unclear,False
+367,CHEMBL410683,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,GUGGULSTERONE,0,False,False,unclear,False
+367,CHEMBL1368146,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,HALAZONE,2,False,False,unclear,False
+367,CHEMBL1200908,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,HALOBETASOL PROPIONATE,4,False,True,unclear,False
+367,CHEMBL3545237,unclear,False,ChEMBL;DGIdb;OpenTargets,3,MODULATOR;modulator,Androgen Receptor modulator,ChEMBL;TdgClinicalTrial,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,HE3235,1,False,False,unclear,False
+367,CHEMBL134658,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,HEPTANE,0,False,False,unclear,False
+367,CHEMBL1898860,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,HEXACONAZOLE,0,False,False,unclear,False
+367,CHEMBL443605,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,HEXYLRESORCINOL,4,False,True,unclear,False
+367,CHEMBL1618018,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,HOMATROPINE,4,False,True,unclear,False
+367,CHEMBL48166,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,HOMIDIUM,2,False,False,unclear,False
+367,CHEMBL22077,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,HYCANTHONE,2,False,False,unclear,False
+367,CHEMBL464812,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,HYDRAMETHYLNON,0,False,False,unclear,False
+367,CHEMBL1683,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,HYDROCORTISONE BUTYRATE,4,False,True,unclear,False
+367,CHEMBL977,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,HYDROCORTISONE HEMISUCCINATE ANHYDROUS,4,False,True,unclear,False
+367,CHEMBL1641,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,HYDROCORTISONE PHOSPHORIC ACID,4,False,True,unclear,False
+367,CHEMBL1200953,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,HYDROCORTISONE PROBUTATE,4,False,True,unclear,False
+367,CHEMBL1200562,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,HYDROCORTISONE VALERATE,4,False,True,unclear,False
+367,CHEMBL12208,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,HYMECROMONE,2,False,False,unclear,False
+367,CHEMBL1117,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,IDARUBICIN,4,False,True,unclear,False
+367,CHEMBL115,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,INDINAVIR ANHYDROUS,4,False,True,unclear,False
+367,CHEMBL1518149,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,INDOCATE,2,False,False,unclear,False
+367,CHEMBL197676,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,INDOXACARB,-1,False,False,unclear,False
+367,CHEMBL2104888,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,INGLIFORIB,2,False,False,unclear,False
+367,CHEMBL1893913,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,IODOCARB,2,False,False,unclear,False
+367,CHEMBL3185422,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,IPCONAZOLE,0,False,False,unclear,False
+367,CHEMBL481,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,IRINOTECAN,4,False,True,unclear,False
+367,CHEMBL1882342,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ISOFENPHOS,0,False,False,unclear,False
+367,CHEMBL1608183,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ISOFLUPREDONE ACETATE,2,False,False,unclear,False
+367,CHEMBL462576,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,KEPONE,0,False,False,unclear,False
+367,CHEMBL203191,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,KRESOXIM-METHYL,0,False,False,unclear,False
+367,CHEMBL1243178,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,LACTOFEN,0,False,False,unclear,False
+367,CHEMBL506569,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,LANATOSIDE C,2,False,False,unclear,False
+367,CHEMBL145347,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,LASALOCID,2,False,False,unclear,False
+367,CHEMBL76591,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,LAUROCAPRAM,2,False,False,unclear,False
+367,CHEMBL2104876,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,LEMILDIPINE,2,False,False,unclear,False
+367,CHEMBL250270,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,LERCANIDIPINE,3,False,False,unclear,False
+367,CHEMBL467888,unclear,False,ChEMBL;DGIdb;OpenTargets,3,MODULATOR;modulator,Androgen Receptor modulator,ChEMBL;TdgClinicalTrial,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,LGD-2941,1,False,False,unclear,False
+367,CHEMBL517449,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,LIMONIN,0,False,False,unclear,False
+367,CHEMBL448213,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,LINURON,0,False,False,unclear,False
+367,CHEMBL1591365,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,LIRANAFTATE,2,False,False,unclear,False
+367,CHEMBL87708,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,LOFEPRAMINE,4,False,True,unclear,False
+367,CHEMBL1013,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,LORACARBEF ANHYDROUS,4,False,True,unclear,False
+367,CHEMBL456237,unclear,False,DGIdb,1,nan,,Drug Repurposing Hub,,AR,1,up_in_balding,inhibit,True,2.952,LXR-623,1,False,False,unclear,False
+367,CHEMBL3542265,unclear,False,ChEMBL;DGIdb;OpenTargets,3,MODULATOR;modulator,Androgen Receptor modulator,ChEMBL;Drug Repurposing Hub,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,LY2452473,2,False,False,unclear,False
+367,CHEMBL1234363,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,MALTOTRIOSE,0,False,False,unclear,False
+367,CHEMBL21731,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,MAPROTILINE,4,False,True,unclear,False
+367,CHEMBL427,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,MECHLORETHAMINE,4,False,True,unclear,False
+367,CHEMBL1328968,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,MELENGESTROL ACETATE,2,False,False,unclear,False
+367,CHEMBL1159684,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,MENADIONE SULFUROUS ACID,2,False,False,unclear,False
+367,CHEMBL2269513,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,MEPANIPYRIM,0,False,False,unclear,False
+367,CHEMBL1201148,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,MEPREDNISONE,4,False,True,unclear,False
+367,CHEMBL1597075,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,MERADIMATE,2,False,False,unclear,False
+367,CHEMBL1374360,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,MERCURIC CHLORIDE,-1,False,False,unclear,False
+367,CHEMBL1233307,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,MERCURIC IODIDE,-1,False,False,unclear,False
+367,CHEMBL261514,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,MESTANOLONE,2,False,False,unclear,False
+367,CHEMBL1883512,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,METCONAZOLE,0,False,False,unclear,False
+367,CHEMBL1431,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,METFORMIN,4,False,True,unclear,False
+367,CHEMBL1418176,activate,True,ChEMBL;DGIdb;OpenTargets,3,AGONIST;agonist,Androgen Receptor agonist,ChEMBL;DTC,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,METHANDROSTENOLONE,4,True,False,MISMATCH,False
+367,CHEMBL2106949,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,METHENOLONE ENANTHATE,-1,False,False,unclear,False
+367,CHEMBL226651,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,METHIDATHION,0,False,False,unclear,False
+367,CHEMBL362919,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,METHOXYCHLOR,0,False,False,unclear,False
+367,CHEMBL1090440,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,METHYL YELLOW,0,False,False,unclear,False
+367,CHEMBL1187724,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,METHYLATROPINE,2,False,False,unclear,False
+367,CHEMBL191083,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,METHYLENE BLUE CATION,4,False,True,unclear,False
+367,CHEMBL1364144,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,METHYLPREDNISOLONE ACETATE,4,False,True,unclear,False
+367,CHEMBL1201265,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,METHYLPREDNISOLONE HEMISUCCINATE,4,False,True,unclear,False
+367,CHEMBL1395,activate,True,ChEMBL;DGIdb;OpenTargets,3,AGONIST;agonist,Androgen Receptor agonist,ChEMBL;DTC;GuideToPharmacology;TdgClinicalTrial,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,METHYLTESTOSTERONE,4,False,True,MISMATCH,False
+367,CHEMBL1330588,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,METHYLTHIOURACIL,2,False,False,unclear,False
+367,CHEMBL1697843,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,METILDIGOXIN,2,False,False,unclear,False
+367,CHEMBL45816,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,MIBEFRADIL,4,True,False,unclear,False
+367,CHEMBL15137,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,MICHLER'S KETONE,0,False,False,unclear,False
+367,CHEMBL655,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,MIDAZOLAM,4,False,True,unclear,False
+367,CHEMBL1276308,inhibit,False,DGIdb,1,inhibitor,,DTC;Drug Repurposing Hub;GuideToPharmacology,,AR,1,up_in_balding,inhibit,True,2.952,MIFEPRISTONE,4,False,True,match,False
+367,CHEMBL2272397,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,MILBEMYCIN A4,0,False,False,unclear,False
+367,CHEMBL1434,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,MINOCYCLINE,4,False,True,unclear,False
+367,CHEMBL2110618,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,MINOPAFANT ION,2,False,False,unclear,False
+367,CHEMBL1393904,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,MIRIPIRIUM,2,False,False,unclear,False
+367,CHEMBL1180074,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,MIRISTALKONIUM ION,2,False,False,unclear,False
+367,CHEMBL447629,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,MITOBRONITOL,2,False,False,unclear,False
+367,CHEMBL58,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,MITOXANTRONE,4,False,True,unclear,False
+367,CHEMBL3221237,unclear,False,ChEMBL;DGIdb;OpenTargets,3,MODULATOR;modulator,Androgen Receptor modulator,ChEMBL,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,MK-0773,2,False,False,unclear,False
+367,CHEMBL172853,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,MONATEPIL,2,False,False,unclear,False
+367,CHEMBL1075,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,MORICIZINE,4,False,True,unclear,False
+367,CHEMBL1333512,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,"N,N'-DIPHENYL-P-PHENYLENEDIAMINE",0,False,False,unclear,False
+367,CHEMBL1887067,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,NALED,0,False,False,unclear,False
+367,CHEMBL1200946,activate,True,ChEMBL;DGIdb;OpenTargets,3,AGONIST;agonist,Androgen Receptor agonist,ChEMBL;DTC;GuideToPharmacology;TEND;TTD;TdgClinicalTrial,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,NANDROLONE DECANOATE,4,False,True,MISMATCH,False
+367,CHEMBL1200412,activate,True,ChEMBL;DGIdb,2,AGONIST;agonist,Androgen Receptor agonist,ChEMBL;DTC,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,NANDROLONE PHENPROPIONATE,4,False,True,MISMATCH,False
+367,CHEMBL1877460,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,NAPROPAMIDE,0,False,False,unclear,False
+367,CHEMBL623,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,NEFAZODONE,4,True,False,unclear,False
+367,CHEMBL1484,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,NICARDIPINE,4,False,True,unclear,False
+367,CHEMBL1565322,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,NIHYDRAZONE,2,False,False,unclear,False
+367,CHEMBL1274,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,ANTAGONIST;inhibitor,Androgen Receptor antagonist,CIViC;ChEMBL;DTC;Drug Repurposing Hub;GuideToPharmacology;TEND;TTD;TdgClinicalTrial,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,NILUTAMIDE,4,False,True,match,False
+367,CHEMBL13341,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,NIMETAZEPAM,2,False,False,unclear,False
+367,CHEMBL1256763,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,NITRALIN,0,False,False,unclear,False
+367,CHEMBL1185260,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,NITROBLUE TETRAZOLIUM,-1,False,False,unclear,False
+367,CHEMBL561004,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,NITROFEN,0,False,False,unclear,False
+367,CHEMBL304432,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,NITROSCANATE,2,False,False,unclear,False
+367,CHEMBL75124,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,NONIVAMIDE,3,False,False,unclear,False
+367,CHEMBL2271362,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,NONYL 4-HYDROXYBENZOATE,0,False,False,unclear,False
+367,CHEMBL1201146,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,NORETHINDRONE ACETATE,4,False,True,unclear,False
+367,CHEMBL1387,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,NORETHYNODREL,4,False,True,unclear,False
+367,CHEMBL445,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,NORTRIPTYLINE,4,False,True,unclear,False
+367,CHEMBL1450290,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,OCTAVERINE,2,False,False,unclear,False
+367,CHEMBL1201147,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,OCTOCRYLENE,4,False,True,unclear,False
+367,CHEMBL277346,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,OCTYL_GALLATE,0,False,False,unclear,False
+367,CHEMBL160145,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ORTHO-PHTHALALDEHYDE,0,False,False,unclear,False
+367,CHEMBL295960,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ORYZALIN,0,False,False,unclear,False
+367,CHEMBL5315059,inhibit,False,DGIdb,1,inhibitor,,ChEMBL,,AR,1,up_in_balding,inhibit,True,2.952,OSATERONE ACETATE,-1,False,False,match,False
+367,CHEMBL2105318,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,OXABOLONE CIPIONATE,2,False,False,unclear,False
+367,CHEMBL1080648,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,OXADIAZON,0,False,False,unclear,False
+367,CHEMBL1200436,activate,True,ChEMBL;DGIdb;OpenTargets,3,AGONIST;agonist,Androgen Receptor agonist,ChEMBL;TEND;TTD;TdgClinicalTrial,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,OXANDROLONE,4,False,True,MISMATCH,False
+367,CHEMBL1725250,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,OXAPIUM,2,False,False,unclear,False
+367,CHEMBL513856,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,OXENDOLONE,2,False,False,unclear,False
+367,CHEMBL1712057,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,OXYCARBOXIN,0,False,False,unclear,False
+367,CHEMBL1871400,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,OXYFLUORFEN,0,False,False,unclear,False
+367,CHEMBL1200585,activate,True,ChEMBL;DGIdb;OpenTargets,3,AGONIST;agonist,Androgen Receptor agonist,ChEMBL;DTC,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,OXYMETHOLONE,4,False,True,MISMATCH,False
+367,CHEMBL1402684,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,OXYPHENISATIN ACETATE,4,True,False,unclear,False
+367,CHEMBL310555,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,OXYQUINOLINE,-1,False,False,unclear,False
+367,CHEMBL206106,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PALMITINE,0,False,False,unclear,False
+367,CHEMBL1594,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PANTOTHENIC ACID,4,False,True,unclear,False
+367,CHEMBL19224,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PAPAVERINE,3,False,False,unclear,False
+367,CHEMBL1200342,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PARAMETHASONE ACETATE,4,False,True,unclear,False
+367,CHEMBL23838,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PARAOXON,-1,False,False,unclear,False
+367,CHEMBL528271,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PARBENDAZOLE,2,False,False,unclear,False
+367,CHEMBL477772,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PAZOPANIB,4,False,True,unclear,False
+367,CHEMBL481474,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PENCONAZOLE,0,False,False,unclear,False
+367,CHEMBL2229452,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PENCYCURON,0,False,False,unclear,False
+367,CHEMBL47050,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PENFLURIDOL,2,False,False,unclear,False
+367,CHEMBL468759,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PENTACHLORONITROBENZENE,0,False,False,unclear,False
+367,CHEMBL55,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PENTAMIDINE,4,False,True,unclear,False
+367,CHEMBL375600,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PERBROMOBENZENE,0,False,False,unclear,False
+367,CHEMBL75880,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PERHEXILINE,4,True,False,unclear,False
+367,CHEMBL531048,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PHANQUONE,2,False,False,unclear,False
+367,CHEMBL1089,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PHENELZINE,4,False,True,unclear,False
+367,CHEMBL170988,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PHENFORMIN,4,True,False,unclear,False
+367,CHEMBL15780,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PHENOXYCARB,0,False,False,unclear,False
+367,CHEMBL1339216,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PHENYL SALICYLATE,-1,False,False,unclear,False
+367,CHEMBL448500,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PHENYLETHYL ALCOHOL,-1,False,False,unclear,False
+367,CHEMBL1333953,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PHENYLMERCURIC ACETATE,0,False,False,unclear,False
+367,CHEMBL1528531,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PHOSALONE,0,False,False,unclear,False
+367,CHEMBL163238,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PILSICAINIDE,2,False,False,unclear,False
+367,CHEMBL152408,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PIMETHIXENE,2,False,False,unclear,False
+367,CHEMBL399910,unclear,False,DGIdb,1,nan,,Drug Repurposing Hub,,AR,1,up_in_balding,inhibit,True,2.952,PINOCEMBRIN,2,False,False,unclear,False
+367,CHEMBL271663,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PIPERONAL,0,False,False,unclear,False
+367,CHEMBL1201753,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PITAVASTATIN,4,False,True,unclear,False
+367,CHEMBL1152,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PREDNISOLONE ACETATE,4,False,True,unclear,False
+367,CHEMBL485659,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PREDNISOLONE HEMISUCCINATE,-1,False,False,unclear,False
+367,CHEMBL282567,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PROADIFEN,2,False,False,unclear,False
+367,CHEMBL522782,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PROCHLORAZ,0,False,False,unclear,False
+367,CHEMBL513678,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PROCYMIDONE,0,False,False,unclear,False
+367,CHEMBL564,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PROMAZINE,4,False,True,unclear,False
+367,CHEMBL643,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PROMETHAZINE,4,False,True,unclear,False
+367,CHEMBL1394829,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PROPACHLOR,0,False,False,unclear,False
+367,CHEMBL1222498,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PROPANIL,0,False,False,unclear,False
+367,CHEMBL1416084,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PROPARGITE,0,False,False,unclear,False
+367,CHEMBL560579,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PROPICONAZOLE,0,False,False,unclear,False
+367,CHEMBL194014,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PROPYLPARABEN,-1,False,False,unclear,False
+367,CHEMBL1395610,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PROROXAN,2,False,False,unclear,False
+367,CHEMBL4594417,inhibit,True,ChEMBL;OpenTargets,2,ANTAGONIST,Androgen Receptor antagonist,,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,PRUXELUTAMIDE,3,False,False,match,False
+367,CHEMBL469912,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PUROMYCIN,2,False,False,unclear,False
+367,CHEMBL519873,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PYRACLOSTROBIN,0,False,False,unclear,False
+367,CHEMBL1537719,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PYRAZOPHOS,0,False,False,unclear,False
+367,CHEMBL225963,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PYRIDABEN,0,False,False,unclear,False
+367,CHEMBL1115,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PYRIDOSTIGMINE,4,False,True,unclear,False
+367,CHEMBL1883234,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PYRIPROXYFEN,0,False,False,unclear,False
+367,CHEMBL1356238,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PYRITHIONE,4,False,True,unclear,False
+367,CHEMBL97972,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PYRROLNITRIN,2,False,False,unclear,False
+367,CHEMBL1201303,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,PYRVINIUM,4,False,True,unclear,False
+367,CHEMBL28319,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,QUESTIOMYCIN B,0,False,False,unclear,False
+367,CHEMBL1187694,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,QUIFENADINE,2,False,False,unclear,False
+367,CHEMBL170,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,QUININE,4,False,True,unclear,False
+367,CHEMBL3138665,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,QUININE ETHYLCARBONATE,-1,False,False,unclear,False
+367,CHEMBL1219,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,RABEPRAZOLE,4,False,True,unclear,False
+367,CHEMBL1672635,unclear,False,DGIdb,1,nan,,TTD,,AR,1,up_in_balding,inhibit,True,2.952,RAD-140,2,False,False,unclear,False
+367,CHEMBL81,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,RALOXIFENE,4,False,True,unclear,False
+367,CHEMBL4650276,inhibit,True,ChEMBL;OpenTargets,2,ANTAGONIST,Androgen Receptor antagonist,,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,REZVILUTAMIDE,3,False,False,match,False
+367,CHEMBL437765,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,RIFAMYCIN,4,False,True,unclear,False
+367,CHEMBL1201244,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ROCURONIUM,4,False,True,unclear,False
+367,CHEMBL429023,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ROTENONE,0,False,False,unclear,False
+367,CHEMBL9337,unclear,False,DGIdb,1,nan,,Drug Repurposing Hub,,AR,1,up_in_balding,inhibit,True,2.952,RU-58841,0,False,False,unclear,False
+367,CHEMBL201761,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,SALINAZID,2,False,False,unclear,False
+367,CHEMBL114,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,SAQUINAVIR,4,False,True,unclear,False
+367,CHEMBL303062,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,SECURININE,2,False,False,unclear,False
+367,CHEMBL809,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,SERTRALINE,4,False,True,unclear,False
+367,CHEMBL3264610,inhibit,True,ChEMBL;OpenTargets,2,ANTAGONIST,Androgen Receptor antagonist,,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,SEVITERONEL,2,False,False,match,False
+367,CHEMBL1336,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,SORAFENIB,4,False,True,unclear,False
+367,CHEMBL250212,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,SORBIC ACID,-1,False,False,unclear,False
+367,CHEMBL2079587,activate,True,ChEMBL;DGIdb;OpenTargets,3,AGONIST;agonist,Androgen Receptor agonist,ChEMBL;Drug Repurposing Hub,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,STANOZOLOL,4,False,True,MISMATCH,False
+367,CHEMBL191491,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,STILONIUM,2,False,False,unclear,False
+367,CHEMBL1452359,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,STIROFOS,-1,False,False,unclear,False
+367,CHEMBL139877,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,SULFACARBAMIDE,4,True,False,unclear,False
+367,CHEMBL2059073,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,SULISOBENZONE,2,False,False,unclear,False
+367,CHEMBL1399124,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,SYROSINGOPINE,2,False,False,unclear,False
+367,CHEMBL83,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TAMOXIFEN,4,False,True,unclear,False
+367,CHEMBL836,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TAMSULOSIN,4,False,True,unclear,False
+367,CHEMBL109480,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TANESPIMYCIN,3,False,False,unclear,False
+367,CHEMBL404,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TAZOBACTAM,4,False,True,unclear,False
+367,CHEMBL487186,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TEBUCONAZOLE,0,False,False,unclear,False
+367,CHEMBL226968,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TEBUFENOZIDE,0,False,False,unclear,False
+367,CHEMBL1897070,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TEBUFENPYRAD,0,False,False,unclear,False
+367,CHEMBL21745,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TECTOQUINONE,0,False,False,unclear,False
+367,CHEMBL1355821,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TEMEFOS,2,False,False,unclear,False
+367,CHEMBL453863,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TEROXIRONE,2,False,False,unclear,False
+367,CHEMBL386630,activate,True,ChEMBL;DGIdb;OpenTargets,3,AGONIST;agonist,Androgen Receptor agonist,ChEMBL;DTC;TEND;TTD;TdgClinicalTrial,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,TESTOSTERONE,4,False,True,MISMATCH,False
+367,CHEMBL1201101,activate,True,ChEMBL;DGIdb;OpenTargets,3,AGONIST;agonist,Androgen Receptor agonist,ChEMBL,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,TESTOSTERONE CYPIONATE,4,False,True,MISMATCH,False
+367,CHEMBL1200335,activate,True,ChEMBL;DGIdb;OpenTargets,3,AGONIST;agonist,Androgen Receptor agonist,ChEMBL,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,TESTOSTERONE ENANTHATE,4,False,True,MISMATCH,False
+367,CHEMBL1170,activate,True,ChEMBL;DGIdb;OpenTargets,3,AGONIST;agonist,Androgen Receptor agonist,ChEMBL;DTC;GuideToPharmacology,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,TESTOSTERONE PROPIONATE,4,False,True,MISMATCH,False
+367,CHEMBL2107067,activate,True,ChEMBL;OpenTargets,2,AGONIST,Androgen Receptor agonist,,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,TESTOSTERONE UNDECANOATE,4,False,True,MISMATCH,False
+367,CHEMBL1236196,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TETRABUTHYLAMMONIUM,0,False,False,unclear,False
+367,CHEMBL2137654,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TETRACONAZOLE,0,False,False,unclear,False
+367,CHEMBL437926,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TETRADIFON,0,False,False,unclear,False
+367,CHEMBL1788386,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TETRAMETHRIN,4,True,False,unclear,False
+367,CHEMBL505661,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,THIDIAZURON,0,False,False,unclear,False
+367,CHEMBL508338,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,THIMEROSAL,3,False,False,unclear,False
+367,CHEMBL278958,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,THIOPHENE,0,False,False,unclear,False
+367,CHEMBL256250,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,THIOSEMICARBAZIDE,0,False,False,unclear,False
+367,CHEMBL120563,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,THIRAM,2,False,False,unclear,False
+367,CHEMBL1201322,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,THONZONIUM,4,False,True,unclear,False
+367,CHEMBL2103774,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TIBOLONE,4,False,True,unclear,False
+367,CHEMBL1410814,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TILIQUINOL,2,False,False,unclear,False
+367,CHEMBL1968603,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TILNOPROFEN ARBAMEL,2,False,False,unclear,False
+367,CHEMBL442687,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TIOXOLONE,2,False,False,unclear,False
+367,CHEMBL1622638,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TOLONIUM,2,False,False,unclear,False
+367,CHEMBL114957,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TOLUIC ACID,0,False,False,unclear,False
+367,CHEMBL3189057,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TOLYLFLUANID,0,False,False,unclear,False
+367,CHEMBL525778,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TOMATINE,0,False,False,unclear,False
+367,CHEMBL84,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TOPOTECAN,4,False,True,unclear,False
+367,CHEMBL1655,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TOREMIFENE,4,False,True,unclear,False
+367,CHEMBL3183740,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TRELANSERIN,2,False,False,unclear,False
+367,CHEMBL1698011,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TRENBOLONE ACETATE,2,False,False,unclear,False
+367,CHEMBL285913,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TREQUINSIN,2,False,False,unclear,False
+367,CHEMBL1200449,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TRIAMCINOLONE DIACETATE,4,False,True,unclear,False
+367,CHEMBL24944,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TRIBROMSALAN,4,True,False,unclear,False
+367,CHEMBL1088186,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TRIBUTYLCHLOROSTANNANE,0,False,False,unclear,False
+367,CHEMBL348290,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TRICHLOROMONOFLUOROMETHANE,-1,False,False,unclear,False
+367,CHEMBL1076347,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TRICLOCARBAN,2,False,False,unclear,False
+367,CHEMBL463781,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TRIFLUMIZOLE,0,False,False,unclear,False
+367,CHEMBL453418,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TRIFORINE,0,False,False,unclear,False
+367,CHEMBL454511,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TRIPHENYL PHOSPHATE,0,False,False,unclear,False
+367,CHEMBL203014,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TRIPHENYLBISMUTHINE,0,False,False,unclear,False
+367,CHEMBL506538,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TRIPHENYLSTANNANOL,0,False,False,unclear,False
+367,CHEMBL474376,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TRIPHENYLSTANNYL ACETATE,0,False,False,unclear,False
+367,CHEMBL1904600,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,"TRIS(2,3-DIBROMOPROPYL)PHOSPHATE",0,False,False,unclear,False
+367,CHEMBL39763,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TRITON X,0,False,False,unclear,False
+367,CHEMBL121188,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,TROPOLONE,0,False,False,unclear,False
+367,CHEMBL1096885,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,VALRUBICIN,4,False,True,unclear,False
+367,CHEMBL281594,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,VANOXERINE,3,False,False,unclear,False
+367,CHEMBL159,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,VINBLASTINE,4,False,True,unclear,False
+367,CHEMBL513221,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,VINCLOZOLIN,0,False,False,unclear,False
+367,CHEMBL553025,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,VINORELBINE,4,False,True,unclear,False
+367,CHEMBL5170587,unclear,False,ChEMBL;DGIdb;OpenTargets,3,MODULATOR;modulator,Androgen Receptor modulator,ChEMBL,SINGLE PROTEIN,AR,1,up_in_balding,inhibit,True,2.952,VK5211,2,False,False,unclear,False
+367,CHEMBL1464,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,WARFARIN,4,False,True,unclear,False
+367,CHEMBL154533,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,WHILE OLIVETOL,0,False,False,unclear,False
+367,CHEMBL454173,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ZEARALENONE,0,False,False,unclear,False
+367,CHEMBL450613,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ZERANOL,2,False,False,unclear,False
+367,CHEMBL1893025,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,ZOXAMIDE,0,False,False,unclear,False
+367,CHEMBL511667,unclear,False,DGIdb,1,nan,,DTC,,AR,1,up_in_balding,inhibit,True,2.952,tributyltin-oxide,0,False,False,unclear,False
+590,CHEMBL521589,inhibit,False,DGIdb,1,inhibitor,,Drug Repurposing Hub;GuideToPharmacology,,BCHE,2,up_in_balding,inhibit,True,5.334,BAMBUTEROL,3,False,False,match,False
+590,CHEMBL94,inhibit,False,DGIdb,1,inhibitor,,Drug Repurposing Hub;GuideToPharmacology,,BCHE,2,up_in_balding,inhibit,True,5.334,PHYSOSTIGMINE,4,False,True,match,False
+590,CHEMBL2105345,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Butyrylcholinesterase inhibitor,ChEMBL,SINGLE PROTEIN,BCHE,2,up_in_balding,inhibit,True,5.334,PROPANIDID,4,True,False,match,False
+590,CHEMBL1115,inhibit,False,DGIdb,1,inhibitor,,Drug Repurposing Hub;GuideToPharmacology,,BCHE,2,up_in_balding,inhibit,True,5.334,PYRIDOSTIGMINE,4,False,True,match,False
+590,CHEMBL636,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Cholinesterases; ACHE & BCHE inhibitor,ChEMBL;Drug Repurposing Hub;GuideToPharmacology;TEND;TdgClinicalTrial,SELECTIVITY GROUP,BCHE,2,up_in_balding,inhibit,True,5.334,RIVASTIGMINE,4,False,True,match,True
+590,CHEMBL95,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Cholinesterases; ACHE & BCHE inhibitor,ChEMBL;Drug Repurposing Hub;GuideToPharmacology,SELECTIVITY GROUP,BCHE,2,up_in_balding,inhibit,True,5.334,TACRINE,4,False,True,match,True
+596,CHEMBL4650374,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Apoptosis regulator Bcl-2 inhibitor,ChEMBL,SINGLE PROTEIN,BCL2,1,up_in_balding,inhibit,True,3.049,APG-2575,2,False,False,match,False
+596,CHEMBL6068623,unclear,False,DGIdb,1,nan,,TdgClinicalTrial,,BCL2,1,up_in_balding,inhibit,True,3.049,BECLANORSEN,1,False,False,unclear,False
+596,CHEMBL443684,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,Apoptosis regulator Bcl-2 inhibitor,,SINGLE PROTEIN,BCL2,1,up_in_balding,inhibit,True,3.049,NAVITOCLAX,3,False,False,match,False
+596,CHEMBL1094408,unclear,False,DGIdb,1,nan,,PRISM,,BCL2,1,up_in_balding,inhibit,True,3.049,NMS-1286937,0,False,False,unclear,False
+596,CHEMBL408194,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Apoptosis regulator Bcl-2 inhibitor,ChEMBL,SINGLE PROTEIN,BCL2,1,up_in_balding,inhibit,True,3.049,OBATOCLAX,3,False,False,match,False
+596,CHEMBL2108324,inhibit,True,OpenTargets,1,ANTISENSE INHIBITOR,Bcl-2 mRNA antisense inhibitor,,,BCL2,1,up_in_balding,inhibit,True,3.049,OBLIMERSEN,2,False,False,match,False
+596,CHEMBL2109229,inhibit,True,OpenTargets,1,ANTISENSE INHIBITOR,Bcl-2 mRNA antisense inhibitor,,,BCL2,1,up_in_balding,inhibit,True,3.049,OBLIMERSEN SODIUM,3,False,False,match,False
+596,CHEMBL1802135,unclear,False,DGIdb,1,nan,,DTC,,BCL2,1,up_in_balding,inhibit,True,3.049,PROTUBOXEPIN A,0,False,False,unclear,False
+596,CHEMBL3137309,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Apoptosis regulator Bcl-2 inhibitor,CGI;CIViC;ChEMBL;Drug Repurposing Hub;GuideToPharmacology;TTD,SINGLE PROTEIN,BCL2,1,up_in_balding,inhibit,True,3.049,VENETOCLAX,4,False,True,match,False
+650,CHEMBL127516,unclear,False,DGIdb,1,nan,,DTC,,BMP2,1,down_in_balding,activate,True,-5.415,BUTAMBEN,4,True,False,unclear,False
+650,CHEMBL1321401,unclear,False,DGIdb,1,nan,,DTC,,BMP2,1,down_in_balding,activate,True,-5.415,CHEMBL1321401,0,False,False,unclear,False
+650,CHEMBL1467165,unclear,False,DGIdb,1,nan,,DTC,,BMP2,1,down_in_balding,activate,True,-5.415,CHEMBL1467165,0,False,False,unclear,False
+650,CHEMBL1927048,unclear,False,DGIdb,1,nan,,DTC,,BMP2,1,down_in_balding,activate,True,-5.415,CHEMBL1927048,0,False,False,unclear,False
+715,CHEMBL273264,inhibit,False,DGIdb,1,inhibitor,,Drug Repurposing Hub;GuideToPharmacology,,C1R,2,up_in_balding,inhibit,True,4.759,NAFAMOSTAT,3,False,False,match,False
+1277,CHEMBL2108709,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,HYDROLYTIC ENZYME;cleavage,Collagen hydrolytic enzyme,ChEMBL;TEND;TdgClinicalTrial,PROTEIN COMPLEX GROUP,COL1A1,2,up_in_balding,inhibit,True,5.689,COLLAGENASE CLOSTRIDIUM HISTOLYTICUM,4,False,True,match,True
+1277,CHEMBL2095222,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,HYDROLYTIC ENZYME;cleavage,Collagen hydrolytic enzyme,ChEMBL,PROTEIN COMPLEX GROUP,COL1A1,2,up_in_balding,inhibit,True,5.689,OCRIPLASMIN,4,False,True,match,True
+1278,CHEMBL2108709,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,HYDROLYTIC ENZYME;cleavage,Collagen hydrolytic enzyme,ChEMBL;TEND;TdgClinicalTrial,PROTEIN COMPLEX GROUP,COL1A2,2,up_in_balding,inhibit,True,5.803,COLLAGENASE CLOSTRIDIUM HISTOLYTICUM,4,False,True,match,True
+1278,CHEMBL2095222,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,HYDROLYTIC ENZYME;cleavage,Collagen hydrolytic enzyme,ChEMBL,PROTEIN COMPLEX GROUP,COL1A2,2,up_in_balding,inhibit,True,5.803,OCRIPLASMIN,4,False,True,match,True
+1278,CHEMBL265582,unclear,False,DGIdb,1,nan,,NCI,,COL1A2,2,up_in_balding,inhibit,True,5.803,TNF-ALPHA,0,False,False,unclear,False
+1281,CHEMBL2108709,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,HYDROLYTIC ENZYME;cleavage,Collagen hydrolytic enzyme,ChEMBL;TEND;TdgClinicalTrial,PROTEIN COMPLEX GROUP,COL3A1,2,up_in_balding,inhibit,True,5.48,COLLAGENASE CLOSTRIDIUM HISTOLYTICUM,4,False,True,match,True
+1281,CHEMBL2095222,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,HYDROLYTIC ENZYME;cleavage,Collagen hydrolytic enzyme,ChEMBL,PROTEIN COMPLEX GROUP,COL3A1,2,up_in_balding,inhibit,True,5.48,OCRIPLASMIN,4,False,True,match,True
+1291,CHEMBL2108709,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,HYDROLYTIC ENZYME;cleavage,Collagen hydrolytic enzyme,ChEMBL,PROTEIN COMPLEX GROUP,COL6A1,2,up_in_balding,inhibit,True,5.319,COLLAGENASE CLOSTRIDIUM HISTOLYTICUM,4,False,True,match,True
+1291,CHEMBL2095222,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,HYDROLYTIC ENZYME;cleavage,Collagen hydrolytic enzyme,ChEMBL,PROTEIN COMPLEX GROUP,COL6A1,2,up_in_balding,inhibit,True,5.319,OCRIPLASMIN,4,False,True,match,True
+1499,CHEMBL1187898,unclear,False,DGIdb,1,nan,,DTC,,CTNNB1,1,down_in_balding,activate,True,-4.112,CHEMBL1187898,0,False,False,unclear,False
+1499,CHEMBL2105717,unclear,False,DGIdb,1,nan,,CKB-CORE,,CTNNB1,1,down_in_balding,activate,True,-4.112,CHEMBL2105717,0,False,False,unclear,False
+1499,CHEMBL2219842,unclear,False,DGIdb,1,nan,,DTC,,CTNNB1,1,down_in_balding,activate,True,-4.112,CHEMBL2219842,0,False,False,unclear,False
+1499,CHEMBL410484,unclear,False,DGIdb,1,nan,,DTC,,CTNNB1,1,down_in_balding,activate,True,-4.112,CHEMBL410484,0,False,False,unclear,False
+1499,CHEMBL91638,unclear,False,DGIdb,1,nan,,DTC,,CTNNB1,1,down_in_balding,activate,True,-4.112,CHEMBL91638,0,False,False,unclear,False
+1499,CHEMBL1185568,unclear,False,DGIdb,1,nan,,DTC,,CTNNB1,1,down_in_balding,activate,True,-4.112,DITHIAZANINE,4,True,False,unclear,False
+1499,CHEMBL4297491,unclear,False,DGIdb,1,nan,,Drug Repurposing Hub,,CTNNB1,1,down_in_balding,activate,True,-4.112,E-7386,1,False,False,unclear,False
+1499,CHEMBL1092023,unclear,False,DGIdb,1,nan,,DTC,,CTNNB1,1,down_in_balding,activate,True,-4.112,EOSIN_Y,0,False,False,unclear,False
+1499,CHEMBL401989,unclear,False,DGIdb,1,nan,,PRISM,,CTNNB1,1,down_in_balding,activate,True,-4.112,ERASTIN,0,False,False,unclear,False
+1499,CHEMBL1057,unclear,False,DGIdb,1,nan,,DTC,,CTNNB1,1,down_in_balding,activate,True,-4.112,FLUORESCEIN,4,False,True,unclear,False
+1499,CHEMBL941,unclear,False,DGIdb,1,nan,,CKB-CORE,,CTNNB1,1,down_in_balding,activate,True,-4.112,IMATINIB,4,False,True,unclear,False
+1499,CHEMBL4297813,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,CBP/beta catenin inhibitor,ChEMBL,PROTEIN-PROTEIN INTERACTION,CTNNB1,1,down_in_balding,activate,True,-4.112,PRI-724,2,False,False,MISMATCH,True
+1499,CHEMBL2386889,unclear,False,DGIdb,1,nan,,PRISM,,CTNNB1,1,down_in_balding,activate,True,-4.112,SCH-900776,2,False,False,unclear,False
+1499,CHEMBL1336,unclear,False,DGIdb,1,nan,,CKB-CORE,,CTNNB1,1,down_in_balding,activate,True,-4.112,SORAFENIB,4,False,True,unclear,False
+1513,CHEMBL371064,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,Cathepsin K inhibitor,,SINGLE PROTEIN,CTSK,2,up_in_balding,inhibit,True,5.147,BALICATIB,2,False,False,match,False
+1513,CHEMBL2316602,unclear,False,DGIdb,1,nan,,DTC,,CTSK,2,up_in_balding,inhibit,True,5.147,CHEMBL2316602,0,False,False,unclear,False
+1513,CHEMBL481611,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,Cathepsin K inhibitor,,SINGLE PROTEIN,CTSK,2,up_in_balding,inhibit,True,5.147,ODANACATIB,3,False,False,match,False
+1513,CHEMBL4802176,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Cathepsin K inhibitor,ChEMBL,SINGLE PROTEIN,CTSK,2,up_in_balding,inhibit,True,5.147,ONO-5334,2,False,False,match,False
+9201,CHEMBL1967878,unclear,False,DGIdb,1,nan,,DTC,,DCLK1,1,up_in_balding,inhibit,True,4.572,CENISERTIB,2,False,False,unclear,False
+8445,CHEMBL269538,unclear,False,DGIdb,1,nan,,DTC,,DYRK2,1,down_in_balding,activate,True,-3.791,HARMINE,1,False,False,unclear,False
+8445,CHEMBL485053,unclear,False,DGIdb,1,nan,,DTC,,DYRK2,1,down_in_balding,activate,True,-3.791,LEUCETTAMINE B,0,False,False,unclear,False
+8817,CHEMBL2108302,unclear,False,DGIdb,1,nan,,TTD,,FGF18,2,down_in_balding,activate,True,-6.614,SPRIFERMIN,2,False,False,unclear,False
+8324,CHEMBL2364652,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,ANTAGONIST;inhibitor,Frizzled-7 antagonist,ChEMBL,SINGLE PROTEIN,FZD7,1,down_in_balding,activate,True,-4.046,VANTICTUMAB,2,False,False,MISMATCH,False
+3708,CHEMBL14249,activate,False,DGIdb,1,activator,,GuideToPharmacology,,ITPR1,1,up_in_balding,inhibit,True,3.116,ADENOSINE TRIPHOSPHATE,2,False,False,MISMATCH,False
+3708,CHEMBL113,inhibit,False,DGIdb,1,inhibitor,,Drug Repurposing Hub;GuideToPharmacology,,ITPR1,1,up_in_balding,inhibit,True,3.116,CAFFEINE,4,False,True,match,False
+8850,CHEMBL33778,unclear,False,DGIdb,1,nan,,DTC,,KAT2B,1,down_in_balding,activate,True,-3.362,ANACARDIC ACID,0,False,False,unclear,False
+8850,CHEMBL1797707,unclear,False,DGIdb,1,nan,,DTC,,KAT2B,1,down_in_balding,activate,True,-3.362,CHEMBL1797707,0,False,False,unclear,False
+8850,CHEMBL1797708,unclear,False,DGIdb,1,nan,,DTC,,KAT2B,1,down_in_balding,activate,True,-3.362,CHEMBL1797708,0,False,False,unclear,False
+8850,CHEMBL1797709,unclear,False,DGIdb,1,nan,,DTC,,KAT2B,1,down_in_balding,activate,True,-3.362,CHEMBL1797709,0,False,False,unclear,False
+8850,CHEMBL1797711,unclear,False,DGIdb,1,nan,,DTC,,KAT2B,1,down_in_balding,activate,True,-3.362,CHEMBL1797711,0,False,False,unclear,False
+8850,CHEMBL257748,unclear,False,DGIdb,1,nan,,DTC,,KAT2B,1,down_in_balding,activate,True,-3.362,CHEMBL257748,0,False,False,unclear,False
+8850,CHEMBL404916,unclear,False,DGIdb,1,nan,,DTC,,KAT2B,1,down_in_balding,activate,True,-3.362,CHEMBL404916,0,False,False,unclear,False
+8850,CHEMBL416038,unclear,False,DGIdb,1,nan,,DTC,,KAT2B,1,down_in_balding,activate,True,-3.362,CHEMBL416038,0,False,False,unclear,False
+3815,CHEMBL2103851,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,Stem cell growth factor receptor inhibitor,,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,AMUVATINIB,2,False,False,match,False
+3815,CHEMBL4204794,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Stem cell growth factor receptor inhibitor,CIViC;CKB-CORE;ChEMBL;ClinPGx;Drug Repurposing Hub;GuideToPharmacology;OncoKB;TTD,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,AVAPRITINIB,4,False,True,match,False
+3815,CHEMBL1289926,inhibit,False,DGIdb,1,inhibitor,,CKB-CORE;CancerCommons;Drug Repurposing Hub;MyCancerGenome;TALC;TdgClinicalTrial,,KIT,2,up_in_balding,inhibit,True,5.276,AXITINIB,4,False,True,match,False
+3815,CHEMBL5095110,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Stem cell growth factor receptor inhibitor,ChEMBL,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,BRIQUILIMAB,2,False,False,match,False
+3815,CHEMBL4303201,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Stem cell growth factor receptor inhibitor,ChEMBL,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,CATEQUENTINIB,3,False,False,match,False
+3815,CHEMBL491473,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,Stem cell growth factor receptor inhibitor,,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,CEDIRANIB,3,False,False,match,False
+3815,CHEMBL1967878,unclear,False,DGIdb,1,nan,,DTC,,KIT,2,up_in_balding,inhibit,True,5.276,CENISERTIB,2,False,False,unclear,False
+3815,CHEMBL1086580,unclear,False,DGIdb,1,nan,,CKB-CORE,,KIT,2,up_in_balding,inhibit,True,5.276,CHEMBL1086580,0,False,False,unclear,False
+3815,CHEMBL2105717,inhibit,False,DGIdb,1,inhibitor,,CKB-CORE;Drug Repurposing Hub;MyCancerGenome,,KIT,2,up_in_balding,inhibit,True,5.276,CHEMBL2105717,0,False,False,match,False
+3815,CHEMBL578061,unclear,False,DGIdb,1,nan,,DTC,,KIT,2,up_in_balding,inhibit,True,5.276,CHEMBL578061,0,False,False,unclear,False
+3815,CHEMBL3545427,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Stem cell growth factor receptor inhibitor,ChEMBL,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,CM-082,3,False,False,match,False
+3815,CHEMBL3218576,unclear,False,DGIdb,1,nan,,CKB-CORE,,KIT,2,up_in_balding,inhibit,True,5.276,COPANLISIB,4,False,True,unclear,False
+3815,CHEMBL482967,unclear,False,DGIdb,1,nan,,DTC,,KIT,2,up_in_balding,inhibit,True,5.276,CYC-116,1,False,False,unclear,False
+3815,CHEMBL1421,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Stem cell growth factor receptor inhibitor,CGI;CIViC;CKB-CORE;CancerCommons;ChEMBL;DoCM;Drug Repurposing Hub;MyCancerGenomeClinicalTrial;TALC;TEND;TdgClinicalTrial,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,DASATINIB ANHYDROUS,4,False,True,match,False
+3815,CHEMBL522892,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,Stem cell growth factor receptor inhibitor,,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,DOVITINIB,3,False,False,match,False
+3815,CHEMBL482968,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,Stem cell growth factor receptor inhibitor,,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,ENMD-2076,2,False,False,match,False
+3815,CHEMBL1278146,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,Stem cell growth factor receptor inhibitor,,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,FAMITINIB,3,False,False,match,False
+3815,CHEMBL4650283,unclear,False,DGIdb,1,nan,,CKB-CORE,,KIT,2,up_in_balding,inhibit,True,5.276,FF-10101,1,False,False,unclear,False
+3815,CHEMBL1230609,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,Stem cell growth factor receptor inhibitor,,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,FORETINIB,2,False,False,match,False
+3815,CHEMBL514499,unclear,False,DGIdb,1,nan,,DTC,,KIT,2,up_in_balding,inhibit,True,5.276,GW843682X,0,False,False,unclear,False
+3815,CHEMBL941,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Stem cell growth factor receptor inhibitor,CGI;CIViC;CKB-CORE;COSMIC;ChEMBL;ClinPGx;DoCM;Drug Repurposing Hub;FDA;MOAlmanac;MyCancerGenome;MyCancerGenomeClinicalTrial;OncoKB;TALC;TEND;TTD;TdgClinicalTrial,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,IMATINIB,4,False,True,match,False
+3815,CHEMBL1852688,unclear,False,DGIdb,1,nan,,CKB-CORE,,KIT,2,up_in_balding,inhibit,True,5.276,INFIGRATINIB,4,False,True,unclear,False
+3815,CHEMBL1908391,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Stem cell growth factor receptor inhibitor,CancerCommons;ChEMBL;Drug Repurposing Hub;GuideToPharmacology;MyCancerGenome;MyCancerGenomeClinicalTrial;TdgClinicalTrial,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,MASITINIB,3,False,False,match,False
+3815,CHEMBL608533,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Stem cell growth factor receptor inhibitor,CIViC;CKB-CORE;ChEMBL;ClinPGx;Drug Repurposing Hub;FDA;MyCancerGenome;MyCancerGenomeClinicalTrial,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,MIDOSTAURIN,4,False,True,match,False
+3815,CHEMBL572881,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,Stem cell growth factor receptor inhibitor,,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,MOTESANIB,3,False,False,match,False
+3815,CHEMBL255863,inhibit,False,DGIdb,1,inhibitor,,CGI;CIViC;CKB-CORE;COSMIC;CancerCommons;Drug Repurposing Hub;MyCancerGenomeClinicalTrial,,KIT,2,up_in_balding,inhibit,True,5.276,NILOTINIB,4,False,True,match,False
+3815,CHEMBL1614710,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,Stem cell growth factor receptor inhibitor,,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,OSI-930,1,False,False,match,False
+3815,CHEMBL477772,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Stem cell growth factor receptor inhibitor,ChEMBL;Drug Repurposing Hub;GuideToPharmacology;MyCancerGenome;MyCancerGenomeClinicalTrial;TALC;TTD,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,PAZOPANIB,4,False,True,match,False
+3815,CHEMBL3813873,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Stem cell growth factor receptor inhibitor,CKB-CORE;CancerCommons;ChEMBL;Drug Repurposing Hub;GuideToPharmacology;MyCancerGenome;TTD,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,PEXIDARTINIB,4,False,True,match,False
+3815,CHEMBL576982,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Stem cell growth factor receptor inhibitor,CKB-CORE;ChEMBL;DoCM;Drug Repurposing Hub;GuideToPharmacology,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,QUIZARTINIB,4,False,True,match,False
+3815,CHEMBL1946170,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Stem cell growth factor receptor inhibitor,CGI;CIViC;CKB-CORE;ChEMBL;Drug Repurposing Hub;MyCancerGenome;MyCancerGenomeClinicalTrial;OncoKB;TALC;TTD,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,REGORAFENIB,4,False,True,match,False
+3815,CHEMBL4216467,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Stem cell growth factor receptor inhibitor,CIViC;CKB-CORE;ChEMBL;Drug Repurposing Hub;GuideToPharmacology;TTD,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,RIPRETINIB,4,False,True,match,False
+3815,CHEMBL276711,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,Stem cell growth factor receptor inhibitor,,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,SEMAXANIB,3,False,False,match,False
+3815,CHEMBL4650333,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Stem cell growth factor receptor inhibitor,ChEMBL,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,SERALUTINIB,3,False,False,match,False
+3815,CHEMBL482767,unclear,False,DGIdb,1,nan,,DTC,,KIT,2,up_in_balding,inhibit,True,5.276,SNS-314,1,False,False,unclear,False
+3815,CHEMBL1336,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Stem cell growth factor receptor inhibitor,CGI;CIViC;CKB-CORE;ChEMBL;ClinPGx;DoCM;Drug Repurposing Hub;GuideToPharmacology;OncoKB;TALC;TEND;TTD;TdgClinicalTrial,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,SORAFENIB,4,False,True,match,False
+3815,CHEMBL1725279,unclear,False,DGIdb,1,nan,,DTC,,KIT,2,up_in_balding,inhibit,True,5.276,SP-600125,0,False,False,unclear,False
+3815,CHEMBL1721885,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Stem cell growth factor receptor inhibitor,ChEMBL,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,SU-014813,2,False,False,match,False
+3815,CHEMBL535,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Stem cell growth factor receptor inhibitor,CGI;CIViC;CKB-CORE;COSMIC;ChEMBL;ClinPGx;DoCM;Drug Repurposing Hub;GuideToPharmacology;MyCancerGenome;MyCancerGenomeClinicalTrial;OncoKB;TALC;TEND;TdgClinicalTrial,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,SUNITINIB,4,False,True,match,False
+3815,CHEMBL124660,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Stem cell growth factor receptor inhibitor,ChEMBL;DTC,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,TANDUTINIB,2,False,False,match,False
+3815,CHEMBL2079588,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,Stem cell growth factor receptor inhibitor,,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,TELATINIB,2,False,False,match,False
+3815,CHEMBL1289494,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Stem cell growth factor receptor inhibitor,ChEMBL,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,TIVOZANIB,4,False,True,match,False
+3815,CHEMBL13608,inhibit,False,DGIdb,1,inhibitor,,ChEMBL,,KIT,2,up_in_balding,inhibit,True,5.276,TOCERANIB,2,False,False,match,False
+3815,CHEMBL101253,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,Stem cell growth factor receptor inhibitor,,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,VATALANIB,3,False,False,match,False
+3815,CHEMBL3137309,unclear,False,DGIdb,1,nan,,CKB-CORE,,KIT,2,up_in_balding,inhibit,True,5.276,VENETOCLAX,4,False,True,unclear,False
+3815,CHEMBL5095202,inhibit,False,DGIdb,1,inhibitor,,GuideToPharmacology,,KIT,2,up_in_balding,inhibit,True,5.276,VIMSELTINIB,3,False,False,match,False
+3815,CHEMBL3545402,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Stem cell growth factor receptor inhibitor,ChEMBL;TTD,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,XL-820,2,False,False,match,False
+3815,CHEMBL5314391,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Stem cell growth factor receptor inhibitor,ChEMBL,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,XL-999,2,False,False,match,False
+688,CHEMBL265686,unclear,False,DGIdb,1,nan,,DTC,,KLF5,1,up_in_balding,inhibit,True,2.916,CHEMBL265686,0,False,False,unclear,False
+688,CHEMBL405317,unclear,False,DGIdb,1,nan,,DTC,,KLF5,1,up_in_balding,inhibit,True,2.916,CHEMBL405317,0,False,False,unclear,False
+688,CHEMBL530049,unclear,False,DGIdb,1,nan,,DTC,,KLF5,1,up_in_balding,inhibit,True,2.916,CHEMBL530049,0,False,False,unclear,False
+3915,CHEMBL2095222,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,HYDROLYTIC ENZYME;cleavage,Laminin hydrolytic enzyme,ChEMBL,PROTEIN COMPLEX GROUP,LAMC1,1,up_in_balding,inhibit,True,3.243,OCRIPLASMIN,4,False,True,match,True
+55366,CHEMBL3990031,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,RSPO3-LGR4 inhibitor,ChEMBL,PROTEIN-PROTEIN INTERACTION,LGR4,1,down_in_balding,activate,True,-3.427,ROSMANTUZUMAB,3,False,False,MISMATCH,True
+4035,CHEMBL1089636,unclear,False,ChEMBL;DGIdb;OpenTargets,3,BINDING AGENT;binder,Prolow-density lipoprotein receptor-related protein 1 binding agent,ChEMBL,SINGLE PROTEIN,LRP1,1,up_in_balding,inhibit,True,3.592,ANG1005,3,False,False,unclear,False
+65108,CHEMBL265582,unclear,False,DGIdb,1,nan,,NCI,,MARCKSL1,2,down_in_balding,activate,True,-4.885,TNF-ALPHA,0,False,False,unclear,False
+5295,CHEMBL2396661,inhibit,False,DGIdb,1,inhibitor,,ClearityFoundationBiomarkers;MyCancerGenome;MyCancerGenomeClinicalTrial,,PIK3R1,1,up_in_balding,inhibit,True,2.917,ALPELISIB,4,False,True,match,False
+5295,CHEMBL1922094,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,PI3-kinase class I inhibitor,,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,APITOLISIB,2,False,False,match,True
+5295,CHEMBL2165191,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,PI3-kinase class I inhibitor,,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,AZD-6482,2,False,False,match,True
+5295,CHEMBL3218578,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,PI3-kinase class I inhibitor,ChEMBL,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,BGT-226 FREE BASE,2,False,False,match,True
+5295,CHEMBL2017974,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,PI3-kinase class I inhibitor,,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,BUPARLISIB,3,False,False,match,True
+5295,CHEMBL3218576,inhibit,False,DGIdb,1,inhibitor,,ClearityFoundationBiomarkers;MyCancerGenome;MyCancerGenomeClinicalTrial,,PIK3R1,1,up_in_balding,inhibit,True,2.917,COPANLISIB,4,False,True,match,False
+5295,CHEMBL1879463,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,PI3-kinase class I inhibitor,,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,DACTOLISIB,3,False,False,match,True
+5295,CHEMBL3545248,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,PI3-kinase class I inhibitor,ChEMBL,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,DS-7423,1,False,False,match,True
+5295,CHEMBL592445,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,PI3-kinase class I inhibitor,,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,GEDATOLISIB,3,False,False,match,True
+5295,CHEMBL3544966,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,PI3-kinase class I inhibitor,,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,GSK-1059615,1,False,False,match,True
+5295,CHEMBL1852688,inhibit,False,DGIdb,1,inhibitor,,MyCancerGenome,,PIK3R1,1,up_in_balding,inhibit,True,2.917,INFIGRATINIB,4,False,True,match,False
+5295,CHEMBL1684984,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,PI3-kinase class I inhibitor,,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,IZORLISIB,2,False,False,match,True
+5295,CHEMBL1236962,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,PI3-kinase class I inhibitor,,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,OMIPALISIB,2,False,False,match,True
+5295,CHEMBL5095025,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,PI3-kinase class I inhibitor,ChEMBL,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,PANULISIB,2,False,False,match,True
+5295,CHEMBL3813842,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,PI3-kinase class I inhibitor,,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,PAXALISIB,2,False,False,match,True
+5295,CHEMBL1234354,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,PI3-kinase class I inhibitor,,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,PF-04691502,2,False,False,match,True
+5295,CHEMBL521851,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,PI3-kinase class I inhibitor,,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,PICTILISIB,2,False,False,match,True
+5295,CHEMBL3360203,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,PI3-kinase class I inhibitor,ChEMBL,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,PILARALISIB,2,False,False,match,True
+5295,CHEMBL4596972,inhibit,True,ChEMBL;DGIdb,2,INHIBITOR;inhibitor,PI3-kinase class I inhibitor,ChEMBL,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,PUQUITINIB,1,False,False,match,True
+5295,CHEMBL3545006,inhibit,True,ChEMBL;DGIdb,2,INHIBITOR;inhibitor,PI3-kinase class I inhibitor,ChEMBL,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,PWT-33587,1,False,False,match,True
+5295,CHEMBL50,inhibit,False,DGIdb,1,inhibitor,,MyCancerGenome,,PIK3R1,1,up_in_balding,inhibit,True,2.917,QUERCETIN,3,False,False,match,False
+5295,CHEMBL2219421,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,PI3-kinase class I inhibitor,,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,RECILISIB,2,False,False,match,True
+5295,CHEMBL4297181,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,PI3-kinase class I inhibitor,ChEMBL,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,SAMOTOLISIB,2,False,False,match,True
+5295,CHEMBL2326966,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,PI3-kinase class I inhibitor,ChEMBL,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,SF-1126,2,False,False,match,True
+5295,CHEMBL411907,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,PI3-kinase class I inhibitor,,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,SONOLISIB,2,False,False,match,True
+5295,CHEMBL2387080,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,PI3-kinase class I inhibitor,,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,TASELISIB,3,False,False,match,True
+5295,CHEMBL3545366,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,PI3-kinase class I inhibitor,ChEMBL,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,VOXTALISIB,2,False,False,match,True
+5295,CHEMBL3393066,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,PI3-kinase class I inhibitor,ChEMBL,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,VS-5584,1,False,False,match,True
+5295,CHEMBL3545385,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,PI3-kinase class I inhibitor,ChEMBL,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,WX-037,1,False,False,match,True
+5295,CHEMBL586702,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,PI3-kinase class I inhibitor,,PROTEIN COMPLEX GROUP,PIK3R1,1,up_in_balding,inhibit,True,2.917,ZSTK-474,2,False,False,match,True
+5550,CHEMBL3137344,unclear,False,DGIdb,1,nan,,TTD,,PREP,1,down_in_balding,activate,True,-5.248,LATIGLUTENASE,2,False,False,unclear,False
+5730,CHEMBL345524,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Prostaglandin-H2 D-isomerase inhibitor,ChEMBL,SINGLE PROTEIN,PTGDS,2,up_in_balding,inhibit,True,6.362,ANTRAFENINE,4,True,False,match,False
+5788,CHEMBL2109480,unclear,False,ChEMBL;DGIdb;OpenTargets,3,BINDING AGENT;binder,Leukocyte common antigen binding agent,ChEMBL,SINGLE PROTEIN,PTPRC,1,up_in_balding,inhibit,True,3.312,AHN-12,1,False,False,unclear,False
+5788,CHEMBL2109630,unclear,False,ChEMBL;DGIdb;OpenTargets,3,BINDING AGENT;binder,Leukocyte common antigen binding agent,ChEMBL,SINGLE PROTEIN,PTPRC,1,up_in_balding,inhibit,True,3.312,BC8 131I,2,False,False,unclear,False
+5788,CHEMBL204543,unclear,False,DGIdb,1,nan,,DTC,,PTPRC,1,up_in_balding,inhibit,True,3.312,CHEMBL204543,0,False,False,unclear,False
+5788,CHEMBL71595,unclear,False,DGIdb,1,nan,,DTC,,PTPRC,1,up_in_balding,inhibit,True,3.312,HYDROGEN PEROXIDE,4,False,True,unclear,False
+6275,CHEMBL603759,unclear,False,DGIdb,1,nan,,DTC,,S100A4,2,up_in_balding,inhibit,True,5.06,CHEMBL603759,0,False,False,unclear,False
+6275,CHEMBL178,unclear,False,DGIdb,1,nan,,DTC,,S100A4,2,up_in_balding,inhibit,True,5.06,DAUNORUBICIN,4,False,True,unclear,False
+6382,CHEMBL1743031,unclear,False,ChEMBL;DGIdb;OpenTargets,3,BINDING AGENT;binder,Syndecan-1 binding agent,ChEMBL,SINGLE PROTEIN,SDC1,2,down_in_balding,activate,True,-5.604,INDATUXIMAB RAVTANSINE,2,False,False,unclear,False
+7042,CHEMBL4298024,unclear,False,ChEMBL;DGIdb;OpenTargets,3,BINDING AGENT;binder,Transforming growth factor beta binding agent,ChEMBL,PROTEIN FAMILY,TGFB2,1,down_in_balding,activate,True,-4.698,BINTRAFUSP ALFA,3,False,False,unclear,True
+7042,CHEMBL1743022,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Transforming growth factor beta-2 inhibitor,ChEMBL,SINGLE PROTEIN,TGFB2,1,down_in_balding,activate,True,-4.698,FRESOLIMUMAB,2,False,False,MISMATCH,False
+7042,CHEMBL2108967,inhibit,True,ChEMBL;DGIdb,2,INHIBITOR;inhibitor,Transforming growth factor beta-2 inhibitor,ChEMBL,SINGLE PROTEIN,TGFB2,1,down_in_balding,activate,True,-4.698,LERDELIMUMAB,3,False,False,MISMATCH,False
+7042,CHEMBL3039545,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Transforming growth factor beta inhibitor,ChEMBL,PROTEIN FAMILY,TGFB2,1,down_in_balding,activate,True,-4.698,LUSPATERCEPT,4,False,True,MISMATCH,True
+7042,CHEMBL2108345,inhibit,True,OpenTargets,1,ANTISENSE INHIBITOR,Transforming growth factor beta-2 mRNA antisense inhibitor,,,TGFB2,1,down_in_balding,activate,True,-4.698,TRABEDERSEN,3,False,False,MISMATCH,False
+3371,CHEMBL2109582,unclear,False,ChEMBL;DGIdb,2,BINDING AGENT;binder,Tenascin binding agent,ChEMBL,SINGLE PROTEIN,TNC,2,down_in_balding,activate,True,-4.903,81C6 131I,2,False,False,unclear,False
+3371,CHEMBL2109583,unclear,False,ChEMBL;DGIdb;OpenTargets,3,OTHER;other/unknown,Tenascin other,ChEMBL,SINGLE PROTEIN,TNC,2,down_in_balding,activate,True,-4.903,F16IL2,2,False,False,unclear,False
+3371,CHEMBL2109584,unclear,False,ChEMBL;DGIdb,2,BINDING AGENT;binder,Tenascin binding agent,ChEMBL,SINGLE PROTEIN,TNC,2,down_in_balding,activate,True,-4.903,F16SIP 131I,2,False,False,unclear,False
+3371,CHEMBL1743077,unclear,False,ChEMBL;DGIdb;OpenTargets,3,OTHER;other/unknown,Tenascin other,ChEMBL,SINGLE PROTEIN,TNC,2,down_in_balding,activate,True,-4.903,TENATUMOMAB,2,False,False,unclear,False
+7306,CHEMBL2108734,unclear,False,ChEMBL;DGIdb;OpenTargets,3,OTHER;other/unknown,"5,6-dihydroxyindole-2-carboxylic acid oxidase other",ChEMBL,SINGLE PROTEIN,TYRP1,2,up_in_balding,inhibit,True,5.085,FLANVOTUMAB,2,False,False,unclear,False

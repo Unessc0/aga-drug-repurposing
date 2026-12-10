@@ -1,0 +1,36 @@
+drug,drug_name,best_tier,curated,max_abs_z,n_sources,targets,target_genes,n_targets,tier1_targets,mechanisms,group_target_only,dgidb_sources,positive_control_only,rank,percentile
+CHEMBL2095222,OCRIPLASMIN,1,True,3.243,3,COL1A1(inhibit);COL1A2(inhibit);COL3A1(inhibit);COL6A1(inhibit);LAMC1(inhibit),COL1A1;COL1A2;COL3A1;COL6A1;LAMC1,5,LAMC1,Collagen hydrolytic enzyme;Laminin hydrolytic enzyme,True,ChEMBL,False,1,0.02857
+CHEMBL3137309,VENETOCLAX,1,True,3.049,3,BCL2(inhibit),BCL2,1,BCL2,Apoptosis regulator Bcl-2 inhibitor,False,CGI;CIViC;ChEMBL;Drug Repurposing Hub;GuideToPharmacology;TTD,False,2,0.05714
+CHEMBL3183409,APALUTAMIDE,1,True,2.952,3,AR(inhibit),AR,1,AR,Androgen Receptor antagonist,False,CGI;CIViC;ChEMBL;Drug Repurposing Hub;GuideToPharmacology;TTD;TdgClinicalTrial,True,3,0.08571
+CHEMBL409,BICALUTAMIDE,1,True,2.952,3,AR(inhibit),AR,1,AR,Androgen Receptor antagonist,False,CGI;CIViC;ChEMBL;DTC;Drug Repurposing Hub;GuideToPharmacology;TEND;TTD;TdgClinicalTrial,True,3,0.08571
+CHEMBL3590187,CLASCOTERONE,1,True,2.952,3,AR(inhibit),AR,1,AR,Androgen Receptor antagonist,False,ChEMBL;Drug Repurposing Hub;GuideToPharmacology;TTD;TdgClinicalTrial,True,3,0.08571
+CHEMBL4297185,DAROLUTAMIDE,1,True,2.952,3,AR(inhibit),AR,1,AR,Androgen Receptor antagonist,False,CancerCommons;ChEMBL;Drug Repurposing Hub;GuideToPharmacology,True,3,0.08571
+CHEMBL1082407,ENZALUTAMIDE,1,True,2.952,3,AR(inhibit),AR,1,AR,Androgen Receptor antagonist,False,CGI;CIViC;CancerCommons;ChEMBL;DTC;Drug Repurposing Hub;GuideToPharmacology;TTD;TdgClinicalTrial,True,3,0.08571
+CHEMBL806,FLUTAMIDE,1,True,2.952,3,AR(inhibit),AR,1,AR,Androgen Receptor antagonist,False,CGI;CIViC;ChEMBL;DTC;Drug Repurposing Hub;GuideToPharmacology;TEND;TTD;TdgClinicalTrial,True,3,0.08571
+CHEMBL1274,NILUTAMIDE,1,True,2.952,3,AR(inhibit),AR,1,AR,Androgen Receptor antagonist,False,CIViC;ChEMBL;DTC;Drug Repurposing Hub;GuideToPharmacology;TEND;TTD;TdgClinicalTrial,True,3,0.08571
+CHEMBL254328,ABIRATERONE,1,True,2.952,2,AR(inhibit),AR,1,AR,Androgen Receptor antagonist,False,,True,3,0.08571
+CHEMBL113,CAFFEINE,1,False,3.116,1,ITPR1(inhibit),ITPR1,1,ITPR1,,False,Drug Repurposing Hub;GuideToPharmacology,False,11,0.3143
+CHEMBL271227,ABIRATERONE ACETATE,1,False,2.952,1,AR(inhibit),AR,1,AR,,False,CGI;CIViC;ChEMBL,True,12,0.3429
+CHEMBL1276308,MIFEPRISTONE,1,False,2.952,1,AR(inhibit),AR,1,AR,,False,DTC;Drug Repurposing Hub;GuideToPharmacology,True,12,0.3429
+CHEMBL2396661,ALPELISIB,1,False,2.917,1,PIK3R1(inhibit),PIK3R1,1,PIK3R1,,False,ClearityFoundationBiomarkers;MyCancerGenome;MyCancerGenomeClinicalTrial,False,14,0.4
+CHEMBL3218576,COPANLISIB,1,False,2.917,1,PIK3R1(inhibit),PIK3R1,1,PIK3R1,,False,ClearityFoundationBiomarkers;MyCancerGenome;MyCancerGenomeClinicalTrial,False,14,0.4
+CHEMBL1852688,INFIGRATINIB,1,False,2.917,1,PIK3R1(inhibit),PIK3R1,1,PIK3R1,,False,MyCancerGenome,False,14,0.4
+CHEMBL2108709,COLLAGENASE CLOSTRIDIUM HISTOLYTICUM,2,True,5.803,3,COL1A1(inhibit);COL1A2(inhibit);COL3A1(inhibit);COL6A1(inhibit),COL1A1;COL1A2;COL3A1;COL6A1,4,,Collagen hydrolytic enzyme,True,ChEMBL;TEND;TdgClinicalTrial,False,17,0.4857
+CHEMBL636,RIVASTIGMINE,2,True,5.334,3,BCHE(inhibit),BCHE,1,,Cholinesterases; ACHE & BCHE inhibitor,True,ChEMBL;Drug Repurposing Hub;GuideToPharmacology;TEND;TdgClinicalTrial,False,18,0.5143
+CHEMBL95,TACRINE,2,True,5.334,3,BCHE(inhibit),BCHE,1,,Cholinesterases; ACHE & BCHE inhibitor,True,ChEMBL;Drug Repurposing Hub;GuideToPharmacology,False,18,0.5143
+CHEMBL4204794,AVAPRITINIB,2,True,5.276,3,KIT(inhibit),KIT,1,,Stem cell growth factor receptor inhibitor,False,CIViC;CKB-CORE;ChEMBL;ClinPGx;Drug Repurposing Hub;GuideToPharmacology;OncoKB;TTD,False,20,0.5714
+CHEMBL1421,DASATINIB ANHYDROUS,2,True,5.276,3,KIT(inhibit),KIT,1,,Stem cell growth factor receptor inhibitor,False,CGI;CIViC;CKB-CORE;CancerCommons;ChEMBL;DoCM;Drug Repurposing Hub;MyCancerGenomeClinicalTrial;TALC;TEND;TdgClinicalTrial,False,20,0.5714
+CHEMBL941,IMATINIB,2,True,5.276,3,KIT(inhibit),KIT,1,,Stem cell growth factor receptor inhibitor,False,CGI;CIViC;CKB-CORE;COSMIC;ChEMBL;ClinPGx;DoCM;Drug Repurposing Hub;FDA;MOAlmanac;MyCancerGenome;MyCancerGenomeClinicalTrial;OncoKB;TALC;TEND;TTD;TdgClinicalTrial,False,20,0.5714
+CHEMBL608533,MIDOSTAURIN,2,True,5.276,3,KIT(inhibit),KIT,1,,Stem cell growth factor receptor inhibitor,False,CIViC;CKB-CORE;ChEMBL;ClinPGx;Drug Repurposing Hub;FDA;MyCancerGenome;MyCancerGenomeClinicalTrial,False,20,0.5714
+CHEMBL477772,PAZOPANIB,2,True,5.276,3,KIT(inhibit),KIT,1,,Stem cell growth factor receptor inhibitor,False,ChEMBL;Drug Repurposing Hub;GuideToPharmacology;MyCancerGenome;MyCancerGenomeClinicalTrial;TALC;TTD,False,20,0.5714
+CHEMBL3813873,PEXIDARTINIB,2,True,5.276,3,KIT(inhibit),KIT,1,,Stem cell growth factor receptor inhibitor,False,CKB-CORE;CancerCommons;ChEMBL;Drug Repurposing Hub;GuideToPharmacology;MyCancerGenome;TTD,False,20,0.5714
+CHEMBL576982,QUIZARTINIB,2,True,5.276,3,KIT(inhibit),KIT,1,,Stem cell growth factor receptor inhibitor,False,CKB-CORE;ChEMBL;DoCM;Drug Repurposing Hub;GuideToPharmacology,False,20,0.5714
+CHEMBL1946170,REGORAFENIB,2,True,5.276,3,KIT(inhibit),KIT,1,,Stem cell growth factor receptor inhibitor,False,CGI;CIViC;CKB-CORE;ChEMBL;Drug Repurposing Hub;MyCancerGenome;MyCancerGenomeClinicalTrial;OncoKB;TALC;TTD,False,20,0.5714
+CHEMBL4216467,RIPRETINIB,2,True,5.276,3,KIT(inhibit),KIT,1,,Stem cell growth factor receptor inhibitor,False,CIViC;CKB-CORE;ChEMBL;Drug Repurposing Hub;GuideToPharmacology;TTD,False,20,0.5714
+CHEMBL1336,SORAFENIB,2,True,5.276,3,KIT(inhibit),KIT,1,,Stem cell growth factor receptor inhibitor,False,CGI;CIViC;CKB-CORE;ChEMBL;ClinPGx;DoCM;Drug Repurposing Hub;GuideToPharmacology;OncoKB;TALC;TEND;TTD;TdgClinicalTrial,False,20,0.5714
+CHEMBL535,SUNITINIB,2,True,5.276,3,KIT(inhibit),KIT,1,,Stem cell growth factor receptor inhibitor,False,CGI;CIViC;CKB-CORE;COSMIC;ChEMBL;ClinPGx;DoCM;Drug Repurposing Hub;GuideToPharmacology;MyCancerGenome;MyCancerGenomeClinicalTrial;OncoKB;TALC;TEND;TdgClinicalTrial,False,20,0.5714
+CHEMBL1289494,TIVOZANIB,2,True,5.276,3,KIT(inhibit),KIT,1,,Stem cell growth factor receptor inhibitor,False,ChEMBL,False,20,0.5714
+CHEMBL94,PHYSOSTIGMINE,2,False,5.334,1,BCHE(inhibit),BCHE,1,,,False,Drug Repurposing Hub;GuideToPharmacology,False,32,0.9143
+CHEMBL1115,PYRIDOSTIGMINE,2,False,5.334,1,BCHE(inhibit),BCHE,1,,,False,Drug Repurposing Hub;GuideToPharmacology,False,32,0.9143
+CHEMBL1289926,AXITINIB,2,False,5.276,1,KIT(inhibit),KIT,1,,,False,CKB-CORE;CancerCommons;Drug Repurposing Hub;MyCancerGenome;TALC;TdgClinicalTrial,False,34,0.9714
+CHEMBL255863,NILOTINIB,2,False,5.276,1,KIT(inhibit),KIT,1,,,False,CGI;CIViC;CKB-CORE;COSMIC;CancerCommons;Drug Repurposing Hub;MyCancerGenomeClinicalTrial,False,34,0.9714

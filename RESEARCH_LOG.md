@@ -293,4 +293,85 @@ Examples, grouped (direction in balding scalp):
 `results/robust_genes.csv`: 89 genes significant (FDR<0.05) in both datasets, same direction (31 up, 58 down in balding),
 plus `results/gwas/gwas_genes.csv` (747 GWAS genes).
 
-### Phase 2 status: done. Phase 3 not started (waiting for go-ahead). `claude.md` updated with Track A / Track B.
+### Phase 2 status: done. `claude.md` updated with Track A / Track B.
+
+## 2026-12-10 — Phase 3 start: tools available, and the plan (fixed before any drug results)
+
+### Tools (dead ends first)
+- **CLUE (clue.io) cannot be queried here**: its API answers `401 User Key must be specified` without an account key.
+  Lists are ready for a manual CLUE run (`results/top150_up.txt`, `top150_down.txt`).
+- **SigCom LINCS** (Ma'ayan lab, LINCS 2020 data): gene mapping works (300/300 genes) but the search backend
+  returns `503 no available server`. Script 14 retries it and uses it if it answers.
+- iLINCS: the API needs an uploaded signature file and its API spec is not reachable; not pursued.
+- **Used for Track A: L1000CDS2** (Ma'ayan lab; LINCS L1000 chemical signatures, ~2015 release). Accepts up/down
+  gene lists, reverse mode, returns the **top 50** reversing signatures with cell line, dose and time.
+- Track B sources: **ChEMBL** REST (curated mechanisms of action, approval phase, topical flag), **Open Targets**
+  GraphQL (API 26.9; `knownDrugs` was replaced by `drugAndClinicalCandidates`), **DGIdb** v5 GraphQL.
+
+### Track B plan
+- **Gene set** = robust genes (89) ∪ GWAS-overlap nearest genes (65) ∪ AR (forced positive control; AR is already
+  in the 65: consensus logFC +0.19, FDR 0.03). Direction = sign in the consensus signature.
+- **Structural genes cannot be "activated"** (down because follicle cells are lost, not drug targets):
+  symbols matching KRT*, KRTAP*, TCHH*, S100A3, DSG*, DSC* (desmosome adhesion), LCE*, SPRR*, IVL, LOR, FLG*,
+  CDSN, PADI3, HRNR, RPTN. In our set this removes KRT16, KRT32, TCHH, DSC2, DSG3 from the activate side.
+  Signalling genes stay (Wnt pathway, LHX2, TWIST1, EDN2, BMPs...).
+- **Evidence tier of a target**: Tier 1 = GWAS nearest gene + consensus expression change (the 65, incl. the 5 robust
+  ones that are also GWAS genes). Tier 2 = expression only (robust in both datasets, no GWAS).
+- **Direction rule** (drug action vs gene direction): gene up in balding needs INHIBITOR, ANTAGONIST, BLOCKER,
+  NEGATIVE ALLOSTERIC MODULATOR, INVERSE AGONIST, DEGRADER, ANTISENSE/RNAi INHIBITOR, HYDROLYTIC/PROTEOLYTIC ENZYME
+  (degrades the target); gene down needs AGONIST, PARTIAL AGONIST, ACTIVATOR, POSITIVE ALLOSTERIC MODULATOR,
+  OPENER, STABILISER, EXOGENOUS PROTEIN/GENE (replacement). DGIdb types mapped the same way. Anything else
+  (MODULATOR, BINDING AGENT, no type) = direction unclear → not ranked.
+- **Approved** = ChEMBL max_phase 4, not withdrawn; salts merged to the parent molecule.
+- **Link quality**: "curated" = ChEMBL mechanism of action (Open Targets is built from ChEMBL, so it is a cross-check,
+  not independent); otherwise "DGIdb only".
+- **Ranking** of approved, direction-matched drugs, in order: (1) best tier among matched targets,
+  (2) appears in Track A too (both-tracks), (3) curated link, (4) strongest expression evidence of the matched
+  target (|consensus z|), (5) number of sources. Ties on (1)–(4) share a rank.
+- **Positive control gate**: bicalutamide and clascoterone must rank in the top 10 % of the Track B ranking.
+  If not, stop and debug before any shortlist.
+
+### Track A plan
+- L1000CDS2, reverse mode, gene-set method, the two top-150 lists. Per drug: number of the top-50 signatures,
+  cell lines, doses, times, best score. Approved status via PubChem CID → ChEMBL (UniChem), name as fallback.
+- Sensitivity: rerun with only the genes that survived all 5 leave-one-man-out reruns (103 up / 110 down).
+- Gene coverage: how many signature genes are in the L1000 "BING" space CLUE scores.
+
+### Shortlist rules
+- Top 10 by the Track B ranking. **Drugs whose only matched target is AR are positive controls**: reported with
+  their ranks, not given shortlist slots (they test the pipeline; anti-androgens are already the known mechanism).
+- **At most 2 drugs per target gene**, so one target (e.g. a kinase hit by many cancer drugs) cannot fill the list.
+- Per drug: target gene(s), tier, direction check, both-tracks flag, approved use (ATC class), PubMed hits for
+  hair (`"drug"[tiab] AND (alopecia[mh] OR alopecia[tiab] OR hair[tiab] OR scalp[tiab])`) and skin, top
+  PubMed "Best Match" paper for the hair query (automatic pick, not curated), and topical use:
+  "yes" = an approved topical product exists (ChEMBL); "plausible" = small molecule ≤500 Da (skin-penetration rule of thumb);
+  "unlikely" = >500 Da or a protein/antibody.
+
+## 2026-12-10 — Track B results (`scripts/11–13`, `results/trackB/`)
+
+- Gene set: 149 genes (89 robust + 65 GWAS-overlap, 5 in both; AR already among the 65). Tier 1: 65, tier 2: 84.
+  Want inhibit: 64 genes, activate: 85. Blocked from "activate" as structural: KRT32, TCHH, DSC2, KRT16, DSG3.
+- Data pulled (2026-12-10): Open Targets + ChEMBL for all 149 genes; DGIdb found 125/149 genes (1,551 interactions);
+  721 ChEMBL molecules. 831 DGIdb interactions could not be tied to a single ChEMBL molecule (mostly unnamed screening
+  compounds); only 2 of those were approved drugs with a stated action.
+- 740 drug-gene pairs; 159 involve approved drugs → 42 direction-matched, 16 mismatched, 101 direction unclear
+  (almost all DGIdb screening hits without an action type, e.g. ~90 drugs listed against AR).
+- **35 approved, direction-matched drugs ranked** (tier 1: 16, tier 2: 19).
+- **Positive-control gate: PASSED.** Bicalutamide and clascoterone rank 3 of 35 (top 8.6 %), tied with the other
+  AR antagonists (apalutamide, darolutamide, enzalutamide, flutamide, nilutamide, abiraterone). All 15 approved AR
+  *agonists* (testosterone esters, nandrolone, oxandrolone, danazol, ...) are correctly rejected as direction mismatches.
+  Caveat: this mostly checks the plumbing (lookup, approval filter, direction logic). AR was forced in and is a
+  tier-1 gene, so its antagonists were always going to rank high; it is not independent validation. They pass by a
+  small margin (8.6 % vs the 10 % bar) because two drugs rank above them.
+- Clarification of the plan: the gate uses the Track-B-only ranking; the both-tracks tie-breaker is applied in the shortlist step (15).
+- **Problems seen in the ranking (rules kept as fixed in advance, problems flagged, not fixed post hoc):**
+  - #1 **ocriplasmin** and #17 **collagenase** are protein-cutting enzymes that degrade collagen/laminin. They rank via
+    collagen genes (COL1A1, COL1A2, COL3A1, COL6A1; tier 2) and LAMC1 (laminin, a tier-1 GWAS gene). These are structural
+    genes too: up because bald scalp is more scar-like, and digesting them is not a drug reversing a gene programme. The
+    structural-gene rule only covered the "activate" side. Candidate rule change for the user to decide.
+  - Mechanisms annotated to a protein *group* (`group_target_only`): ocriplasmin, collagenase (collagen group),
+    rivastigmine/tacrine (cholinesterase group; these do genuinely inhibit BCHE).
+  - Single uncurated links: caffeine → ITPR1 (Drug Repurposing Hub, Guide to Pharmacology); alpelisib, copanlisib,
+    infigratinib → PIK3R1 (infigratinib is an FGFR inhibitor; its PIK3R1 link looks wrong).
+  - Tier 2 is dominated by 14 cancer kinase inhibitors that hit KIT (KIT is up in balding; mast-cell gene). These are
+    serious systemic drugs; KIT inhibition is also known to whiten hair.
