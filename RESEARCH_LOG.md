@@ -480,3 +480,108 @@ Honest read: every tier-1 slot now rests on an uncurated DGIdb link (caffeine–
 curated part of Track B, besides AR, is BCHE and KIT inhibitors, both expression-only. This shortlist is weak.
 
 Pending: the user will supply a CLUE export; Track A will then be rerun on it.
+
+## 2026-12-10 — Phase 3b: human scalp single-cell datasets with AGA (search only, `scripts/16_sc_dataset_search.py`)
+
+### How the search was done
+- **GEO** (E-utilities): 84 human series match alopecia/hair-follicle/scalp + single-cell terms. Only 2 mention AGA
+  (GSE198913, GSE287304); both are cultured dermal sheath cup / DP / upper-sheath cells from pattern-hair-loss patients
+  undergoing cell therapy, with **no non-AGA comparison**. Not usable.
+- **CELLxGENE** (curation API, 2,306 public datasets): 4 human datasets with scalp tissue; **none has an alopecia
+  label** (BCC/normal skin, a face/scalp Visium slide, normal skin).
+- **PubMed** (42 papers for alopecia + single-cell; 13 with AGA in the title) plus Europe PMC text-mined accessions.
+  Accessions from the AGA papers were checked in GEO:
+  - GSE212450 (Ober-Reynolds 2023) is healthy scalp + alopecia areata, **no AGA**. It is reused by An et al. 2025/2026
+    and Zheng 2024, so those "AGA single-cell" papers have no human AGA cells.
+  - GSE227784, GSE269455, GSE295410 are mouse.
+- **Literature/web search** (subagent; every number below re-checked against full text, SRA or GEO by script, except
+  where marked).
+- Dead ends:
+  - GSA-Human (NGDC) and CNGB pages are JavaScript-only, so the access type of HRA/CNP accessions **could not be
+    confirmed by script**.
+  - Europe PMC full text failed (HTTP 500) for the two reference atlases, so their cell counts are not re-checked.
+
+### Human AGA single-cell datasets found (`results/sc_datasets/datasets.csv`)
+| Study | Data | Access | Donors / design | Cells | DP | ORS | Mast |
+|---|---|---|---|---|---|---|---|
+| Li G 2026 Nat Commun (PMID 41748637) | 10x 3' v3.1, anagen follicles; HRA005629 | GSA-Human, not confirmed | 4 AGA men, balding + non-balding (**paired**), + 4 healthy men | 76,368 | **yes** | yes | not reported |
+| Luo R 2026 Adv Sci (PMID 42584938) | DNBelab C4 / MGISEQ (Methods + SRA; Results text says 10x), FUE follicular units; PRJNA1252963 | **open, raw FASTQ only** (6 runs, ~212 GB) | 3 AGA men, frontal vs occipital (**paired**) | not found | **no** (authors: lost with FUE) | yes | not reported |
+| Fu H 2025 J Inflamm Res (PMID 40463861) | snRNA-seq, follicles; HRA007210 + HRA009430 | GSA-Human, not confirmed | 3 AGA men (Norwood 5), frontal vs occipital (**paired**) | total not found (7,515 immune) | not reported | yes | not reported |
+| Wei X 2026 bioRxiv (preprint) | scRNA + scATAC; CNP0006019 (as cited by a reanalysis) | CNGB, not confirmed | conflicting counts in the reanalysis | not found | reported (unverified) | ? | reported (unverified) |
+
+- References without AGA (for cell-type annotation):
+  - Ober-Reynolds 2023 (GSE212447: 3 healthy biopsies + 3 surgical discards + 4 alopecia areata scRNA samples; open
+    per-sample matrices).
+  - Takahashi 2020 (GSE129611; details from a secondary source only).
+- Side find: Fu 2025 also has **bulk RNA-seq of 9 AGA men** (3 each Norwood 3/4/5, frontal vs occipital). It could be
+  a third bulk dataset for phase 1 (GSE78722 was null), if access is granted.
+- Not found anywhere: female pattern hair loss single-cell data, processed count matrices for any AGA dataset, AGA in
+  CELLxGENE.
+- Excluded:
+  - Mouse-only studies (Wang 2025 FASEB J; An 2025 IJMS; GSE295410).
+  - Spatial-only studies (Charoensuksira 2024/2025 GeoMx; GSE282856, GSE240637).
+  - Chen 2025 Cell Biosci (lichen planopilaris/scleroderma; AGA only in immunostaining).
+  - Clinical trial NCT07603544: recruiting, no data.
+
+**Verdict:** one dataset is usable today without asking anyone: Luo 2026 (raw reads, n = 3 pairs, no dermal papilla).
+The best dataset, Li 2026 (DP present, paired + healthy controls), depends on GSA-Human access. All cohorts are small,
+male and Chinese.
+
+## 2026-12-10 — Phase 3b plan: cell-type-specific signatures (PROPOSED, NOT RUN; needs go-ahead)
+
+Cell types: dermal papilla (DP), dermal sheath/fibroblasts, outer root sheath (ORS), mast cells. Unit of analysis =
+**donor × region × cell type pseudobulk** (cells from one person are not independent replicates).
+
+1. **Data** (script 17):
+   - Luo 2026 FASTQ from SRA.
+   - Li 2026 and Fu 2025 only if GSA-Human access is granted. The access request is the user's to make; alternatively,
+     ask the Luo authors for count matrices.
+   - Reference: Ober-Reynolds GSE212447, healthy samples only.
+2. **Counting**:
+   - Check the read structure of the Luo FASTQ first to settle 10x vs DNBelab C4, then use the matching tool
+     (STARsolo with the right whitelist, or DNBC4tools).
+   - Reference: GRCh38 + GENCODE v46 (same as phase 2).
+   - Needs Linux (WSL2 or a cloud VM) and ~32 GB RAM for the STAR index. It does not run in this Windows shell.
+3. **QC** (Python/scanpy):
+   - Per-sample filters fixed in advance: 200–6,000 genes, <20% mitochondrial (Li 2026's thresholds).
+   - Doublets: scDblFinder. Ambient RNA: SoupX (optional).
+   - Report cells per donor × region.
+4. **Cell types**:
+   - Integrate by donor (Harmony).
+   - Label transfer from the healthy Ober-Reynolds reference (CellTypist), confirmed by markers fixed in advance:
+     - DP: CORIN, SOX2, HHIP, WIF1
+     - Dermal sheath: ACTA2 + COL1A1 in follicle-adjacent fibroblasts
+     - Dermal fibroblasts: PDGFRA, DCN, LUM without DP/sheath markers
+     - ORS: KRT5, KRT14, KRT15 (bulge), KRT75 (companion layer)
+     - Mast cells: TPSAB1, CPA3, MS4A2, KIT
+5. **Composition first**:
+   - Cell-type proportions per donor, balding vs non-balding (paired test on log-ratio proportions).
+   - This separates "fewer follicle cells" from "same cells, different expression". It is the data-driven version of
+     the structural-gene rule, and could replace the regex.
+6. **Pseudobulk DE** (R, edgeR/limma-voom):
+   - Sum raw counts per donor × region × cell type. Keep a cell type only if every donor has ≥ 20 cells in both regions.
+   - Paired design `~ donor + region`; filterByExpr; TMM; report logFC + FDR.
+   - Expect only large effects to reach FDR < 0.05 with 3–4 pairs; flag everything as low-n.
+   - Compare each cell-type signature with the phase-1 bulk consensus (rank correlation, sign agreement).
+7. **Track A**:
+   - Per cell type, top 150 up/down (BING genes; same rules as phase 1) → L1000CDS2 (CLUE if a key or export
+     exists).
+   - Report hits per cell type and which LINCS cell line drives each. DP/sheath signatures are expected to match
+     fibroblast/ASC-like lines best.
+8. **Track B**:
+   - A target's wanted direction comes from the cell type where its *per-cell* expression changes.
+   - Genes whose bulk change is explained by composition are blocked.
+   - New evidence column: "target expressed in the affected cell type" (e.g. KIT in mast cells, BCHE, ITPR1, PIK3R1:
+     where are they?).
+   - Positive control: AR should be up in balding DP/sheath. **It cannot be tested on Luo (no DP)**, so the gate needs
+     Li 2026.
+9. **Outputs**:
+   - `results/sc/` with composition.csv, `pseudobulk_<celltype>.csv`, and top150 lists per cell type.
+   - Cell-type-annotated Track A/B results; the bulk shortlist stays as is for comparison.
+
+Risks:
+- n = 3 pairs (Luo); no DP in the only open data.
+- Mast cells and interfollicular fibroblasts will be scarce in follicle-only samples (FUE/microdissection): mast-cell
+  results may be impossible.
+- ~212 GB download and Linux compute needed.
+- Male, single-population cohorts.

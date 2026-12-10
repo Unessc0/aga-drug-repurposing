@@ -1,0 +1,6 @@
+series,gsm,characteristics,title,source,organism,library_strategy
+GSE198913,GSM5960280,"tissue: dermal sheath cup | clinical response: responder, non-responder",mixed_samples_DSC_from HE and from LE (non-demultiplexed),dermal sheath cup cells,Homo sapiens,RNA-Seq
+GSE287304,GSM8743554,"tissue: DSC, DP, UDS","DSC cells, DP cells, UDS cells from ID1, scRNA","DSC, DP, UDS",Homo sapiens,RNA-Seq
+GSE287304,GSM8743555,"tissue: DSC, DP, UDS","DSC cells, DP cells, UDS cells from ID1, FeatureBarcode","DSC, DP, UDS",Homo sapiens,OTHER
+GSE287304,GSM8743556,"tissue: DSC, DP, UDS","DSC cells, DP cells, UDS cells from ID2, scRNA","DSC, DP, UDS",Homo sapiens,RNA-Seq
+GSE287304,GSM8743557,"tissue: DSC, DP, UDS","DSC cells, DP cells, UDS cells from ID2, FeatureBarcode","DSC, DP, UDS",Homo sapiens,OTHER

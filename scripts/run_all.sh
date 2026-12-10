@@ -26,3 +26,6 @@ unset SSLKEYLOGFILE   # if set, it crashes Python's OpenSSL on Windows
 "$PY" scripts/13_trackB_rank.py        # direction check, ranking, positive-control gate (exit 2 = gate failed)
 "$PY" scripts/14_trackA_lincs.py       # LINCS reversal query (L1000CDS2), coverage, cell lines
 "$PY" scripts/15_shortlist.py          # top 10 + PubMed + topical
+
+# phase 3b: single-cell dataset search (search only; cached in data/raw/sc_search/)
+"$PY" scripts/16_sc_dataset_search.py  # GEO, CELLxGENE, PubMed/Europe PMC, SRA run info, curated table

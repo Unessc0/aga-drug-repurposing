@@ -1,0 +1,41 @@
+series,gsm,title,organism,source,characteristics,library,molecule
+GSE198913,GSM5960280,mixed_samples_DSC_from HE and from LE (non-demultiplexed),Homo sapiens,dermal sheath cup cells,"tissue: dermal sheath cup | clinical response: responder, non-responder",RNA-Seq,polyA RNA
+GSE269455,GSM8316001,Neg,Mus musculus,dorsal skin,tissue: dorsal skin | strain: C3H/HeN | cell type: whole skin | age: 25 weeks old | Sex: female | treatment: Negative (vehicle) control,RNA-Seq,polyA RNA
+GSE269455,GSM8316002,AA,Mus musculus,dorsal skin,tissue: dorsal skin | strain: C3H/HeN | cell type: whole skin | age: 25 weeks old | Sex: female | treatment: Alopecia areata model,RNA-Seq,polyA RNA
+GSE269455,GSM8316003,AA+Ab,Mus musculus,dorsal skin,tissue: dorsal skin | strain: C3H/HeN | cell type: whole skin | age: 25 weeks old | Sex: female | treatment: Alopecia areata model treated with CXCL12-neutralizing antibody,RNA-Seq,polyA RNA
+GSE287304,GSM8743554,"DSC cells, DP cells, UDS cells from ID1, scRNA",Homo sapiens,"DSC, DP, UDS","tissue: DSC, DP, UDS",RNA-Seq,polyA RNA
+GSE287304,GSM8743555,"DSC cells, DP cells, UDS cells from ID1, FeatureBarcode",Homo sapiens,"DSC, DP, UDS","tissue: DSC, DP, UDS",OTHER,protein
+GSE287304,GSM8743556,"DSC cells, DP cells, UDS cells from ID2, scRNA",Homo sapiens,"DSC, DP, UDS","tissue: DSC, DP, UDS",RNA-Seq,polyA RNA
+GSE287304,GSM8743557,"DSC cells, DP cells, UDS cells from ID2, FeatureBarcode",Homo sapiens,"DSC, DP, UDS","tissue: DSC, DP, UDS",OTHER,protein
+GSE295410,GSM8947527,Con,Mus musculus,dorsal skin,tissue: dorsal skin | strain: C3H/HeN | cell type: whole skin | age: 9 weeks old | Sex: male | treatment: Negative (vehicle) control,RNA-Seq,polyA RNA
+GSE295410,GSM8947528,TP,Mus musculus,dorsal skin,tissue: dorsal skin | strain: C3H/HeN | cell type: whole skin | age: 9 weeks old | Sex: male | treatment: Androgenetic alopecia (AGA) model,RNA-Seq,polyA RNA
+GSE295410,GSM8947529,TP+Ab,Mus musculus,dorsal skin,tissue: dorsal skin | strain: C3H/HeN | cell type: whole skin | age: 9 weeks old | Sex: male | treatment: Androgenetic alopecia (AGA) model treated with CXCL12-neutralizing antibody,RNA-Seq,polyA RNA
+GSE212447,GSM6532919,AA2_scRNA,Homo sapiens,scalp,tissue: scalp | disease state: AA | preservation: fresh | age (rounded): 25 | Sex: M,RNA-Seq,polyA RNA
+GSE212447,GSM6532920,AA4_scRNA,Homo sapiens,scalp,tissue: scalp | disease state: AA | preservation: fresh | age (rounded): 40 | Sex: F,RNA-Seq,polyA RNA
+GSE212447,GSM6532921,AA7_scRNA,Homo sapiens,scalp,tissue: scalp | disease state: AA | preservation: frozen | age (rounded): 35 | Sex: F,RNA-Seq,polyA RNA
+GSE212447,GSM6532922,AA8_scRNA,Homo sapiens,scalp,tissue: scalp | disease state: AA | preservation: frozen | age (rounded): 55 | Sex: F,RNA-Seq,polyA RNA
+GSE212447,GSM6532923,C_PB1_scRNA,Homo sapiens,scalp,tissue: scalp | disease state: C_PB | preservation: fresh | age (rounded): 30 | Sex: M,RNA-Seq,polyA RNA
+GSE212447,GSM6532924,C_PB2_scRNA,Homo sapiens,scalp,tissue: scalp | disease state: C_PB | preservation: fresh | age (rounded): 20 | Sex: F,RNA-Seq,polyA RNA
+GSE212447,GSM6532925,C_PB3_scRNA,Homo sapiens,scalp,tissue: scalp | disease state: C_PB | preservation: fresh | age (rounded): 25 | Sex: F,RNA-Seq,polyA RNA
+GSE212447,GSM6532926,C_SD1_scRNA,Homo sapiens,scalp,tissue: scalp | disease state: C_SD | preservation: fresh | age (rounded): 45 | Sex: F,RNA-Seq,polyA RNA
+GSE212447,GSM6532927,C_SD2_scRNA,Homo sapiens,scalp,tissue: scalp | disease state: C_SD | preservation: fresh | age (rounded): 45 | Sex: F,RNA-Seq,polyA RNA
+GSE212447,GSM6532928,C_SD3_scRNA,Homo sapiens,scalp,tissue: scalp | disease state: C_SD | preservation: fresh | age (rounded): 65 | Sex: M,RNA-Seq,polyA RNA
+GSE212448,GSM6532929,AA1_scATAC,Homo sapiens,scalp,tissue: scalp | disease state: AA | preservation: fresh | age (rounded): 40 | Sex: F,ATAC-seq,genomic DNA
+GSE212448,GSM6532930,AA2_scATAC,Homo sapiens,scalp,tissue: scalp | disease state: AA | preservation: fresh | age (rounded): 25 | Sex: M,ATAC-seq,genomic DNA
+GSE212448,GSM6532931,AA4_scATAC,Homo sapiens,scalp,tissue: scalp | disease state: AA | preservation: fresh | age (rounded): 40 | Sex: F,ATAC-seq,genomic DNA
+GSE212448,GSM6532932,AA7_scATAC,Homo sapiens,scalp,tissue: scalp | disease state: AA | preservation: frozen | age (rounded): 35 | Sex: F,ATAC-seq,genomic DNA
+GSE212448,GSM6532933,C_PB1_scATAC_lane1,Homo sapiens,scalp,tissue: scalp | disease state: C_PB | preservation: fresh | age (rounded): 30 | Sex: M,ATAC-seq,genomic DNA
+GSE212448,GSM6532934,C_PB1_scATAC_lane2,Homo sapiens,scalp,tissue: scalp | disease state: C_PB | preservation: fresh | age (rounded): 30 | Sex: M,ATAC-seq,genomic DNA
+GSE212448,GSM6532935,C_PB2_scATAC,Homo sapiens,scalp,tissue: scalp | disease state: C_PB | preservation: fresh | age (rounded): 20 | Sex: F,ATAC-seq,genomic DNA
+GSE212448,GSM6532936,C_PB3_scATAC,Homo sapiens,scalp,tissue: scalp | disease state: C_PB | preservation: fresh | age (rounded): 25 | Sex: F,ATAC-seq,genomic DNA
+GSE212448,GSM6532937,C_SD1_scATAC,Homo sapiens,scalp,tissue: scalp | disease state: C_SD | preservation: fresh | age (rounded): 45 | Sex: F,ATAC-seq,genomic DNA
+GSE212448,GSM6532938,C_SD2_scATAC,Homo sapiens,scalp,tissue: scalp | disease state: C_SD | preservation: fresh | age (rounded): 45 | Sex: F,ATAC-seq,genomic DNA
+GSE212448,GSM6532939,C_SD3_scATAC,Homo sapiens,scalp,tissue: scalp | disease state: C_SD | preservation: fresh | age (rounded): 65 | Sex: M,ATAC-seq,genomic DNA
+GSE212448,GSM6532940,C_SD_POOL1_scATAC_lane1,Homo sapiens,scalp,tissue: scalp | disease state: C_SD | preservation: frozen | age (rounded): multiple,ATAC-seq,genomic DNA
+GSE212448,GSM6532941,C_SD_POOL1_scATAC_lane2,Homo sapiens,scalp,tissue: scalp | disease state: C_SD | preservation: frozen | age (rounded): multiple,ATAC-seq,genomic DNA
+GSE227782,GSM7108142,P38_Ctrl,Mus musculus,Skin,tissue: Skin | age: P38 | genotype: Wildtype | treatment: No,RNA-Seq,polyA RNA
+GSE227782,GSM7108143,6month_Ctrl,Mus musculus,Skin,tissue: Skin | age: 6 months | genotype: Wildtype | treatment: No,RNA-Seq,polyA RNA
+GSE227782,GSM7108144,12month_Ctrl,Mus musculus,Skin,tissue: Skin | age: 12 months | genotype: Wildtype | treatment: No,RNA-Seq,polyA RNA
+GSE227783,GSM7108145,P28 Ctrl,Mus musculus,Skin,tissue: Skin | age: P28 | genotype: Wildtype | treatment: No,ATAC-seq,genomic DNA
+GSE227783,GSM7108146,12month Ctrl,Mus musculus,Skin,tissue: Skin | age: 12 months | genotype: Wildtype | treatment: No,ATAC-seq,genomic DNA
+GSE227783,GSM7761852,24month_Ctrl,Mus musculus,Skin,tissue: Skin | age: 24month | genotype: Wildtype | treatment: No,ATAC-seq,genomic DNA

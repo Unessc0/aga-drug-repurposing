@@ -8,8 +8,11 @@ I'm a software developer, not a biologist: explain biology briefly when it matte
 ## Pipeline (current phase in bold)
 1. Build the balding signature: genes up/down in balding vs haired scalp — done
 2. Cross-check against baldness GWAS genes (UK Biobank, Hagenaars 2017 and newer) — done
-3. Find candidate drugs, two tracks (A: LINCS/CLUE, B: target-based) — done
-4. **Validate (minoxidil/finasteride-like hits should rank well), check PubMed/ClinicalTrials.gov — not started, needs go-ahead**
+3. Find candidate drugs, two tracks (A: LINCS/CLUE, B: target-based) — done (cleanup 2026-12-10: structural genes
+   blocked both ways, venetoclax excluded; Track A to be rerun on the user's CLUE export when it arrives)
+3b. **Single-cell scalp data: search done (`results/sc_datasets/datasets.csv`); cell-type plan proposed in
+   RESEARCH_LOG, not run — needs go-ahead**
+4. Validate (minoxidil/finasteride-like hits should rank well), check PubMed/ClinicalTrials.gov — not started, needs go-ahead
 5. Write up (GitHub + bioRxiv preprint)
 
 Results and decisions so far: `RESEARCH_LOG.md`.
@@ -53,7 +56,8 @@ Track B — target-based lookup:
 - Rank by evidence: GWAS + expression > expression only; direction must match.
 - Output `results/shortlist.csv`: top 10 approved drugs with target(s), tier, direction check, both-tracks flag,
   PubMed hair/skin hits + 1 key paper, topical use.
-- CLUE needs an account API key (not available here); Track A used L1000CDS2.
+- CLUE needs an account API key (not available here); Track A used L1000CDS2. The user will supply a CLUE export:
+  when it arrives, rerun Track A on it (same reporting: hits, cell lines, both-tracks flag).
 
 ## Environment notes
 - R 4.6.2 is installed per-user and not on PATH:

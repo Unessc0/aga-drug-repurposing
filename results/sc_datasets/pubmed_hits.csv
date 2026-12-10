@@ -1,0 +1,43 @@
+pmid,year,journal,first_author,title,mentions_AGA,accessions_epmc
+42885144,2026,Expert Opin Drug Discov,Park IG,Targeting fibroimmune remodeling in androgenetic alopecia: emerging opportunities for RNA-based drug discovery.,True,
+42784576,2026,PLoS One,Gong Z,Androgenetic alopecia drugs and male infertility: Evidence from pharmacovigilance and testicular transcriptomics.,True,GSE149512;GSE45885;GSE45887
+42584938,2026,Adv Sci (Weinh),Luo R,Single-Cell Profiling Reveals a Protective WNT5A-ATF3-FOSB Signaling Axis in Hair Follicle Stem Cells During Androgenetic Alopecia.,True,
+42370170,2026,Theranostics,An S,DKK3-CKAP4 signaling drives fibroimmune remodeling and hair follicle miniaturization in androgenetic alopecia.,True,GSE212450;GSE295410
+41958248,2026,Adv Healthc Mater,Zhang J,Chitin Derivative-Based Detachable Microneedles for Effective Treatment of Androgenic Alopecia.,True,
+41748637,2026,Nat Commun,Li G,Single-cell transcriptomics reveals hair growth retardation mediated by aberrant connective tissue sheath contraction in male androgenetic alopecia.,True,
+41594927,2026,Biology (Basel),Gupta AK,The Genetic Landscape of Androgenetic Alopecia: Current Knowledge and Future Perspectives.,True,
+40724819,2025,Int J Mol Sci,An S,CXCL12 Drives Reversible Fibroimmune Remodeling in Androgenetic Alopecia Revealed by Single-Cell RNA Sequencing.,True,GSE227784
+40622121,2025,FASEB J,Wang XY,Single-Cell RNA Sequencing Highlights a Contribution of Human Amniotic Mesenchymal Stem Cells-Derived Exosomes to Androgenetic Alopecia.,True,
+40565255,2025,Int J Mol Sci,Charoensuksira S,Progenitor Cell Dynamics in Androgenetic Alopecia: Insights from Spatially Resolved Transcriptomics.,True,
+40463861,2025,J Inflamm Res,Fu H,Single-Nucleus and Bulk RNA Sequencing Reveals the Involvement of Natural Killer and CD8(+) T Cells in the Progression of Androgenetic Alopecia.,True,
+39201715,2024,Int J Mol Sci,Charoensuksira S,Disturbance of Immune Microenvironment in Androgenetic Alopecia through Spatial Transcriptomics.,True,
+38016881,2024,J Dermatol Sci,Ishimatsu-Tsuji Y,High migratory activity of dermal sheath cup cells associated with the clinical efficacy of autologous cell-based therapy for pattern hair loss.,True,
+42978450,2026,Adv Biol (Weinh),Cheng W,ROS-Responsive Hydrogel Delivery of miR-665 for Alopecia Areata: Mechanistic Insights and Translational Perspectives.,False,
+42649169,2026,Nat Commun,Yıldız-Altay Ü,Cross-species comparative spatial transcriptomics of hair follicle-T cell interactions identifies conserved drivers of cutaneous lupus erythematosus skin disease and associated hair loss.,False,GSE182825;GSE186075;GSE216645;GSE95474
+42423188,2026,Expert Rev Clin Immunol,Heidari K,"Hair follicles as immune targets: unraveling cellular players, cytokine crosstalk, and precision pathways for future therapy of alopecia areata.",False,
+42396778,2026,Expert Rev Clin Immunol,Zhuang C,Dendritic cell subsets in alopecia areata: focus on plasmacytoid dendritic cells and Langerhans cells in immune imbalance and therapeutic implications.,False,
+42325069,2026,Exp Dermatol,Shang L,Integrated Analysis of Macrophage-Associated Necroptosis in Alopecia Areata.,False,
+42190499,2026,Biomed Pharmacother,Zheng M,Venlafaxine reverses chemotherapy-induced alopecia through epithelial and dermal reprogramming at single-cell resolution.,False,
+41800692,2026,ACS Nano,Jiang S,Nanozyme Catalysis Restores Hair Follicle Integrity by Reversing Peroxisomal Collapse.,False,
+41740930,2026,J Allergy Clin Immunol,Hu BD,Comprehensive single-cell transcriptomic profiling of the scalp from patients with moderate-to-severe alopecia areata.,False,
+41602548,2025,Front Mol Biosci,Yu N,JAK-centric explainable few-shot gene-expression diagnosis framework for alopecia via MultiPLIER priors and relation-style set-to-set comparison.,False,GSE212447;GSE36169;GSE45512;GSE68801
+41297319,2025,Phytomedicine,Li X,Multi-omics identifies L-rhamnose as a metabolic regulator that enhances glycolysis to promote hair follicle growth.,False,
+40672948,2025,Front Immunol,Gay-Mimbrera J,Integrated single-cell chromatin and transcriptomic analyses of peripheral immune cells in patients with alopecia areata.,False,GSE277469
+40598627,2025,Stem Cell Res Ther,Zhou H,Causes and therapeutic limitations of clinical alopecia and the advent of human pluripotent stem cell follicular transplantation.,False,
+40531623,2025,Cell Rep,Dai Z,Single-cell analysis of temporal immune cell dynamics in alopecia areata reveals a causal role for clonally expanded CD8(+) T cells in disease.,False,
+40004031,2025,Int J Mol Sci,Kim H,The Involvement of RIPK1 in Alopecia Areata.,False,GSE269455
+39795953,2024,Int J Mol Sci,Zheng M,Differential Expression of CXCL12 in Human and Mouse Hair: Androgens Induce CXCL12 in Human Dermal Papilla and Dermal Sheath Cup.,False,GSE212450;GSE269455;GSE36169
+39483478,2024,Front Immunol,An S,Humanized CXCL12 antibody delays onset and modulates immune response in alopecia areata mice: insights from single-cell RNA sequencing.,False,
+37500727,2023,Nat Genet,Ober-Reynolds B,Integrated single-cell chromatin and transcriptomic analyses of human scalp identify gene-regulatory programs and critical cell types for hair and skin diseases.,False,
+37428932,2023,Proc Natl Acad Sci U S A,Lee EY,Functional interrogation of lymphocyte subsets in alopecia areata using single-cell RNA sequencing.,False,
+37285263,2023,Protein Cell,Zhao Q,Single-cell profiling reveals a potent role of quercetin in promoting hair regeneration.,False,
+35916125,2022,Lasers Surg Med,Hasegawa K,Single-cell transcriptome analysis of fractional CO(2) laser efficiency in treating a mouse model of alopecia.,False,
+35777117,2022,Phytomedicine,Han M,Single-cell transcriptomics reveals the natural product Shi-Bi-Man promotes hair regeneration by activating the FGF pathway in dermal papilla cells.,False,
+37118327,2021,Nat Aging,Zhang C,Escape of hair follicle stem cells causes stem cell exhaustion during aging.,False,
+32453712,2020,JCI Insight,Borcherding N,A transcriptomic map of murine and human alopecia areata.,False,GSE145095;GSE68801
+32393888,2020,Nat Cell Biol,Adam RC,NFI transcription factors provide chromatin access to maintain stem cell identity while preventing unintended lineage fate choices.,False,GSE135142;GSE135143;GSE135144;GSE135145;GSE135146;GSE61316
+32315612,2020,Dev Cell,Shin W,Dysfunction of Hair Follicle Mesenchymal Progenitors Contributes to Age-Associated Hair Loss.,False,
+26551936,2015,J Investig Dermatol Symp Proc,Bertolini M,"Toward the Clonotype Analysis of Alopecia Areata-Specific, Intralesional Human CD8+ T Lymphocytes.",False,
+10550543,1999,Differentiation,Wojcik SM,Expression of MK6a dominant-negative and C-terminal mutant transgenes in mice has distinct phenotypic consequences in the epidermis and hair follicle.,False,
+9240842,1997,Vet Pathol,O'Toole D,"Experimentally induced selenosis of adult mallard ducks: clinical signs, lesions, and toxicology.",False,
+570875,1979,Can J Comp Med,Kuo CY,Subchronic toxicity test for two thermotolerant filamentous fungi used for single cell protein production.,False,
