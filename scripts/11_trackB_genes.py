@@ -15,8 +15,11 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "results" / "trackB"
 OUT.mkdir(parents=True, exist_ok=True)
 FORCED = {"367": "AR"}  # androgen receptor, forced positive control
-# down only because follicle cells are lost; never targets for "activation"
-STRUCTURAL = re.compile(r"^(KRT\d.*|KRTAP.*|TCHH.*|S100A3|DSG\d|DSC\d|LCE.*|SPRR.*|IVL|LOR|FLG.*|CDSN|PADI3|HRNR|RPTN)$")
+# Structural proteins move because the tissue's make-up changes (follicle cells lost -> keratins down; perifollicular
+# fibrosis -> collagens/laminins up), not because they are drug targets: blocked in BOTH directions.
+# (2026-12-10: was "activate" only; extended to inhibit + collagens/laminins after ocriplasmin/collagenase topped the list.)
+STRUCTURAL = re.compile(r"^(KRT\d.*|KRTAP.*|TCHH.*|S100A3|DSG\d|DSC\d|LCE.*|SPRR.*|IVL|LOR|FLG.*|CDSN|PADI3|HRNR|RPTN"
+                        r"|COL\d+A\d+|LAM[ABC]\d)$")
 
 
 def main() -> None:
@@ -44,7 +47,7 @@ def main() -> None:
     g["direction"] = np.where(g.consensus_z > 0, "up_in_balding", "down_in_balding")
     g["wanted_action"] = np.where(g.consensus_z > 0, "inhibit", "activate")
     g["structural"] = g.symbol.str.match(STRUCTURAL)
-    g["usable"] = ~(g.structural & (g.wanted_action == "activate"))
+    g["usable"] = ~g.structural
     genes = pd.read_csv(ROOT / "data/processed/gencode_genes.csv", dtype={"entrez": str})
     ens = genes.dropna(subset=["entrez"]).drop_duplicates("entrez").set_index("entrez")["ensembl"]
     g["ensembl"] = ens.reindex(g.index)
@@ -56,7 +59,8 @@ def main() -> None:
           f"both {(g.in_robust & g.in_gwas_overlap).sum()}); AR included: {'367' in g.index}")
     print(f"Tier 1: {(g.tier == 1).sum()}, tier 2: {(g.tier == 2).sum()}; "
           f"want inhibit {(g.wanted_action == 'inhibit').sum()}, activate {(g.wanted_action == 'activate').sum()}")
-    print(f"Structural genes removed from 'activate': {', '.join(g[~g.usable].symbol)}")
+    print(f"Structural genes blocked (both directions): "
+          f"{', '.join(f'{s} ({a})' for s, a in zip(g[~g.usable].symbol, g[~g.usable].wanted_action))}")
     print(f"Missing Ensembl ID: {g.ensembl.isna().sum()} ({', '.join(g[g.ensembl.isna()].symbol)})")
 
 

@@ -443,3 +443,40 @@ treatment for androgenetic alopecia", PMID 32421862; approved topical product ex
   drugs; KIT blockade is known to whiten hair.
 
 ### Phase 3 status: done. Phase 4 not started (waiting for go-ahead).
+
+## 2026-12-10 — Phase 3 cleanup: structural rule extended, venetoclax dropped, shortlist regenerated
+
+Decisions (user's call, after the phase-3 summary):
+- **Structural genes are blocked in both directions** (`scripts/11_trackB_genes.py`). They change with the tissue's
+  make-up, not as drug targets: keratins fall because follicle cells are lost; collagens/laminins rise with
+  perifollicular fibrosis. The regex now also covers collagens (`COL<n>A<n>`) and laminins (`LAMA/B/C<n>`).
+  Newly blocked (inhibit side): COL1A1, COL1A2, COL3A1, COL6A1, LAMC1. Still blocked (activate side): KRT32, KRT16,
+  TCHH, DSC2, DSG3. Effect: **ocriplasmin and collagenase (C. histolyticum) leave Track B**. They were the only
+  approved drugs on those genes. Other ECM genes (DCN, TNC) were not in the requested scope and are unchanged.
+- **Venetoclax dropped from the shortlist** (`EXCLUDED` in `scripts/15_shortlist.py`): BCL2 inhibition kills
+  hair-follicle bulge stem cells and impairs regrowth in mice (Geueke et al., EMBO Rep 2021, **PMID 34342114**). BCL2
+  up in bald scalp likely marks surviving stem cells. It stays in `results/trackB/ranking.csv` (rank 1, data-driven
+  output) and is listed in `results/shortlist_context.csv` as "excluded: published evidence against".
+
+Results after rerunning 11 → 15:
+- Track B: 34 ranked approved direction-matched drugs (was 36; tier 1: 15, tier 2: 19).
+- **Positive control still passes:** bicalutamide and clascoterone at rank 2 of 34 (top 5.9%; was 3 of 36).
+- Track A unchanged (cached L1000CDS2 results; SigCom still 503 at 15:26). No drug in both tracks.
+- **The shortlist now has 7 drugs, not 10.** Without AR-only drugs (positive controls) and venetoclax, the ranking keeps
+  24 drugs on just 4 target genes: KIT (15 drugs), BCHE (4), PIK3R1 (3), ITPR1 (1). The pre-set cap of 2 drugs per
+  target allows 2 + 2 + 2 + 1 = 7. The cap was not relaxed; that is the user's decision.
+
+| # | Drug | Target | Tier | Curated link | PubMed hair hits | Topical |
+|---|---|---|---|---|---|---|
+| 1 | caffeine | ITPR1 (inhibit) | 1 | no (DGIdb) | 128 | yes |
+| 2 | alpelisib | PIK3R1 (inhibit) | 1 | no (DGIdb) | 8 | plausible |
+| 3 | copanlisib | PIK3R1 (inhibit) | 1 | no (DGIdb) | 0 | plausible |
+| 4 | rivastigmine | BCHE (inhibit) | 2 | yes (group target) | 2 | yes |
+| 5 | tacrine | BCHE (inhibit) | 2 | yes (group target) | 0 | plausible |
+| 6 | avapritinib | KIT (inhibit) | 2 | yes | 3 | plausible |
+| 7 | dasatinib | KIT (inhibit) | 2 | yes | 18 | plausible |
+
+Honest read: every tier-1 slot now rests on an uncurated DGIdb link (caffeine–ITPR1, PI3K inhibitors–PIK3R1). The
+curated part of Track B, besides AR, is BCHE and KIT inhibitors, both expression-only. This shortlist is weak.
+
+Pending: the user will supply a CLUE export; Track A will then be rerun on it.

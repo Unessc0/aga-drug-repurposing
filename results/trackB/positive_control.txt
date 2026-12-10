@@ -1,4 +1,4 @@
-BICALUTAMIDE (CHEMBL409): rank 3 of 36 (top 8.3%) — PASS; tier 1, curated True, sources 3
-CLASCOTERONE (CHEMBL3590187): rank 3 of 36 (top 8.3%) — PASS; tier 1, curated True, sources 3
+BICALUTAMIDE (CHEMBL409): rank 2 of 34 (top 5.9%) — PASS; tier 1, curated True, sources 3
+CLASCOTERONE (CHEMBL3590187): rank 2 of 34 (top 5.9%) — PASS; tier 1, curated True, sources 3
 AR agonists correctly rejected (direction mismatch): 15 (DANAZOL, DROMOSTANOLONE PROPIONATE, ETHYLESTRENOL, FLUOXYMESTERONE, METHYLTESTOSTERONE, NANDROLONE DECANOATE, NANDROLONE PHENPROPIONATE, OXANDROLONE...)
 Gate (top 10%): PASSED

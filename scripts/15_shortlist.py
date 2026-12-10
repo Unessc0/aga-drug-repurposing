@@ -2,7 +2,7 @@
 
 Rules (fixed in RESEARCH_LOG before results): Track B ranking order, with "found in both tracks" as the first
 tie-breaker after evidence tier; drugs whose only matched target is AR are positive controls (reported separately);
-at most 2 drugs per target gene.
+at most 2 drugs per target gene; drugs in EXCLUDED (published evidence against, with PMID) are skipped.
 Input : results/trackB/ranking.csv, results/trackB/links.csv, results/trackA/drugs.csv, data/raw/drugs/chembl_molecules.json
 Output: results/shortlist.csv           the 10 drugs
         results/shortlist_context.csv   same annotation for the positive controls and the approved Track A hits
@@ -32,6 +32,12 @@ HAIR = ('(alopecia[mh] OR alopecia[tiab] OR hair[mh] OR "hair follicle"[tiab] OR
 SKIN = "(skin[tiab] OR dermatol*[tiab] OR cutaneous[tiab] OR topical[tiab])"
 FORM_WORDS = r"\b(ANHYDROUS|HYDROCHLORIDE|MESYLATE|MALEATE|SODIUM|POTASSIUM|CITRATE|TOSYLATE|PHOSPHATE|ACETATE|SULFATE)\b"
 POSITIVE_CONTROLS = ["CHEMBL409", "CHEMBL3590187"]
+# Drugs dropped on published evidence against them (kept in Track B ranking.csv; listed in shortlist_context.csv).
+EXCLUDED = {
+    "CHEMBL3137309": "venetoclax: BCL2 inhibition kills hair-follicle bulge stem cells and impairs hair regrowth "
+                     "in mice (PMID 34342114); BCL2 up in balding scalp likely marks surviving stem cells, "
+                     "not a defect to reverse (RESEARCH_LOG 2026-12-10)",
+}
 
 CACHE_P = RAW / "annotation_cache.json"
 CACHE = json.loads(CACHE_P.read_text()) if CACHE_P.exists() else {}
@@ -125,7 +131,7 @@ def main() -> None:
 
     chosen, per_target = [], {}
     for _, r in R.iterrows():
-        if r.positive_control_only:
+        if r.positive_control_only or r.drug in EXCLUDED:
             continue
         tg = r.target_genes.split(";")
         if any(per_target.get(t, 0) >= CAP_PER_TARGET for t in tg):
@@ -136,7 +142,8 @@ def main() -> None:
         if len(chosen) == N_SHORT:
             break
     S = pd.DataFrame(chosen).reset_index(drop=True)
-    print(f"Shortlist: {len(S)} drugs (skipped {R.positive_control_only.sum()} AR-only positive controls; cap {CAP_PER_TARGET}/target)")
+    print(f"Shortlist: {len(S)} drugs (skipped {R.positive_control_only.sum()} AR-only positive controls, "
+          f"{R.drug.isin(EXCLUDED).sum()} excluded on evidence; cap {CAP_PER_TARGET}/target)")
 
     def annotate(cid, name, extra):
         mol = mols.get(cid) or get(f"{CHEMBL}/molecule/{cid}.json")
@@ -178,6 +185,15 @@ def main() -> None:
         ctx.append(annotate(cid, r.drug_name, {"group": "positive control (AR antagonist)", "drug": r.drug_name,
                                                "chembl_id": cid, "trackB_rank": r["rank"],
                                                "trackB_percentile": r.percentile, "target_genes": r.target_genes}))
+    for cid, why in EXCLUDED.items():
+        r = R[R.drug == cid]
+        if r.empty:
+            continue
+        r = r.iloc[0]
+        ctx.append(annotate(cid, r.drug_name, {"group": "excluded: published evidence against", "drug": r.drug_name,
+                                               "chembl_id": cid, "trackB_rank": r["rank"],
+                                               "trackB_percentile": r.percentile, "target_genes": r.target_genes,
+                                               "excluded_reason": why}))
     for _, a in A[A.approved].iterrows():
         ctx.append(annotate(a.chembl_parent, a["name"], {"group": "Track A approved hit (signature reversal)",
                                                          "drug": a["name"], "chembl_id": a.chembl_parent,

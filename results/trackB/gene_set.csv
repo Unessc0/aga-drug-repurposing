@@ -45,7 +45,7 @@ entrez,symbol,in_robust,in_gwas_overlap,forced_positive_control,tier,tier_label,
 8850,KAT2B,False,True,False,1,GWAS + expression,-3.362,-0.2063,0.0115,-0.2837,-0.129,0.1883,0.1486,down_in_balding,activate,False,True,ENSG00000114166
 5788,PTPRC,False,True,False,1,GWAS + expression,3.312,0.4371,0.01304,0.6215,0.2527,0.08333,0.3112,up_in_balding,inhibit,False,True,ENSG00000081237
 1748,DLX4,False,True,False,1,GWAS + expression,-3.3,-0.4163,0.01336,-0.3002,-0.5324,0.1169,0.2537,down_in_balding,activate,False,True,ENSG00000108813
-3915,LAMC1,False,True,False,1,GWAS + expression,3.243,0.2335,0.01563,0.2758,0.1912,0.3332,0.09213,up_in_balding,inhibit,False,True,ENSG00000135862
+3915,LAMC1,False,True,False,1,GWAS + expression,3.243,0.2335,0.01563,0.2758,0.1912,0.3332,0.09213,up_in_balding,inhibit,True,False,ENSG00000135862
 26053,AUTS2,False,True,False,1,GWAS + expression,3.232,0.2912,0.01609,0.4075,0.1749,0.2542,0.1397,up_in_balding,inhibit,False,True,ENSG00000158321
 28951,TRIB2,False,True,False,1,GWAS + expression,3.14,0.3088,0.02018,0.2265,0.3912,0.3372,0.1115,up_in_balding,inhibit,False,True,ENSG00000071575
 3708,ITPR1,False,True,False,1,GWAS + expression,3.116,0.2088,0.02129,0.1722,0.2453,0.379,0.09631,up_in_balding,inhibit,False,True,ENSG00000150995
@@ -81,11 +81,11 @@ entrez,symbol,in_robust,in_gwas_overlap,forced_positive_control,tier,tier_label,
 1311,COMP,True,False,False,2,expression only (both datasets),-6.001,-2.014,9.005e-07,-2.824,-1.205,3.711e-05,0.04725,down_in_balding,activate,False,True,ENSG00000105664
 23024,PDZRN3,True,False,False,2,expression only (both datasets),-5.99,-1.186,9.158e-07,-1.643,-0.7289,0.0006087,0.01555,down_in_balding,activate,False,True,ENSG00000121440
 3868,KRT16,True,False,False,2,expression only (both datasets),-5.949,-1.187,1.078e-06,-1.584,-0.789,0.0003719,0.02101,down_in_balding,activate,True,False,ENSG00000186832
-1278,COL1A2,True,False,False,2,expression only (both datasets),5.803,0.7742,2.231e-06,0.7929,0.7556,0.005273,0.007618,up_in_balding,inhibit,False,True,ENSG00000164692
+1278,COL1A2,True,False,False,2,expression only (both datasets),5.803,0.7742,2.231e-06,0.7929,0.7556,0.005273,0.007618,up_in_balding,inhibit,True,False,ENSG00000164692
 79056,PRRG4,True,False,False,2,expression only (both datasets),-5.748,-0.5143,2.788e-06,-0.4339,-0.5947,0.04848,0.002352,down_in_balding,activate,False,True,ENSG00000135378
 54796,BNC2,True,False,False,2,expression only (both datasets),-5.743,-0.8423,2.788e-06,-1.152,-0.5328,0.0002542,0.04228,down_in_balding,activate,False,True,ENSG00000173068
 6286,S100P,True,False,False,2,expression only (both datasets),-5.691,-0.8555,3.518e-06,-1.087,-0.6237,0.0003171,0.04339,down_in_balding,activate,False,True,ENSG00000163993
-1277,COL1A1,True,False,False,2,expression only (both datasets),5.689,0.9816,3.518e-06,1.015,0.9478,0.00175,0.01869,up_in_balding,inhibit,False,True,ENSG00000108821
+1277,COL1A1,True,False,False,2,expression only (both datasets),5.689,0.9816,3.518e-06,1.015,0.9478,0.00175,0.01869,up_in_balding,inhibit,True,False,ENSG00000108821
 8549,LGR5,True,False,False,2,expression only (both datasets),-5.664,-0.7841,3.846e-06,-0.8286,-0.7397,0.00531,0.01104,down_in_balding,activate,False,True,ENSG00000139292
 5265,SERPINA1,True,False,False,2,expression only (both datasets),-5.621,-1.075,4.683e-06,-1.351,-0.7977,0.001689,0.02207,down_in_balding,activate,False,True,ENSG00000197249
 4301,AFDN,True,False,False,2,expression only (both datasets),-5.614,-0.4666,4.746e-06,-0.5729,-0.3602,0.005635,0.01248,down_in_balding,activate,False,True,ENSG00000130396
@@ -97,13 +97,13 @@ entrez,symbol,in_robust,in_gwas_overlap,forced_positive_control,tier,tier_label,
 116039,OSR2,True,False,False,2,expression only (both datasets),5.502,0.6975,7.225e-06,1.021,0.374,0.006037,0.01443,up_in_balding,inhibit,False,True,ENSG00000164920
 2990,GUSB,True,False,False,2,expression only (both datasets),5.498,0.3512,7.227e-06,0.4512,0.2513,0.01203,0.009564,up_in_balding,inhibit,False,True,ENSG00000169919
 3229,HOXC13,True,False,False,2,expression only (both datasets),-5.488,-0.8887,7.537e-06,-0.9289,-0.8486,0.0008433,0.04271,down_in_balding,activate,False,True,ENSG00000123364
-1281,COL3A1,True,False,False,2,expression only (both datasets),5.48,0.9812,7.58e-06,1.135,0.8277,0.003336,0.02126,up_in_balding,inhibit,False,True,ENSG00000168542
+1281,COL3A1,True,False,False,2,expression only (both datasets),5.48,0.9812,7.58e-06,1.135,0.8277,0.003336,0.02126,up_in_balding,inhibit,True,False,ENSG00000168542
 9182,RASSF9,True,False,False,2,expression only (both datasets),-5.466,-0.5475,7.954e-06,-0.6358,-0.4591,0.005939,0.01603,down_in_balding,activate,False,True,ENSG00000198774
 5275,SERPINB13,True,False,False,2,expression only (both datasets),-5.465,-0.6002,7.954e-06,-0.666,-0.5345,0.01005,0.01248,down_in_balding,activate,False,True,ENSG00000197641
 26999,CYFIP2,True,False,False,2,expression only (both datasets),-5.462,-0.581,7.954e-06,-0.7838,-0.3782,0.001659,0.03271,down_in_balding,activate,False,True,ENSG00000055163
 3306,HSPA2,True,False,False,2,expression only (both datasets),-5.373,-0.9022,1.143e-05,-1.138,-0.6661,0.003175,0.02733,down_in_balding,activate,False,True,ENSG00000126803
 590,BCHE,True,False,False,2,expression only (both datasets),5.334,0.6278,1.369e-05,0.6837,0.572,0.01189,0.01457,up_in_balding,inhibit,False,True,ENSG00000114200
-1291,COL6A1,True,False,False,2,expression only (both datasets),5.319,0.561,1.399e-05,0.653,0.4691,0.01479,0.01388,up_in_balding,inhibit,False,True,ENSG00000142156
+1291,COL6A1,True,False,False,2,expression only (both datasets),5.319,0.561,1.399e-05,0.653,0.4691,0.01479,0.01388,up_in_balding,inhibit,True,False,ENSG00000142156
 56944,OLFML3,True,False,False,2,expression only (both datasets),5.318,0.5745,1.399e-05,0.5706,0.5784,0.03049,0.008219,up_in_balding,inhibit,False,True,ENSG00000116774
 8538,BARX2,True,False,False,2,expression only (both datasets),-5.307,-0.5069,1.467e-05,-0.534,-0.4797,0.006723,0.02131,down_in_balding,activate,False,True,ENSG00000043039
 22824,HSPA4L,True,False,False,2,expression only (both datasets),-5.303,-0.4389,1.473e-05,-0.4943,-0.3836,0.04572,0.005947,down_in_balding,activate,False,True,ENSG00000164070
