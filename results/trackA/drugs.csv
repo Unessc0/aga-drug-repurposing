@@ -1,0 +1,36 @@
+key,name,chembl_parent,approved,n_signatures_top50,best_rank,best_score,cell_lines,doses_um,times_h,in_stable_genes_query,in_trackB,trackB_rank,both_tracks
+CHEMBL393525,PIK-75,CHEMBL393525,False,2,1,0.0825,"A375 x1 (skin, tumor); MCF7 x1 (breast, tumor)",0.09,24.0,True,False,,False
+CHEMBL540445,PARTHENOLIDE,CHEMBL540445,False,1,2,0.0756,"A375 x1 (skin, tumor)",10.0,24.0,True,False,,False
+CHEMBL590,MENADIONE,CHEMBL590,True,1,3,0.0756,"LOVO x1 (large intestine, tumor)",10.0,6.0,True,False,,False
+CHEMBL483254,PANOBINOSTAT,CHEMBL483254,True,1,4,0.0756,"ASC x1 (adipose, primary)",10.0,24.0,True,False,,False
+CHEMBL99,TRICHOSTATIN,CHEMBL99,False,2,5,0.0756,"ASC x2 (adipose, primary)",10.0,24.0,True,False,,False
+CHEMBL64925,MG-132,CHEMBL64925,False,1,7,0.0756,"ASC x1 (adipose, primary)",10.0,24.0,True,False,,False
+CHEMBL98,VORINOSTAT,CHEMBL98,True,6,8,0.0756,"ASC x3 (adipose, primary); PC3 x2 (prostate, tumor); SKB x1 (muscle, normal)",10;10.0,24;24.0,True,False,,False
+CHEMBL428064,BRD-K92317137,CHEMBL428064,False,4,9,0.0722,"A375 x1 (skin, tumor); HA1E x1 (kidney, normal); SKLU1 x1 (lung, tumor); VCAP x1 (prostate, tumor)",10.0,24.0;6.0,True,False,,False
+CHEMBL1241268,pifithrin-mu,CHEMBL1241268,False,1,10,0.0722,"A375 x1 (skin, tumor)",10.0,24.0,True,False,,False
+CHEMBL45627,CERULENIN,CHEMBL45627,False,1,11,0.0687,"A375 x1 (skin, tumor)",44.4,24.0,True,False,,False
+BRD-A15079084,phorbol-12-myristate-13-acetate,AMBIGUOUS,False,2,13,0.0687,"COV644 x1 (ovary, tumor); SW948 x1 (large intestine, tumor)",10.0,6.0,True,False,,False
+CHEMBL26159,trichostatin-a,CHEMBL26159,False,4,14,0.0687,"ASC x3 (adipose, primary); SKB x1 (muscle, normal)",10.0,24.0,True,False,,False
+CHEMBL279636,HC-toxin,CHEMBL279636,False,1,15,0.0687,"SKB x1 (muscle, normal)",10.0,24.0,True,False,,False
+CHEMBL9514,NOCODAZOLE,CHEMBL9514,False,1,18,0.0653,"HEPG2 x1 (liver, tumor)",10.0,6.0,False,False,,False
+CHEMBL51483,GOSSYPOL,CHEMBL51483,False,1,19,0.0653,"A375 x1 (skin, tumor)",11.1,24.0,True,False,,False
+CHEMBL565591,DG-041,CHEMBL565591,False,1,21,0.0619,"SW620 x1 (large intestine, tumor)",40.0,6.0,False,False,,False
+CHEMBL443392,apicidin,CHEMBL443392,False,1,23,0.0619,"ASC x1 (adipose, primary)",10.0,24.0,True,False,,False
+CHEMBL304428,SB-218078,CHEMBL304428,False,1,25,0.0619,"A549 x1 (lung, tumor)",10.0,24.0,False,False,,False
+CHEMBL2103863,ABEXINOSTAT,CHEMBL2103863,False,1,26,0.0619,"ASC x1 (adipose, primary)",10.0,24.0,True,False,,False
+CHEMBL246957,KF-38789,CHEMBL246957,False,1,27,0.0619,"HT29 x1 (large intestine, tumor)",10.0,6.0,False,False,,False
+CHEMBL1231160,PEVONEDISTAT,CHEMBL1231160,False,1,29,0.0584,"A375 x1 (skin, tumor)",11.1,24.0,False,False,,False
+CHEMBL411066,KINETIN RIBOSIDE,CHEMBL411066,False,1,31,0.0584,"MCF7 x1 (breast, tumor)",10.0,24.0,True,False,,False
+BRD-A28105619,cucurbitacin-i,,False,2,32,0.0584,"HT29 x1 (large intestine, tumor); NCIH508 x1 (large intestine, tumor)",10.0,6.0,False,False,,False
+CHEMBL20684,ABT-751,CHEMBL20684,False,1,33,0.0584,"NOMO1 x1 (haematopoietic and lymphoid tissue, tumor)",10.0,6.0,True,False,,False
+CHEMBL465158,parthenolide,CHEMBL465158,False,1,34,0.0584,"VCAP x1 (prostate, tumor)",20.0,24.0,True,False,,False
+CHEMBL21241,GW7647,CHEMBL21241,False,1,37,0.0584,"ASC x1 (adipose, primary)",10.0,24.0,True,False,,False
+CHEMBL4077064,QL-XII-47,CHEMBL4077064,False,1,38,0.0584,"HME1 x1 (breast, normal)",1.11,24,True,False,,False
+BRD-K78599730,manumycin-a,,False,1,39,0.055,"PC3 x1 (prostate, tumor)",10.0,24.0,False,False,,False
+CHEMBL1433926,NSC-632839,CHEMBL1433926,False,1,40,0.055,"A375 x1 (skin, tumor)",10.0,24.0,False,False,,False
+CHEMBL2170856,MST-312,CHEMBL2170856,False,1,42,0.055,"PC3 x1 (prostate, tumor)",11.1,24.0,False,False,,False
+CHEMBL509860,LY-2183240,CHEMBL509860,False,1,44,0.055,"SW620 x1 (large intestine, tumor)",10.0,6.0,True,False,,False
+CHEMBL1420829,BRD-K84203638,CHEMBL1420829,False,1,45,0.055,"A375 x1 (skin, tumor)",10.0,24.0,False,False,,False
+CHEMBL1527537,BRD-K73610817,CHEMBL1527537,False,1,46,0.055,"VCAP x1 (prostate, tumor)",10.0,24.0,False,False,,False
+CHEMBL1499544,BRD-A36275421,CHEMBL1499544,False,1,47,0.055,"MCF7 x1 (breast, tumor)",10.0,24.0,True,False,,False
+BRD-K62459624,BRD-K62459624,AMBIGUOUS,False,1,48,0.055,"ASC x1 (adipose, primary)",10.0,24.0,False,False,,False

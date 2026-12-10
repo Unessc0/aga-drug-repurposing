@@ -35,7 +35,7 @@ Results and decisions so far: `RESEARCH_LOG.md`.
   nearest gene + skin eQTL evidence (GTEx).
 - Report which signature genes overlap, with an enrichment test vs background genes.
 
-## Phase 3 tasks: two tracks
+## Phase 3 tasks: two tracks (done)
 Track A — signature reversal (LINCS/CLUE):
 - Query CLUE with `results/top150_up.txt` / `results/top150_down.txt`.
 - Report how many signature genes are in CLUE's scored gene space (the L1000 "BING" genes),
@@ -47,6 +47,13 @@ Track B — target-based lookup:
 - Look up approved drugs that act on them in Open Targets, DGIdb and ChEMBL.
 - Match the drug's action to the gene's direction: genes up in balding need inhibitors/antagonists,
   genes down in balding need activators/agonists. GWAS alone gives no direction; say so.
+- Gene set = robust genes + the 65 GWAS-overlap genes + AR (forced positive control). Structural/keratin
+  genes (KRT*, KRTAP*, TCHH, ...) are never targets for "activate".
+- Positive control: AR antagonists (bicalutamide, clascoterone) must rank in the top 10% of Track B; else stop and debug.
+- Rank by evidence: GWAS + expression > expression only; direction must match.
+- Output `results/shortlist.csv`: top 10 approved drugs with target(s), tier, direction check, both-tracks flag,
+  PubMed hair/skin hits + 1 key paper, topical use.
+- CLUE needs an account API key (not available here); Track A used L1000CDS2.
 
 ## Environment notes
 - R 4.6.2 is installed per-user and not on PATH:

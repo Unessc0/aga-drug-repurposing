@@ -20,3 +20,9 @@ unset SSLKEYLOGFILE   # if set, it crashes Python's OpenSSL on Windows
 "$PY" scripts/08_gwas_download.py      # GWAS Catalog, GENCODE, GTEx eQTLs -> data/raw/ (cached)
 "$PY" scripts/09_gwas_genes.py         # SNPs -> loci -> nearest / skin-eQTL genes
 "$PY" scripts/10_gwas_enrichment.py    # overlap with signature + enrichment tests
+# phase 3 (API results are cached in data/raw/; delete the caches to re-query live databases)
+"$PY" scripts/11_trackB_genes.py       # Track B gene set
+"$PY" scripts/12_trackB_download.py    # ChEMBL, Open Targets, DGIdb
+"$PY" scripts/13_trackB_rank.py        # direction check, ranking, positive-control gate (exit 2 = gate failed)
+"$PY" scripts/14_trackA_lincs.py       # LINCS reversal query (L1000CDS2), coverage, cell lines
+"$PY" scripts/15_shortlist.py          # top 10 + PubMed + topical

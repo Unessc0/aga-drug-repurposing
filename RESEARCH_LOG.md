@@ -375,3 +375,71 @@ plus `results/gwas/gwas_genes.csv` (747 GWAS genes).
     infigratinib → PIK3R1 (infigratinib is an FGFR inhibitor; its PIK3R1 link looks wrong).
   - Tier 2 is dominated by 14 cancer kinase inhibitors that hit KIT (KIT is up in balding; mast-cell gene). These are
     serious systemic drugs; KIT inhibition is also known to whiten hair.
+
+## 2026-12-10 — Correction: Track B ranking was incomplete on the first run (fixed)
+
+Script 12 fetched parent molecules *before* the DGIdb name lookup, so salt forms found by name lacked their parent.
+Effect: cabozantinib (KIT inhibitor) was missing from the first ranking. Fixed (parents fetched after the name lookup
+too); two consecutive reruns now give identical files. Corrected numbers: **36 ranked drugs** (tier 1: 16, tier 2: 20);
+bicalutamide and clascoterone **rank 3 of 36 (top 8.3 %), gate PASSED**. The shortlist did not change (cabozantinib
+joins the 15 tied KIT inhibitors at rank 20, below the 2-per-target cap).
+
+## 2026-12-10 — Track A results (`scripts/14_trackA_lincs.py`, `results/trackA/`)
+
+- Engines (checked 2026-12-10): CLUE `401 User Key must be specified`; SigCom LINCS `503 no available server`
+  (all day). **L1000CDS2 used**: older LINCS release (~2015), returns only the top 50 signatures. A CLUE run with an
+  account would search far more signatures; treat Track A as a first look.
+- **Gene coverage (CLUE's scored "BING" space)**: consensus signature 1,052/1,140 (92 %); robust genes 80/89 (90 %);
+  CLUE lists 300/300 (100 %, by construction). Only ~10 % of each set are the 978 directly measured L1000 genes; the rest are inferred.
+- Top 50 reversing signatures = 35 compounds (33 mapped to ChEMBL); **only 3 approved: vorinostat (6 of 50 signatures;
+  cells ASC ×3, PC3 ×2, SKB ×1), panobinostat (ASC), menadione (LOVO colon cancer)**.
+- **Dominant class: HDAC inhibitors** (vorinostat, panobinostat, trichostatin A, apicidin, abexinostat, HC-toxin).
+  They act on chromatin, broadly changing which genes are switched on. Their hits come mainly from **ASC** (primary
+  adipose-derived stem cells: mesenchymal, the closest LINCS cells to dermal papilla cells) and SKB (normal muscle cells).
+  Overall the 50 signatures come from ASC 14, A375 9 (melanoma, skin), PC3 4, VCAP 3, MCF7 3, SKB 3, others 1–2.
+  Precedent: topical **valproic acid** (an HDAC inhibitor) increased hair counts in men with AGA in a small randomized
+  feasibility study (Jo et al., J Dermatol 2014, PMID 24533507).
+- Sensitivity: 23/35 compounds reappear when only the leave-one-man-out-stable genes are used, including all 3 approved ones.
+- **Both tracks: no overlap.** None of the 36 Track B drugs is in L1000CDS2's top 50.
+
+## 2026-12-10 — Shortlist (`scripts/15_shortlist.py`, `results/shortlist.csv`, `results/shortlist_context.csv`)
+
+Correction made while building it: the first PubMed "hair" query also matched inner-ear "hair cells" (tacrine, HDAC
+inhibitors) and the top "Best Match" was often off-topic. Fixed: hair[mh] + specific hair terms, `NOT "hair cell(s)"`;
+the key paper is the highest Best Match among the top 20 hits whose **title** has a hair term (skin term if no hair hits).
+Still an automatic pick.
+
+| # | Drug | Target (wanted action) | Tier | Curated link | PubMed hair hits | Topical |
+|---|---|---|---|---|---|---|
+| 1 | ocriplasmin | collagens + LAMC1 (degrade) | 1 | yes (group target) | 0 | unlikely (protein) |
+| 2 | venetoclax | BCL2 (inhibit) | 1 | yes | 3 | unlikely (868 Da) |
+| 3 | caffeine | ITPR1 (inhibit) | 1 | no (DGIdb) | 128 | yes |
+| 4 | alpelisib | PIK3R1 (inhibit) | 1 | no (DGIdb) | 8 | plausible |
+| 5 | copanlisib | PIK3R1 (inhibit) | 1 | no (DGIdb) | 0 | plausible |
+| 6 | collagenase (C. histolyticum) | collagens (degrade) | 2 | yes (group target) | 0 | unlikely (enzyme) |
+| 7 | rivastigmine | BCHE (inhibit) | 2 | yes (group target) | 2 | yes |
+| 8 | tacrine | BCHE (inhibit) | 2 | yes (group target) | 0 | plausible |
+| 9 | avapritinib | KIT (inhibit) | 2 | yes | 3 | plausible |
+| 10 | dasatinib | KIT (inhibit) | 2 | yes | 18 | plausible |
+
+Positive controls (not given slots): bicalutamide (47 hair hits), clascoterone (12; key paper "Clascoterone as a novel
+treatment for androgenetic alopecia", PMID 32421862; approved topical product exists).
+
+### Reading notes (abstracts read 2026-12-10)
+- **Venetoclax: direct evidence AGAINST.** In mice, venetoclax kills suprabasal bulge stem cells and disrupts hair
+  regrowth (Geueke et al., EMBO Rep 2021, PMID 34342114). BCL2 is a stem-cell survival gene; bald scalp keeps its
+  bulge stem cells (Garza 2011), so BCL2 being "up" reflects which cells remain. Inhibiting it would likely harm hair.
+  A clear case where "inhibit what is up in balding" is the wrong rule.
+- **Rivastigmine**: case report of new hair growth (hypertrichosis) on both forearms one month after starting *oral*
+  rivastigmine (PMID 27073702; n = 1); the authors note cholinesterase inhibitors can induce hair growth. A rivastigmine
+  skin patch is approved. Weak but on-topic support.
+- **Dasatinib**: hair evidence is for a different mechanism: with quercetin it clears senescent cells from cultured
+  human dermal papilla cells and restores their ability to make new follicles (Pappalardo et al., Aging Cell 2025,
+  PMID 39614601). Not about KIT.
+- **Caffeine**: 128 hair papers (topical caffeine is an established cosmetic hair-loss ingredient); the ITPR1 link
+  that put it in tier 1 is uncurated. Its hair literature does not rely on ITPR1.
+- **Ocriplasmin, collagenase**: rule artifacts (see Track B notes). **Alpelisib, copanlisib**: uncurated PIK3R1 links,
+  systemic cancer drugs. **Tacrine**: discontinued in the US (liver toxicity). **KIT inhibitors**: systemic cancer
+  drugs; KIT blockade is known to whiten hair.
+
+### Phase 3 status: done. Phase 4 not started (waiting for go-ahead).

@@ -602,8 +602,8 @@ entrez,drug,action_class,curated,sources,n_sources,actions_raw,mechanism,dgidb_s
 1281,CHEMBL2095222,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,HYDROLYTIC ENZYME;cleavage,Collagen hydrolytic enzyme,ChEMBL,PROTEIN COMPLEX GROUP,COL3A1,2,up_in_balding,inhibit,True,5.48,OCRIPLASMIN,4,False,True,match,True
 1291,CHEMBL2108709,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,HYDROLYTIC ENZYME;cleavage,Collagen hydrolytic enzyme,ChEMBL,PROTEIN COMPLEX GROUP,COL6A1,2,up_in_balding,inhibit,True,5.319,COLLAGENASE CLOSTRIDIUM HISTOLYTICUM,4,False,True,match,True
 1291,CHEMBL2095222,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,HYDROLYTIC ENZYME;cleavage,Collagen hydrolytic enzyme,ChEMBL,PROTEIN COMPLEX GROUP,COL6A1,2,up_in_balding,inhibit,True,5.319,OCRIPLASMIN,4,False,True,match,True
+1499,CHEMBL2105717,unclear,False,DGIdb,1,nan,,CKB-CORE,,CTNNB1,1,down_in_balding,activate,True,-4.112,CABOZANTINIB,4,False,True,unclear,False
 1499,CHEMBL1187898,unclear,False,DGIdb,1,nan,,DTC,,CTNNB1,1,down_in_balding,activate,True,-4.112,CHEMBL1187898,0,False,False,unclear,False
-1499,CHEMBL2105717,unclear,False,DGIdb,1,nan,,CKB-CORE,,CTNNB1,1,down_in_balding,activate,True,-4.112,CHEMBL2105717,0,False,False,unclear,False
 1499,CHEMBL2219842,unclear,False,DGIdb,1,nan,,DTC,,CTNNB1,1,down_in_balding,activate,True,-4.112,CHEMBL2219842,0,False,False,unclear,False
 1499,CHEMBL410484,unclear,False,DGIdb,1,nan,,DTC,,CTNNB1,1,down_in_balding,activate,True,-4.112,CHEMBL410484,0,False,False,unclear,False
 1499,CHEMBL91638,unclear,False,DGIdb,1,nan,,DTC,,CTNNB1,1,down_in_balding,activate,True,-4.112,CHEMBL91638,0,False,False,unclear,False
@@ -639,11 +639,11 @@ entrez,drug,action_class,curated,sources,n_sources,actions_raw,mechanism,dgidb_s
 3815,CHEMBL4204794,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Stem cell growth factor receptor inhibitor,CIViC;CKB-CORE;ChEMBL;ClinPGx;Drug Repurposing Hub;GuideToPharmacology;OncoKB;TTD,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,AVAPRITINIB,4,False,True,match,False
 3815,CHEMBL1289926,inhibit,False,DGIdb,1,inhibitor,,CKB-CORE;CancerCommons;Drug Repurposing Hub;MyCancerGenome;TALC;TdgClinicalTrial,,KIT,2,up_in_balding,inhibit,True,5.276,AXITINIB,4,False,True,match,False
 3815,CHEMBL5095110,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Stem cell growth factor receptor inhibitor,ChEMBL,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,BRIQUILIMAB,2,False,False,match,False
+3815,CHEMBL2105717,inhibit,False,DGIdb,1,inhibitor,,CKB-CORE;Drug Repurposing Hub;MyCancerGenome,,KIT,2,up_in_balding,inhibit,True,5.276,CABOZANTINIB,4,False,True,match,False
 3815,CHEMBL4303201,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Stem cell growth factor receptor inhibitor,ChEMBL,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,CATEQUENTINIB,3,False,False,match,False
 3815,CHEMBL491473,inhibit,True,ChEMBL;OpenTargets,2,INHIBITOR,Stem cell growth factor receptor inhibitor,,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,CEDIRANIB,3,False,False,match,False
 3815,CHEMBL1967878,unclear,False,DGIdb,1,nan,,DTC,,KIT,2,up_in_balding,inhibit,True,5.276,CENISERTIB,2,False,False,unclear,False
 3815,CHEMBL1086580,unclear,False,DGIdb,1,nan,,CKB-CORE,,KIT,2,up_in_balding,inhibit,True,5.276,CHEMBL1086580,0,False,False,unclear,False
-3815,CHEMBL2105717,inhibit,False,DGIdb,1,inhibitor,,CKB-CORE;Drug Repurposing Hub;MyCancerGenome,,KIT,2,up_in_balding,inhibit,True,5.276,CHEMBL2105717,0,False,False,match,False
 3815,CHEMBL578061,unclear,False,DGIdb,1,nan,,DTC,,KIT,2,up_in_balding,inhibit,True,5.276,CHEMBL578061,0,False,False,unclear,False
 3815,CHEMBL3545427,inhibit,True,ChEMBL;DGIdb;OpenTargets,3,INHIBITOR;inhibitor,Stem cell growth factor receptor inhibitor,ChEMBL,SINGLE PROTEIN,KIT,2,up_in_balding,inhibit,True,5.276,CM-082,3,False,False,match,False
 3815,CHEMBL3218576,unclear,False,DGIdb,1,nan,,CKB-CORE,,KIT,2,up_in_balding,inhibit,True,5.276,COPANLISIB,4,False,True,unclear,False

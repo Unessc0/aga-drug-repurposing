@@ -70,6 +70,14 @@ def chembl_all(endpoint: str, params: dict) -> list:
     return out
 
 
+def fetch_parents(mols: dict) -> None:
+    """Add the parent molecule of every salt / child form already in mols."""
+    parents = {(m.get("molecule_hierarchy") or {}).get("parent_chembl_id") for m in mols.values()} - {None} - set(mols)
+    for i in range(0, len(parents), 50):
+        for m in chembl_all("molecule", {"molecule_chembl_id__in": ",".join(sorted(parents)[i:i + 50])}):
+            mols[m["molecule_chembl_id"]] = m
+
+
 def per_gene(row) -> str:
     e, ens = row.Index, row.ensembl
     ot = cached(RAW / "opentargets" / f"{e}.json",
@@ -117,12 +125,7 @@ def main() -> int:
         for m in chembl_all("molecule", {"molecule_chembl_id__in": ",".join(todo[i:i + 50])}):
             mols[m["molecule_chembl_id"]] = m
         mol_path.write_text(json.dumps(mols))
-    # parents of salts / child forms
-    parents = {(m.get("molecule_hierarchy") or {}).get("parent_chembl_id") for m in mols.values()} - {None} - set(mols)
-    for i in range(0, len(parents), 50):
-        chunk = sorted(parents)[i:i + 50]
-        for m in chembl_all("molecule", {"molecule_chembl_id__in": ",".join(chunk)}):
-            mols[m["molecule_chembl_id"]] = m
+    fetch_parents(mols)
     mol_path.write_text(json.dumps(mols))
 
     # DGIdb drugs without a ChEMBL ID: look up by name (only approved ones with a typed interaction matter)
@@ -142,6 +145,7 @@ def main() -> int:
             mols.setdefault(h["molecule_chembl_id"], h)
         time.sleep(0.1)
     lk_path.write_text(json.dumps(lk))
+    fetch_parents(mols)  # salts found by name also need their parent molecule
     mol_path.write_text(json.dumps(mols))
     print(f"DGIdb approved drugs without ChEMBL ID: {len(names)}; matched by name: {sum(bool(v) for v in lk.values())}")
     print("Track B downloads OK")

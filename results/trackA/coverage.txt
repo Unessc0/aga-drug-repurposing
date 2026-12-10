@@ -1,0 +1,4 @@
+Gene coverage in the L1000 gene space (BING = the ~10k genes CLUE scores; landmark = the 978 measured genes)
+  consensus signature (FDR<0.05, same direction): 1140 genes; in BING 1052 (92%); landmark 109 (10%)
+  robust genes (both datasets): 89 genes; in BING 80 (90%); landmark 8 (9%)
+  CLUE lists (top 150 up + down): 300 genes; in BING 300 (100%); landmark 29 (10%)
