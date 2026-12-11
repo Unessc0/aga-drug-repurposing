@@ -585,3 +585,168 @@ Risks:
   results may be impossible.
 - ~212 GB download and Linux compute needed.
 - Male, single-population cohorts.
+
+## 2026-12-10 — Decisions after phase 3b (user)
+- **Shortlist stays at 7** (`results/shortlist.csv`); the 2-per-target cap is not changed.
+- **Luo 2026 (PRJNA1252963) dropped from all plans**:
+  - No dermal papilla cells (the authors say follicular-unit extraction lost them), and DP is the cell type the AR
+    positive control and most AGA biology depend on.
+  - Only 3 pairs, too few for pseudobulk DE.
+  - ~212 GB of raw reads needing Linux re-processing: high cost for little power.
+- Fallback run instead: **deconvolve the two bulk datasets with a healthy scalp single-cell reference.**
+
+## 2026-12-10 — Deconvolution plan (fixed before any results; scripts 17–20, outputs in `results/deconv/`)
+**Reference** (17 download, 18 build; Python/scanpy):
+- Data: GSE212447 (Ober-Reynolds 2023), **healthy samples only**: C_PB1–3 punch biopsies + C_SD1–3 surgical
+  discards. Alopecia areata samples are excluded.
+- QC: 200–6,000 genes, <20% mitochondrial reads, genes in ≥3 cells, scrublet doublets removed per sample.
+- Clustering: normalize to 1e4 + log1p; 2,000 HVGs (seurat_v3, batch = sample); 30 PCs; Harmony by sample; Leiden.
+  Subclustering of fibroblasts, keratinocytes and immune cells.
+- Labels from fixed marker sets, using Ober-Reynolds' own vocabulary (their GitHub `cluster_labels.R`):
+  - Kc_basal (KRT5, KRT14, COL17A1), Kc_spinous (KRT1, KRT10)
+  - HF_ORS (SOX9, KRT75, LHX2, KRT6B, KRT17, LGR5; follicle keratinocytes incl. ORS/bulge/infundibulum/isthmus)
+  - HF_matrix_IRS (KRT35, KRT85, KRT71, TCHH, MSX2), Glands (AQP5, KRT7, KRT19, SCGB2A2, DCD, MUCL1)
+  - D_Fib (PDGFRA, DCN, LUM, APOD), D_Sheath (COL11A1, EDNRA, ACTA2 with fibroblast genes),
+    D_Papilla (HHIP, PTCH1, CORIN, SOX2, WIF1)
+  - Vasc_endo (PECAM1, VWF, CDH5), Lymph_endo (LYVE1, PROX1, CCL21), Muscle_pericyte (ACTA2, MYH11, TAGLN, RGS5)
+  - Melanocytes (PMEL, MLANA, DCT, TYRP1), T_NK (CD3D, CD3E, NKG7, GNLY), Myeloid (CD68, CD14, LYZ, CD1C, CD207)
+  - Mast (TPSAB1, CPA3, MS4A2, KIT), Plasma_B (JCHAIN, MZB1, MS4A1)
+- A type with <30 cells or present in <3 donors is merged into its parent compartment.
+
+**Fractions** (19; R):
+- Primary method: **Bisque** (reference-based; corrects gene-wise bias between scRNA and bulk; its estimates are
+  meant for comparing samples, not as absolute proportions).
+- Sensitivity method: **dtangle** (log scale, `data_type = "microarray-gene"`).
+- Markers: top 50 per type (scanpy Wilcoxon vs rest, adj p < 0.05, log2FC > 1), restricted to genes measured in
+  the bulk dataset.
+- Bulk = gene-level matrices from phase 1 (one probe per gene, highest mean). Each dataset is deconvolved separately.
+- A type counts as **resolvable** only if:
+  1. in silico: leave-one-donor-out pseudobulk mixtures give Pearson r ≥ 0.8 between true and estimated fractions,
+     for both methods; and
+  2. on the real bulk: Bisque–dtangle Spearman r ≥ 0.5, in both datasets.
+  - "Weak": (1) passes and (2) passes in one dataset only. Otherwise "not resolvable", and no claims are made.
+
+**(a) Composition** (Bisque fractions):
+- GSE36169: paired bald − haired difference, mean with 95% t-CI (df = 4).
+- GSE90594: AGA − healthy, Welch 95% CI.
+- BH across types within each dataset.
+- Stability check: rerun with each reference donor left out (6 runs) and report the range.
+- **n = 5 pairs is underpowered by definition: flagged, never called significant on that dataset alone.**
+
+**(b) Cell-type-specific DE** with **TCA** (CRAN; chosen over bMIND because it needs no scRNA prior on the array
+scale and handles covariates):
+- GSE90594 only (n = 28), C1 = AGA status.
+- W = Bisque fractions: DP / D_Fib / HF_ORS / Mast kept separate if resolvable, all other types merged into broad
+  groups, k ≤ 6.
+- Per-type marginal p-values, BH within each type.
+- **GSE36169 is not estimable** (2k cell-type means/effects + 4 subject terms > 10 samples): stated, not run.
+
+**(c) Targets KIT, BCHE, PIK3R1, ITPR1** (AR and PTGDS shown as context, not classified). For each target:
+1. Which reference cell types express it, and each type's share of the bulk signal
+   (mean CPM × mean haired/healthy fraction).
+2. Bulk logFC before vs after adjusting for fractions:
+   - GSE36169 paired limma `~ subject + status + fraction of the top-share type`;
+   - GSE90594 limma `~ status + fractions of the resolvable types`.
+3. TCA effect (GSE90594) in the top-share cell type.
+
+Classification rule, checked in this order:
+- **"composition"**: the top-share type's fraction moves in the gene's direction (CI excludes 0 in ≥1 dataset, same
+  sign in both), and the adjusted logFC keeps < 50% of the effect in both datasets.
+- **"within-cell"**: the adjusted logFC keeps ≥ 50% with adjusted p < 0.05 in ≥1 dataset, same sign in both.
+- Else **"unresolved"**.
+
+## 2026-12-10 — Deconvolution results (scripts 17–21, `results/deconv/`)
+
+### Deviations from the fixed plan (all made before or independent of the balding-vs-haired comparison unless stated)
+1. **Labelling rule revised once, before any deconvolution.**
+   - Problem: the first rule (argmax of z-scored set scores) forces every label onto some cluster. It gave
+     1,985 "dermal papilla" cells whose DP score was ≈0. It also left immune, smooth-muscle and doublet subclusters
+     inside other compartments; scrublet called only 21 doublets.
+   - New rule:
+     - a specialised type needs an absolute score ≥ 0.3;
+     - mixed subclusters are excluded (another compartment scores ≥ 0.3 and ≥ half the best);
+     - mitochondria-dominated subclusters are excluded;
+     - "Glands" becomes a level-1 compartment;
+     - "Sebaceous" is added as a specialised keratinocyte type.
+   - Known leftovers, kept as the rule says:
+     - a sebaceous subcluster (MGST1, CYP4F8, ACSBG1; 857 cells) scores 0.298 and stays in Kc_basal;
+     - Langerhans/T-cell subclusters (405 cells) stay in Kc_spinous;
+     - sweat-gland myoepithelial cells were excluded as "mixed".
+2. **Group-level resolvability added.** No requested type passed, so TCA used broad groups (as planned). Their
+   resolvability was computed with the same criteria on summed fractions.
+3. **GSE90594 adjustment in (c).** The planned covariate set (resolvable fine types) was empty. The rule therefore
+   uses the top-share type's fraction, as for GSE36169; all broad groups is a secondary adjustment.
+4. **Post-hoc marker check** (script 21, rule written in its header before running). Reason: the rule in (c)
+   adjusts for fractions that are not resolvable. Limitation found afterwards: half of the mast top-10 "markers" are
+   generic (FTH1, SRGN, LGALS3, GLUL, RPL36AL), which dilutes the mast proxy. Not re-tuned.
+5. **Order of viewing.** The composition tests were printed in the same run as the resolvability check, so I saw
+   them before resolvability was judged. The criteria were applied unchanged.
+6. **Software.** harmonypy pinned to 0.0.10 (2.1 needs a C++ build that fails here). BisqueRNA installed from GitHub
+   (no longer on CRAN). scikit-image and scikit-misc added for scrublet and HVG selection.
+
+### Reference (GSE212447 healthy, 6 donors)
+- Cells: 47,398 → 34,434 after QC → 34,413 after scrublet → **31,322** after excluding 1,712 mixed and 1,379
+  low-quality cells.
+- 13 types (cells): Kc_basal 6,540, Kc_spinous 5,087, D_Fib 4,271, Muscle_pericyte 3,208, T_NK 3,017,
+  Myeloid 2,744, Vasc_endo 2,701, Mast 1,295, HF_ORS 952, Melanocytes 578, D_Sheath 433, Lymph_endo 393,
+  Eccrine 103.
+- **No dermal papilla population.** Of 5,199 fibroblast-compartment cells, 145 express ≥ 2 of
+  HHIP/PTCH1/CORIN/SOX2/WIF1 (14 express ≥ 3). No subcluster scores above 0.045 even at Leiden resolution 3
+  (exploration). DP cannot be deconvolved with this reference.
+- No hair matrix/IRS type: the shaft and matrix keratins are not detected, so it is absent from the reference.
+
+### Resolvability (`resolvability.csv`, `resolvability_groups.csv`)
+- **Fine types: none "resolvable"; Melanocytes and Myeloid "weak".**
+  - Bisque in silico is good for most types (r 0.82–0.97). The exceptions are **Mast (0.58)**, T_NK (0.69) and
+    Eccrine (0.74).
+  - dtangle is weaker (r 0.52–0.78 for HF_ORS, D_Sheath, Eccrine, Kc_basal, Kc_spinous, D_Fib).
+  - The two methods often disagree on the real bulk, especially in GSE36169 (Spearman across only 10 samples).
+- **Groups:**
+  - **Fibroblast = resolvable** (in silico 0.87/0.84; agreement 0.58/0.88).
+  - Epithelial, Immune, Melanocytes = weak.
+  - Vascular = not resolvable.
+
+### (a) Composition change (Bisque; percentage points, 95% CI)
+| Unit | Resolvable? | GSE36169 bald − haired (5 pairs) | GSE90594 AGA − healthy (14 v 14) |
+|---|---|---|---|
+| **Fibroblast group** (13.6% haired) | **yes** | **+5.8 (4.5 to 7.2), p 0.0003** | **+5.2 (2.7 to 7.7), p 0.0002** |
+| Epithelial group (43%) | weak | −9.0 (−16.6 to −1.4), p 0.03 | −9.1 (−14.1 to −4.2), p 0.001 |
+| Melanocytes (1.0%) | weak | +1.9 (0.1 to 3.6), p 0.04 | +1.9 (0.7 to 3.1), p 0.003 |
+| Immune group | weak | +1.8 (−9.2 to 12.8) | +2.9 (−0.9 to 6.6) |
+| Vascular group | no | −0.5 (−7.8 to 6.7) | −0.9 (−3.6 to 1.8) |
+| HF_ORS (fine) | no | −7.3 (−12.5 to −2.0) | −4.3 (−7.4 to −1.1) |
+| Mast (fine) | no | −1.3 (−10.0 to 7.4) | +0.2 (−3.6 to 4.0) |
+
+- Stability: leaving out each reference donor keeps the sign for every group. Among fine types, the sign flips only
+  for T_NK, Eccrine, Mast and Vasc_endo.
+- Reading:
+  - More fibroblasts and fewer follicle/epithelial cells in balding scalp, the same in two independent datasets.
+    This fits follicle miniaturisation and perifollicular fibrosis.
+  - Melanocytes roughly double from a ~1% base. That is plausible for sun-exposed bald scalp, but the estimate is
+    only "weak".
+  - Mast-cell numbers cannot be estimated reliably.
+  - GSE36169 alone (5 pairs) is underpowered.
+
+### (b) Cell-type-specific DE (TCA, GSE90594 only)
+- Units: Epithelial, Fibroblast, Vascular, Immune, Melanocytes; 17,130 genes.
+- **No gene reaches FDR < 0.05 in any resolvable or weak unit** (1 gene in Vascular, which is not resolvable).
+- Calibration on 5 label permutations: 5.0–6.1% of p < 0.05, 0 FDR hits. The method behaves, but n = 28 cannot
+  detect cell-type-specific changes.
+- Dermal papilla is absent from the reference; D_Fib, HF_ORS and Mast are not resolvable as separate types, so none
+  of the requested cell types gets CTS-DE. GSE36169 is not estimable.
+
+### (c) Shortlist targets: composition or within-cell? (`targets_composition.csv`, `targets_marker_proxy.csv`)
+| Gene (drugs) | Main expressing cells (share of bulk signal) | Pre-set rule | Post-hoc marker check | Verdict |
+|---|---|---|---|---|
+| KIT (avapritinib, dasatinib) | Mast 83–86%, melanocytes 10–13% | within-cell, **unreliable** (mast fraction not resolvable) | mast top-10 median 0.22/0.17 vs KIT 0.82/0.54 (not composition by the rule); canonical mast genes TPSAB1/CPA3/MS4A2/HDC +0.53–0.67 in GSE90594 (FDR ≤ 0.02), +0.11–0.43 n.s. in GSE36169; melanocyte markers +0.45/+0.23 | **unresolved**: likely partly more mast cells/melanocytes, partly more KIT per cell |
+| BCHE (rivastigmine, tacrine) | D_Fib 61–62% | within-cell (retained 0.30 in GSE36169, n.s.; 0.98 in GSE90594, p 0.002) | fibroblast markers rise 94%/69% as much as BCHE | **conflicting, leaning composition** (fibroblast expansion) |
+| PIK3R1 (alpelisib, copanlisib) | broad: T/NK 34–36%, D_Fib 20–21% | within-cell (GSE90594 p 0.003; GSE36169 n.s.) | T/NK and fibroblast markers rise as much | **unresolved; small effect (logFC 0.2) consistent with composition** |
+| ITPR1 (caffeine) | vascular endothelium 28%, smooth muscle 26% | within-cell (retained 0.8–1.0; GSE90594 p 0.007) | vascular/muscle markers do not move | **within-cell, weak** (small effect; vascular fractions not resolvable) |
+| AR (context) | D_Fib 34%, Kc_basal 29% (no DP in the reference) | unresolved | fibroblast markers rise more than AR | small AR rise tracks fibroblast expansion; the DP–AR question is untestable here |
+| PTGDS (context) | D_Fib 96% | within-cell (retained 0.75/0.93; adj p 0.03/0.0008) | fibroblast markers +0.39–0.65 vs PTGDS +0.97–1.65 | **within-cell beyond composition** (the Garza 2012 PGD2 finding holds per cell) |
+
+- TCA effects for the targets in their group: all n.s. (p 0.26–0.82).
+
+### Status
+Phase 3b fallback done. Every claim above rests on n = 5 pairs + 14 v 14 and one healthy reference. Phase 4 not
+started.

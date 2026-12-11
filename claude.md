@@ -10,9 +10,9 @@ I'm a software developer, not a biologist: explain biology briefly when it matte
 2. Cross-check against baldness GWAS genes (UK Biobank, Hagenaars 2017 and newer) — done
 3. Find candidate drugs, two tracks (A: LINCS/CLUE, B: target-based) — done (cleanup 2026-12-10: structural genes
    blocked both ways, venetoclax excluded; Track A to be rerun on the user's CLUE export when it arrives)
-3b. **Single-cell scalp data: search done (`results/sc_datasets/datasets.csv`); cell-type plan proposed in
-   RESEARCH_LOG, not run — needs go-ahead**
-4. Validate (minoxidil/finasteride-like hits should rank well), check PubMed/ClinicalTrials.gov — not started, needs go-ahead
+3b. Single-cell scalp data: search done (`results/sc_datasets/datasets.csv`); Luo 2026 dropped. Fallback done:
+   deconvolution of GSE36169 + GSE90594 with the GSE212447 healthy reference (scripts 17–21, `results/deconv/`)
+4. **Validate (minoxidil/finasteride-like hits should rank well), check PubMed/ClinicalTrials.gov — not started, needs go-ahead**
 5. Write up (GitHub + bioRxiv preprint)
 
 Results and decisions so far: `RESEARCH_LOG.md`.

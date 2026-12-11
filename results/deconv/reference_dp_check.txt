@@ -1,0 +1,4 @@
+Fibroblast-compartment cells: 5199
+Cells expressing >=2 / >=3 of the 5 core DP markers (HHIP, PTCH1, CORIN, SOX2, WIF1): 145 / 14
+Highest D_Papilla set score of any fibroblast subcluster: 0.045 (threshold for a DP label 0.3)
+% of each core marker's expressing cells: HHIP 1.0%, PTCH1 9.5%, CORIN 14.4%, SOX2 4.2%, WIF1 1.0%

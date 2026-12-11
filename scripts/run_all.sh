@@ -29,3 +29,10 @@ unset SSLKEYLOGFILE   # if set, it crashes Python's OpenSSL on Windows
 
 # phase 3b: single-cell dataset search (search only; cached in data/raw/sc_search/)
 "$PY" scripts/16_sc_dataset_search.py  # GEO, CELLxGENE, PubMed/Europe PMC, SRA run info, curated table
+
+# phase 3b fallback: deconvolution of the bulk datasets with a healthy-scalp single-cell reference
+"$PY" scripts/17_scref_download.py         # GSE212447 healthy samples (6 x 10x matrices)
+"$PY" scripts/18_scref_build.py            # QC, Harmony, clustering, labels, markers, pseudobulks (cache in data/processed/scref)
+"$RSCRIPT" scripts/19_deconv_fractions.R   # Bisque + dtangle fractions, resolvability, (a) composition change
+"$RSCRIPT" scripts/20_deconv_ctsde.R       # (b) TCA cell-type-specific DE, (c) targets: composition vs within-cell
+"$PY" scripts/21_deconv_markercheck_fig.py # post-hoc marker check for (c), figure

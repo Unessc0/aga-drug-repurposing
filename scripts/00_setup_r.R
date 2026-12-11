@@ -16,7 +16,10 @@ if (file.exists("renv.lock")) {
     "bioc::hgu133a.db",   # probe -> gene symbol annotation for GPL96
     "bioc::AnnotationDbi",
     "bioc::GEOquery",     # read GEO series matrix files
-    "data.table"
+    "data.table",
+    "dtangle",            # deconvolution (sensitivity method), phase 3b fallback
+    "TCA",                # cell-type-specific DE from bulk (tensor composition analysis)
+    "cozygene/bisque"     # BisqueRNA (archived from CRAN): reference-based deconvolution
   )
   renv::install(pkgs, prompt = FALSE)
   renv::snapshot(type = "all", prompt = FALSE)
