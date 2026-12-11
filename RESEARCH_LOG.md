@@ -750,3 +750,229 @@ Classification rule, checked in this order:
 ### Status
 Phase 3b fallback done. Every claim above rests on n = 5 pairs + 14 v 14 and one healthy reference. Phase 4 not
 started.
+
+## 2026-12-10 — Track A update: plan (fixed before any local-WTCS result; scripts 22–25)
+User decisions: CLUE is skipped (its free access is for non-profit academics only; the user is not eligible). The
+local CMap-style computation becomes the primary Track A result; the web methods become secondary.
+
+**Agent-run web results (provenance).** A separate agent ran iLINCS and L2S2 (SigCom LINCS was down: HTTP 503 and
+time-outs) on 2026-12-11 UTC with the same `top150_up/down.txt` lists, and left its outputs in `data/raw/trackA/`
+(README, iLINCS and L2S2 compound tables, their comparison, gene coverage). I did not rerun those queries. The files
+are read as data only; md5 sums go to `results/trackA/web_methods_provenance.csv`. Caveats copied from that README:
+iLINCS scored only the 29 landmark genes of the 300 (10 up, 19 down); L2S2 scored 293/300 genes (7 old symbols
+missing) and returns only the top 1,000 reverser signatures; the agent also tried the local download but its
+bandwidth was too low. All methods use LINCS L1000 data, so agreement between them is not independent evidence.
+
+**Local data.** GEO GSE92742 Level 5 (473,647 signatures) + GSE70138 Level 5 (118,050), 12,328 genes, checked
+against GEO's SHA512SUMS and the matrix shape (script 22). The system drive had 13 GB free, so the ~29 GB of
+unpacked `.gctx` files live on drive D:, reached via a junction at `data/raw/LINCS/level5` (still under the
+gitignored `data/`).
+
+**Scoring (script 23), CMap 2017 conventions:**
+- Gene space: BING genes (10,174). Query: the 150 up + 150 down genes (all in BING).
+- Score: weighted KS ES (weight |z|) → WTCS (zero if the up and down ES have the same sign) → NCS (divided by the
+  mean positive / |mean negative| WTCS of the same dataset × cell line) → compound score.
+- Compound score: max-quantile (33rd vs 67th percentile) within a cell line, then across cell lines.
+- Only compound signatures (`trt_cp`): 205,034 + 107,404 = 312,438.
+- FDR: 200 random queries (150/150 random BING genes), scored and summarised the same way. p = the share of null
+  compound scores ≤ observed, pooled within strata of number of cell lines. BH.
+- **Local hit = reversal q < 0.05.**
+- Self-test: the vectorised ES equals a brute-force running-sum ES; the sign convention was checked on synthetic
+  mimic/reverse rows.
+- Reading uses h5py on contiguous blocks; the matrix orientation is checked against cmapPy's `parse` on the first
+  signatures.
+
+**Cell-cycle / proliferation check.** Overlap of the query with MSigDB Hallmark sets (Enrichr "MSigDB_Hallmark_2020"):
+- E2F targets: 0 up / 0 down.
+- G2-M checkpoint: 0 up / 1 down (EFNA5).
+- Mitotic spindle: 0 up / 3 down (NCK2, PALLD, TIAM1).
+So the lists carry almost no cell-cycle genes, and removing them (planned "cc_removed" query) changes 4 of 300
+genes. Any proliferation artefact would have to come from correlation with the proliferation axis, not from
+cell-cycle genes in the query. Pre-specified checks:
+1. Proliferation score per signature = mean z of the Hallmark E2F + G2-M genes. Report the Spearman correlation
+   with WTCS, and the proliferation score of the top reversers vs all signatures.
+2. Proliferation-adjusted analysis: WTCS residual after a linear fit on the proliferation score within dataset ×
+   cell line, applied identically to the null.
+3. cc_removed query, as asked.
+
+Also run: the stable-genes query (5/5 leave-one-man-out, as in script 14), and signatures with TAS ≥ 0.2 only.
+
+**Cross-method (script 24).**
+- Compounds are matched by LINCS pert_id (local, L1000CDS2) or by normalised name (iLINCS, L2S2).
+- "2+ methods" = top 100 of at least two of: local, iLINCS, L2S2, L1000CDS2 (its 35 compounds).
+- **both_tracks changes definition:** it was "in the L1000CDS2 top 50"; it is now "Track B drug with local reversal
+  q < 0.05". Script 15 now runs after 22–24.
+
+**KIT/ABL class.**
+- Membership: ChEMBL-curated inhibitory mechanism on any target containing KIT (P10721) or ABL1 (P00519): 50
+  molecules, 17 approved. Matched to LINCS by InChIKey skeleton or name.
+- Test: one-sided Mann–Whitney, class vs all other compounds, for the main, cc_removed, proliferation-adjusted and
+  TAS analyses.
+- Membership is fixed by ChEMBL before scoring. The ABL1 side includes umbralisib (ChEMBL annotation) and
+  asciminib.
+
+**Literature (script 25).** PubMed counts for every approved class member (hair, alopecia, hair growth,
+pigmentation, mast cells, AGA), plus the top 5 'Best Match' papers per query; background queries: mast cells in
+AGA, KIT/SCF and hair, TKIs and hair.
+
+## 2026-12-10 — Track A update: results (scripts 22–25, `results/trackA/`)
+
+### Fixes and deviations
+- **Bug caught by a guard, no results affected.** GSE92742 and GSE70138 store the 12,328 genes in different orders.
+  The first full run stopped on the gene-order assert. Columns are now mapped by Entrez ID in each file.
+- **Deviation: compound = LINCS pert_iname, not pert_id.** The first table listed some drugs twice under different
+  BRD ids (sunitinib, sorafenib, tozasertib, BI-2536). 21,299 pert_ids become 20,547 compounds. The FDR result is
+  the same before and after (0 hits).
+- **Added, descriptive only (no FDR):** each compound's best single-signature NCS and its rank. The web methods rank
+  compounds this way, so it allows a like-for-like comparison. It favours compounds with many signatures
+  (Spearman of n_signatures vs best-signature rank = −0.61).
+- **KIT/ABL class members take the ChEMBL identity of their class match.** LINCS sorafenib's InChIKey resolves to a
+  separate, unapproved ChEMBL record (CHEMBL164433).
+
+### Data
+- Both Level 5 files match GEO's SHA-512 sums and expected shapes (`data/raw/LINCS/level5/MANIFEST.tsv`):
+  - GSE92742: 21.3 GB gz, 23.4 GB unpacked.
+  - GSE70138: 5.4 GB gz, 5.8 GB unpacked.
+- Download: 8 parallel connections, ~19 MB/s, 37 min.
+- Scored: 312,438 compound signatures, 20,547 compounds, 83 cell lines.
+
+### Primary result: local WTCS (`wtcs_summary.txt`, `wtcs_compounds.csv`)
+- **0 of 20,547 compounds reach reversal q < 0.05.** Same in the cell-cycle-removed, stable-genes and
+  proliferation-adjusted analyses.
+- TAS ≥ 0.2 subset: 4 of 12,384 pass. None is an approved drug (ChEMBL: dolastatin-10 reached phase 2 at most;
+  the other three have no approved ChEMBL record):
+  - dolastatin-10 (cytotoxic tubulin binder);
+  - ARG-A1-2;
+  - BRD-M33077182;
+  - BRD-K79251086.
+- p-value tail (main analysis): p < 0.01 for 214 compounds (205 expected under the null); p < 0.001 for 48 (21
+  expected). A slight excess in the extreme tail, nothing that survives FDR.
+- The top of the ranking is mostly unnamed BRD compounds with 1–3 signatures:
+  - 40 of the top 100 have their best signature in VCaP (a prostate cancer line);
+  - 38 of the top 100 were measured in a single cell line (22% of all compounds).
+- 55% of signatures have WTCS = 0 (the up-set and down-set ES have the same sign). As a result, the
+  max-quantile summary gives 0 to many compounds with many signatures (imatinib, nilotinib, sunitinib, ...: all
+  tied at rank 6,172).
+- **Reading:** no LINCS compound reverses the 150/150 balding signature more than random 150/150 gene sets do.
+  Track A provides no FDR-controlled candidate. The ranking is exploratory only.
+
+### Proliferation / cell-cycle check
+- The query carries almost no cell-cycle genes: 0 up and 4 down (EFNA5, NCK2, PALLD, TIAM1). Removing them leaves
+  compound scores almost unchanged (Spearman 0.948; top-100 overlap 88).
+- Correlation of WTCS with the signature's proliferation score:
+  - Spearman ρ = 0.105 over all signatures;
+  - random queries: median −0.011, 95% range −0.219 to 0.229; 17% of random queries are ≥ 0.105.
+  - So the link to proliferation is not unusual for a query of this size.
+- Top 100 reversers: the median proliferation score of their reversing signatures is −0.05 (all signatures: 0.00).
+  Only 3 of 100 fall below the 5th percentile (−0.71).
+- The proliferation-adjusted ranking is close to the main one (Spearman 0.854; top-100 overlap 53). It has more
+  small p-values (p < 0.01: 771 vs 205 expected), but still 0 at q < 0.05.
+- **Conclusion:** the local result is not driven by proliferation or cell-cycle genes. No further rerun was
+  needed beyond the pre-specified cell-cycle-removed query.
+
+### Web methods, folded in as secondary (`compounds_combined.csv`, `web_methods_provenance.csv`)
+- Not matched to a LINCS name: 44 of iLINCS's top 100 (it uses other identifiers, e.g. BSPBIO_…, CHEMBL…) and 12
+  of L2S2's top 100.
+- 11 compounds are in the top 100 of 2+ methods:
+
+  | Compound | Class | Local rank (q) |
+  |---|---|---|
+  | BRD-K34007913 | — | #12 (q 0.40) |
+  | colchicine | antimitotic | #71 (q 0.40) |
+  | MG-132 | proteasome inhibitor | #280 |
+  | PHA-793887 | CDK inhibitor | #568 |
+  | nocodazole | antimitotic | #2,973 |
+  | vorinostat | HDAC inhibitor | #3,467 |
+  | BI-2536 | PLK1 inhibitor | #4,552 |
+  | ABT-751 | antimitotic | #6,172 |
+  | tozasertib | Aurora kinase inhibitor | #6,172 |
+  | doramapimod | p38 inhibitor | #6,172 |
+  | DG-041 | EP3 antagonist | #6,172 |
+
+- Their best signatures by our proliferation score:
+  - antiproliferative: PHA-793887 −0.93, vorinostat −0.75, MG-132 −0.55;
+  - near 0: the others.
+- **Reading:** the cross-method overlap is a generic antimitotic/kinase/HDAC pattern. These methods share the
+  LINCS data, so their agreement is not independent, and the local full-signature run does not support them.
+
+### KIT/ABL class (`kit_abl_class.csv`)
+- 50 ChEMBL class molecules, 30 of them in LINCS.
+- Class vs all other compounds (one-sided Mann–Whitney):
+
+  | Analysis | p | P(class < other) |
+  |---|---|---|
+  | main | 0.88 | 0.56 |
+  | cell-cycle removed | 0.97 | |
+  | proliferation-adjusted | 0.70 | |
+  | TAS ≥ 0.2 | 0.71 | |
+  | stable genes | 0.90 | |
+
+  **No class signal.**
+- Individual drugs:
+  - **imatinib:** 266 signatures; summary score 0 (rank 6,172, tied). Its best signature (NCS −1.50, A549) ranks
+    #231 by best signature, which matches iLINCS ranking one imatinib signature first (on 29 landmark genes).
+    But only 6.8% of its signatures have NCS < −1, below the 8.8% base rate across all signatures
+    (signature-weighted mean of `frac_sigs_ncs_below_-1`). That best signature is not antiproliferative
+    (proliferation score +0.09).
+  - **nilotinib:** summary 0 (#6,172); best signature #532.
+  - **bosutinib:** #2,469; best signature #227.
+  - **dasatinib:** #20,420 of 20,547, among the strongest *mimickers* (score +1.12).
+  - **avapritinib:** not in LINCS (approved 2020, after the L1000 data).
+- **Conclusion:** the KIT/ABL class seen in the web methods does not hold in the local run.
+
+### Track B drugs in LINCS (`trackB_drugs_in_lincs.csv`)
+- 28 of 34 Track B drugs are in LINCS. None reaches local q < 0.05, so **both_tracks = none**.
+- The shortlist is unchanged: same 7 drugs in the same order. None of the 7 was both-tracks under the old
+  L1000CDS2 rule either.
+- Shortlist drugs in the local run:
+  - caffeine #18,160, rivastigmine #17,840 and dasatinib #20,420: on the mimic side;
+  - alpelisib #13,630;
+  - tacrine #6,172.
+- Track A has no working positive control. AR antagonists do not reverse the signature either: bicalutamide
+  #13,300, enzalutamide #6,172 (tied), nilutamide #1,221. Most LINCS cell lines are cancer lines in which
+  androgen signalling is not the main driver.
+
+### Literature: KIT/ABL inhibitors (script 25; `kit_literature.csv`, `kit_literature_papers.csv`)
+- PubMed counts, in the order hair / alopecia / hair growth / pigmentation / mast cells:
+
+  | Drug | Hair | Alopecia | Hair growth | Pigmentation | Mast cells |
+  |---|---|---|---|---|---|
+  | imatinib | 52 | 27 | 5 | 151 | 341 |
+  | sorafenib | 111 | 102 | 2 | 40 | 21 |
+  | sunitinib | 32 | 22 | 1 | 40 | 24 |
+  | nilotinib | 23 | 16 | 1 | 19 | 27 |
+  | pazopanib | 23 | 10 | 1 | 49 | 5 |
+  | dasatinib | 18 | 10 | 2 | 25 | 70 |
+  | avapritinib | 3 | 3 | 0 | 4 | 126 |
+
+  "drug AND androgenetic alopecia": 0 hits for all 17 approved class drugs.
+- **Biology (brief):** KIT is the receptor that melanocytes (pigment cells) need. Loss of KIT causes piebaldism.
+  Blocking it therefore changes skin and hair colour.
+- Key papers (titles reviewed). **Pigment changes, in both directions:**
+  - imatinib-induced hyperpigmentation (PMID 39282527);
+  - imatinib-induced generalized vitiligo (35285938);
+  - hair repigmentation with nilotinib (NEJM 2022, 35929831; also 40257297);
+  - dasatinib hypopigmentation of skin and hair (37698254);
+  - avapritinib hair colour changes (35430113);
+  - pazopanib "zebra" hair depigmentation (40306548).
+- **Hair-follicle adverse events:**
+  - nilotinib keratosis pilaris (27194977) and lichen planopilaris, a scarring alopecia (33937983, 39420544);
+  - inflammatory non-scarring alopecia with nilotinib (23552567);
+  - "Pazopanib-induced alopecia, an underestimated toxicity?" (26029668);
+  - a 2023 review of medications associated with alopecia that mentions imatinib (37268392).
+- **Hair growth:** no report of a KIT/ABL inhibitor growing hair, and none in AGA. The nearest is a senolytic
+  paper returned by the dasatinib query: depleting senescent cells restored hair-follicle inductive properties
+  (Aging Cell 2025, 39614601). That is a senescence mechanism, not KIT.
+- **Mast cells in AGA:** 13 PubMed papers in total. Among them:
+  - "Dermal fibrosis in male pattern hair loss: a suggestive implication of mast cells" (2008, 18286292);
+  - comparative histopathology of male-pattern baldness (1988, 3214816);
+  - mast-cell infiltration distinguishes fibrosing alopecia in a pattern distribution from AGA (2026, 42902517);
+  - a 2026 review on inflammation–fibrosis coupling in AGA (42877598).
+- **Reading:** there is no evidence of benefit in AGA. The documented on-target effect in skin is depigmentation,
+  which makes topical KIT inhibition on the scalp a plausible hair-greying risk. KIT's Track B rationale (KIT up
+  in balding scalp) was already flagged as possibly a mast-cell composition effect (deconvolution entry above).
+
+### Status
+- Track A done with CLUE skipped: primary = local WTCS (no FDR hits), secondary = web methods.
+- Shortlist unchanged.
+- Phase 4 not started.

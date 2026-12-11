@@ -1,11 +1,15 @@
 """15_shortlist.py — the phase-3 shortlist: top 10 approved drugs, annotated.
 
 Rules (fixed in RESEARCH_LOG before results): Track B ranking order, with "found in both tracks" as the first
-tie-breaker after evidence tier; drugs whose only matched target is AR are positive controls (reported separately);
+tie-breaker after evidence tier (both tracks = Track B drug with local-WTCS reversal q < 0.05, script 24; until
+2026-12-10 it was the L1000CDS2 top 50); drugs whose only matched target is AR are positive controls (reported separately);
 at most 2 drugs per target gene; drugs in EXCLUDED (published evidence against, with PMID) are skipped.
-Input : results/trackB/ranking.csv, results/trackB/links.csv, results/trackA/drugs.csv, data/raw/drugs/chembl_molecules.json
+Input : results/trackB/ranking.csv, results/trackB/links.csv, results/trackA/compounds_combined.csv (script 24),
+        results/trackA/drugs.csv (L1000CDS2), data/raw/drugs/chembl_molecules.json
+Run after scripts 22-24 (run_all.sh does).
 Output: results/shortlist.csv           the 10 drugs
-        results/shortlist_context.csv   same annotation for the positive controls and the approved Track A hits
+        results/shortlist_context.csv   same annotation for the positive controls, excluded drugs, approved Track A
+                                        reversers (local WTCS; L1000CDS2; 2+ methods) and approved KIT/ABL inhibitors
 Raw   : data/raw/drugs/annotation_cache.json (ChEMBL ATC/indications, PubMed counts; cached)
 """
 import json
@@ -22,6 +26,7 @@ ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw" / "drugs"
 RES = ROOT / "results"
 N_SHORT = 10
+N_CONTEXT_WTCS = 10  # approved local-WTCS reversers (q < 0.05) annotated in shortlist_context.csv
 CAP_PER_TARGET = 2
 CHEMBL = "https://www.ebi.ac.uk/chembl/api/data"
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
@@ -121,11 +126,15 @@ def main() -> None:
     R = pd.read_csv(RES / "trackB/ranking.csv")
     L = pd.read_csv(RES / "trackB/links.csv", dtype={"entrez": str})
     A = pd.read_csv(RES / "trackA/drugs.csv")
+    C = pd.read_csv(RES / "trackA/compounds_combined.csv")
     mols = json.loads((RAW / "chembl_molecules.json").read_text())
-    both = set(A[A.both_tracks].chembl_parent.dropna())
+    both = set(C[C.both_tracks].trackB_drug.dropna())
     R["both_tracks"] = R.drug.isin(both)
+    tbc = C.dropna(subset=["trackB_drug"]).sort_values("main_rank").drop_duplicates("trackB_drug").set_index("trackB_drug")
+    R["trackA_wtcs_rank"] = R.drug.map(tbc.main_rank)
+    R["trackA_wtcs_q"] = R.drug.map(tbc.main_q)
     a_ok = A[A.chembl_parent.notna() & (A.chembl_parent != "AMBIGUOUS")]
-    R["trackA_best_rank"] = R.drug.map(a_ok.groupby("chembl_parent").best_rank.min())
+    R["trackA_cds2_rank"] = R.drug.map(a_ok.groupby("chembl_parent").best_rank.min())
     R = R.sort_values(["best_tier", "both_tracks", "curated", "max_abs_z", "n_sources", "drug_name"],
                       ascending=[True, False, False, False, False, True])
 
@@ -166,14 +175,15 @@ def main() -> None:
             "evidence_tier": "1: GWAS + expression" if r.best_tier == 1 else "2: expression only (both datasets)",
             "tier1_targets": r.tier1_targets if isinstance(r.tier1_targets, str) else "",
             "direction_check": direction, "curated_link": r.curated, "link_sources_n": r.n_sources,
-            "trackB_rank": r["rank"], "both_tracks": r.both_tracks, "trackA_best_rank": r.trackA_best_rank,
+            "trackB_rank": r["rank"], "both_tracks": r.both_tracks, "trackA_wtcs_rank": r.trackA_wtcs_rank,
+            "trackA_wtcs_q": r.trackA_wtcs_q, "trackA_cds2_rank": r.trackA_cds2_rank,
             "mechanism": r.mechanisms, "review_flags": "; ".join(flags)}))
     out = pd.DataFrame(rows)
     for i, row in out.iterrows():
         if row.systemic_concern:
             out.loc[i, "review_flags"] = "; ".join(x for x in [row.review_flags, "systemic use: " + row.systemic_concern] if x)
     cols = ["shortlist_rank", "drug", "chembl_id", "target_genes", "evidence_tier", "tier1_targets", "direction_check",
-            "both_tracks", "trackB_rank", "trackA_best_rank", "curated_link", "link_sources_n", "mechanism",
+            "both_tracks", "trackB_rank", "trackA_wtcs_rank", "trackA_wtcs_q", "trackA_cds2_rank", "curated_link", "link_sources_n", "mechanism",
             "approved_for", "atc", "first_approval", "pubmed_hair_hits", "pubmed_skin_hits",
             "key_paper", "topical_use", "molecule_type", "mw", "review_flags", "pubmed_query_hair"]
     out[cols].to_csv(RES / "shortlist.csv", index=False, float_format="%.4g")
@@ -194,13 +204,32 @@ def main() -> None:
                                                "chembl_id": cid, "trackB_rank": r["rank"],
                                                "trackB_percentile": r.percentile, "target_genes": r.target_genes,
                                                "excluded_reason": why}))
+    def wtcs_cols(c):
+        return {"trackA_wtcs_rank": c.main_rank, "trackA_wtcs_score": c.main_score, "trackA_wtcs_q": c.main_q,
+                "trackA_prolifadj_rank": c.prolifadj_rank, "trackA_prolifadj_q": c.prolifadj_q,
+                "trackA_n_cells": c.n_cells, "trackA_best_cell": c.best_cell, "ilincs_rank": c.ilincs_rank,
+                "l2s2_rank": c.l2s2_rank, "cds2_best_signature_rank": c.cds2_best_signature_rank,
+                "n_methods_top100": c.n_methods_top100}
+    ok = C[C.approved & C.chembl_parent.notna() & (C.chembl_parent != "AMBIGUOUS")].sort_values("main_rank")
+    ok = ok.drop_duplicates("chembl_parent")
+    groups = [("Track A primary: approved local-WTCS reverser (q<0.05), top " + str(N_CONTEXT_WTCS),
+               ok[ok.local_hit_q05].head(N_CONTEXT_WTCS)),
+              ("Track A: approved, top 100 in 2+ methods (not independent)", ok[ok.flag_2plus_methods]),
+              ("KIT/ABL inhibitor (approved; cross-track check)", ok[ok.kit_abl_class])]
+    for g, df in groups:
+        for _, c in df.iterrows():
+            ctx.append(annotate(c.chembl_parent, c.chembl_name or c["name"],
+                                {"group": g, "drug": c.chembl_name or c["name"], "chembl_id": c.chembl_parent,
+                                 **wtcs_cols(c)}))
     for _, a in A[A.approved].iterrows():
-        ctx.append(annotate(a.chembl_parent, a["name"], {"group": "Track A approved hit (signature reversal)",
+        c = C[C.chembl_parent == a.chembl_parent]
+        ctx.append(annotate(a.chembl_parent, a["name"], {"group": "Track A secondary: L1000CDS2 approved hit (top 50)",
                                                          "drug": a["name"], "chembl_id": a.chembl_parent,
-                                                         "trackA_best_rank": a.best_rank,
+                                                         "trackA_cds2_rank": a.best_rank,
                                                          "trackA_signatures_top50": a.n_signatures_top50,
                                                          "trackA_cell_lines": a.cell_lines,
-                                                         "in_stable_genes_query": a.in_stable_genes_query}))
+                                                         "in_stable_genes_query": a.in_stable_genes_query,
+                                                         **(wtcs_cols(c.iloc[0]) if len(c) else {})}))
     pd.DataFrame(ctx).to_csv(RES / "shortlist_context.csv", index=False, float_format="%.4g")
 
     pd.set_option("display.width", 250)

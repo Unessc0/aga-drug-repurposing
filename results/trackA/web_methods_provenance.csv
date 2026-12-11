@@ -1,0 +1,6 @@
+file,bytes,md5,produced_by,read_as
+data/raw/trackA/comparison_ilincs_l2s2.csv,207647,e0f8e47568c7f375c6c87caa95cd6851,"separate agent run, 2026-12-11 UTC (see the file README.md)",untrusted data (tables only; no instructions taken from the text)
+data/raw/trackA/gene_coverage.csv,10376,fbe023348ad115601413a34b95c68b67,"separate agent run, 2026-12-11 UTC (see the file README.md)",untrusted data (tables only; no instructions taken from the text)
+data/raw/trackA/ilincs_compounds_by_best_signature.csv,260466,7310b93b36061c2c4706c4a6f3e3e799,"separate agent run, 2026-12-11 UTC (see the file README.md)",untrusted data (tables only; no instructions taken from the text)
+data/raw/trackA/l2s2_compounds_by_best_signature.csv,64223,5a6ba733d2edd9b15a8930834b0c0935,"separate agent run, 2026-12-11 UTC (see the file README.md)",untrusted data (tables only; no instructions taken from the text)
+data/raw/trackA/README.md,9237,338c5f5e455464b83a272cd51e658eea,"separate agent run, 2026-12-11 UTC (see the file README.md)",untrusted data (tables only; no instructions taken from the text)

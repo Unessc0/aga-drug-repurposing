@@ -1,0 +1,31 @@
+name,class_chembl,class_genes,class_max_phase,n_signatures,n_cells,main_score,main_q,main_rank,ccrm_rank,prolifadj_score,prolifadj_q,prolifadj_rank,tas02_rank,median_prolif_reversing_sigs,frac_sigs_ncs_below_-1,best_ncs,best_ncs_rank,best_ncs_sig_percentile,best_cell,best_dose,best_time,ilincs_rank,l2s2_rank,cds2_best_signature_rank,class_mechanisms
+tandutinib,CHEMBL124660,KIT,2.0,59,15,-0.7375,1,1511,5062,-1.949,0.2818,3098,1300,-0.0691,0.1695,-1.213,3513,0.02011,PC3,0.04 um,24 h,,206,,Stem cell growth factor receptor inhibitor
+bosutinib,CHEMBL288441,ABL1,4.0,197,28,-0.6148,1,2469,2410,-0.9913,0.4504,5753,688,0.1384,0.1269,-1.5,227,0.0007842,SKL.C,3.33 um,24 h,114,126,,Bcr/Abl fusion protein inhibitor; Tyrosine-protein kinase ABL inhibitor
+quizartinib,CHEMBL576982,KIT,4.0,240,32,-0.01719,1,5872,6109,-0.3197,0.7211,7573,1417,-0.05887,0.09167,-1.288,2091,0.01016,ASC,0.04 um,24 h,562,25,,Stem cell growth factor receptor inhibitor
+telatinib,CHEMBL2079588,KIT,2.0,42,7,-0.006896,1,6064,1.423e+04,-0.4314,0.7211,6981,3058,0.07077,0.119,-1.3,1908,0.009064,YAPC,3.33 um,24 h,943,208,,Stem cell growth factor receptor inhibitor
+tivozanib,CHEMBL1289494,KIT,4.0,281,72,0,1,6172,6109,-0.2109,0.7211,1.01e+04,3069,0.05148,0.09253,-1.464,342,0.001226,HCC515,3.33 um,24 h,2375,284,,Stem cell growth factor receptor inhibitor
+sunitinib,CHEMBL535,KIT,4.0,148,25,0,1,6172,1.259e+04,-0.398,0.7211,7102,1999,-0.01979,0.1216,-1.381,899,0.003655,NPC,1.11 um,24 h,81,,,Stem cell growth factor receptor inhibitor
+sorafenib,CHEMBL1336,KIT,4.0,284,24,0,1,6172,6109,-0.2846,0.7211,8009,3040,0.04281,0.1092,-1.332,1439,0.006388,SKBR3,10.0 um,3 h,70,374,,Stem cell growth factor receptor inhibitor
+regorafenib,CHEMBL1946170,ABL1;KIT,4.0,156,21,0,1,6172,6109,-0.467,0.7084,6881,9591,0.04617,0.07692,-1.328,1478,0.006619,MCF7,0.12 um,24 h,366,56,,Stem cell growth factor receptor inhibitor; Tyrosine-protein kinase ABL inhibitor
+rebastinib,CHEMBL1738757,ABL1,2.0,132,22,0,1,6172,6109,0.1739,0.7775,1.43e+04,3069,-0.009383,0.09091,-1.388,832,0.003351,SKL,0.37 um,24 h,330,423,,Tyrosine-protein kinase ABL inhibitor
+ponatinib,CHEMBL1171837,ABL1,4.0,157,24,0,1,6172,6109,-0.3168,0.7211,7608,3069,0.1623,0.05732,-1.359,1131,0.004769,ASC.C,0.12 um,24 h,211,,,Bcr/Abl fusion protein inhibitor
+OSI-930,CHEMBL1614710,KIT,1.0,180,27,0,1,6172,6109,-0.3539,0.7211,7317,2259,0.1085,0.1056,-1.515,196,0.0006689,MDAMB231,100 nM,24 h,493,,,Stem cell growth factor receptor inhibitor
+nilotinib,CHEMBL255863,ABL1,4.0,282,21,0,1,6172,6109,-0.3471,0.7211,7372,2386,0.08193,0.1135,-1.427,532,0.001991,PHH,10 µM,24 h,102,196,,Bcr/Abl fusion protein inhibitor; Tyrosine-protein kinase ABL inhibitor
+imatinib,CHEMBL941,ABL1;KIT,4.0,266,23,0,1,6172,6109,-0.3149,0.7211,7621,3069,0.0861,0.06767,-1.498,231,0.0008002,A549,10 µM,24 h,2,257,,Bcr/Abl fusion protein inhibitor; Stem cell growth factor receptor inhibitor; Tyrosine-protein kinase ABL inhibitor
+foretinib,CHEMBL1230609,KIT,2.0,204,15,0,1,6172,6109,-0.3484,0.7211,7359,1.002e+04,-0.1611,0.03431,-1.229,3141,0.01735,HS578T,0.37 um,24 h,919,,,Stem cell growth factor receptor inhibitor
+dovitinib,CHEMBL522892,KIT,3.0,179,18,0,1,6172,6109,-0.3553,0.7211,7309,2866,-0.01694,0.1341,-1.434,488,0.001818,BT20,1.11 um,24 h,2358,,,Stem cell growth factor receptor inhibitor
+flumatinib,CHEMBL3545413,ABL1,3.0,42,7,0.006567,1,1.272e+04,1.427e+04,0.3512,0.8985,1.486e+04,3069,-0.1179,0.02381,-1.061,7382,0.06243,PC3,3.33 um,24 h,,,,Tyrosine-protein kinase ABL inhibitor
+masitinib,CHEMBL1908391,KIT,3.0,240,32,0.01304,1,1.289e+04,1.335e+04,-0.3144,0.7211,7625,2604,0.08979,0.0875,-1.285,2146,0.01046,PHH,10 µM,24 h,,318,,Stem cell growth factor receptor inhibitor
+cediranib,CHEMBL491473,KIT,3.0,60,16,0.04433,1,1.322e+04,1.319e+04,0.5718,0.9211,1.588e+04,9980,0.0003345,0.03333,-1.007,8802,0.0846,PHH,10 µM,24 h,1148,,,Stem cell growth factor receptor inhibitor
+KW-2449,CHEMBL1908397,ABL1,1.0,174,24,0.1074,1,1.325e+04,1.368e+04,-0.3624,0.7211,7261,2997,-0.04355,0.09195,-1.371,996,0.004106,MCF7,1.11 um,24 h,966,217,,Tyrosine-protein kinase ABL inhibitor
+motesanib,CHEMBL572881,KIT,3.0,215,30,0.1193,1,1.326e+04,1.323e+04,0.315,0.8972,1.471e+04,1.006e+04,-0.0355,0.05581,-1.27,2384,0.01201,PC3,1.11 um,24 h,7,451,,Stem cell growth factor receptor inhibitor
+amuvatinib,CHEMBL2103851,KIT,2.0,222,29,0.2875,1,1.402e+04,1.338e+04,-0.3336,0.7211,7465,9819,0.1268,0.08108,-1.289,2074,0.01008,SKL.C,3.33 um,24 h,9,,,Stem cell growth factor receptor inhibitor
+vatalanib,CHEMBL101253,KIT,3.0,4,2,0.3046,1,1.42e+04,1.436e+04,-1.238,0.6447,4932,1.148e+04,-0.1291,0.25,-1.122,5764,0.04167,PC3,10 µM,6 h,,,,Stem cell growth factor receptor inhibitor
+AT-9283,CHEMBL495727,ABL1,2.0,90,10,0.3136,1,1.432e+04,1.409e+04,0.8533,0.922,1.714e+04,1.028e+04,-0.2077,0.08889,-1.174,4421,0.02782,A375,0.04 um,24 h,1048,,,Tyrosine-protein kinase ABL inhibitor
+ENMD-2076,CHEMBL482968,KIT,2.0,89,10,0.3159,1,1.436e+04,1.45e+04,0.6116,0.9211,1.604e+04,1.105e+04,0.06234,0.06742,-1.28,2238,0.01101,HCC515,1.11 µM,24 h,1688,,,Stem cell growth factor receptor inhibitor
+pazopanib,CHEMBL477772,KIT,4.0,245,32,0.327,1,1.452e+04,1.454e+04,0.5405,0.9211,1.575e+04,9702,-0.01573,0.06122,-1.314,1665,0.00773,MCF7,0.04 um,24 h,305,,,Stem cell growth factor receptor inhibitor
+SU-014813,CHEMBL1721885,KIT,2.0,42,7,0.3605,1,1.497e+04,1.975e+04,0.6092,0.9211,1.603e+04,2800,-0.08491,0.04762,-1.121,5778,0.04183,HELA,1.11 um,24 h,,,,Stem cell growth factor receptor inhibitor
+saracatinib,CHEMBL217092,ABL1,3.0,373,30,0.5972,1,1.702e+04,1.676e+04,0.8666,0.9224,1.72e+04,9589,0.02023,0.04558,-1.341,1328,0.005793,YAPC,0.12 um,24 h,202,288,,Tyrosine-protein kinase ABL inhibitor
+semaxanib,CHEMBL276711,KIT,3.0,61,15,0.7196,1,1.833e+04,1.913e+04,0.7308,0.9211,1.661e+04,1.168e+04,-0.089,0.04918,-1.27,2388,0.01202,PC3,3.33 um,24 h,1204,,,Stem cell growth factor receptor inhibitor
+midostaurin,CHEMBL608533,KIT,4.0,61,15,0.8146,1,1.904e+04,1.887e+04,1.138,0.9428,1.857e+04,1.112e+04,-0.01371,0.03279,-1.109,6108,0.04558,HELA,1.11 um,24 h,992,,,Stem cell growth factor receptor inhibitor
+dasatinib,CHEMBL1421,ABL1;KIT,4.0,719,32,1.117,1,2.042e+04,2.04e+04,1.914,0.9838,2.041e+04,1.218e+04,-0.05966,0.01808,-1.133,5476,0.03837,PC3,0.37 um,24 h,299,92,,Bcr/Abl fusion protein inhibitor; Stem cell growth factor receptor inhibitor; Tyrosine-protein kinase ABL inhibitor

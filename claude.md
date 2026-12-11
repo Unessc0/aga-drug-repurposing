@@ -9,7 +9,8 @@ I'm a software developer, not a biologist: explain biology briefly when it matte
 1. Build the balding signature: genes up/down in balding vs haired scalp — done
 2. Cross-check against baldness GWAS genes (UK Biobank, Hagenaars 2017 and newer) — done
 3. Find candidate drugs, two tracks (A: LINCS/CLUE, B: target-based) — done (cleanup 2026-12-10: structural genes
-   blocked both ways, venetoclax excluded; Track A to be rerun on the user's CLUE export when it arrives)
+   blocked both ways, venetoclax excluded). Track A update 2026-12-10: CLUE skipped (user not eligible); primary
+   Track A = local CMap WTCS on LINCS Level 5 (scripts 22–24); web methods (L1000CDS2, agent-run iLINCS/L2S2) secondary
 3b. Single-cell scalp data: search done (`results/sc_datasets/datasets.csv`); Luo 2026 dropped. Fallback done:
    deconvolution of GSE36169 + GSE90594 with the GSE212447 healthy reference (scripts 17–21, `results/deconv/`)
 4. **Validate (minoxidil/finasteride-like hits should rank well), check PubMed/ClinicalTrials.gov — not started, needs go-ahead**
@@ -56,8 +57,8 @@ Track B — target-based lookup:
 - Rank by evidence: GWAS + expression > expression only; direction must match.
 - Output `results/shortlist.csv`: top 10 approved drugs with target(s), tier, direction check, both-tracks flag,
   PubMed hair/skin hits + 1 key paper, topical use.
-- CLUE needs an account API key (not available here); Track A used L1000CDS2. The user will supply a CLUE export:
-  when it arrives, rerun Track A on it (same reporting: hits, cell lines, both-tracks flag).
+- CLUE is not used (free access is non-profit academic only; the user is not eligible). Track A primary = local
+  WTCS (script 23); both-tracks flag = Track B drug with local reversal q < 0.05 (script 24).
 
 ## Environment notes
 - R 4.6.2 is installed per-user and not on PATH:
@@ -65,6 +66,9 @@ Track B — target-based lookup:
 - This shell sets `SSLKEYLOGFILE`, which crashes Python's HTTPS on Windows: unset it before running Python.
   `uv pip` needs `--system-certs`.
 - Full rerun: `RSCRIPT=<path above> bash scripts/run_all.sh`.
+- C: is nearly full. LINCS Level 5 `.gctx` files (~29 GB) live on D:\aga-drug-repurposing-data\LINCS_level5,
+  linked as `data/raw/LINCS/level5` (junction).
+- Python file edits from the shell: use `-X utf8` (the Windows default encoding corrupts non-ASCII text).
 
 ## Rules
 - Never invent or estimate results. If a download or step fails, say so.

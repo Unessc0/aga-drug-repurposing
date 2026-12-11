@@ -25,7 +25,13 @@ unset SSLKEYLOGFILE   # if set, it crashes Python's OpenSSL on Windows
 "$PY" scripts/12_trackB_download.py    # ChEMBL, Open Targets, DGIdb
 "$PY" scripts/13_trackB_rank.py        # direction check, ranking, positive-control gate (exit 2 = gate failed)
 "$PY" scripts/14_trackA_lincs.py       # LINCS reversal query (L1000CDS2), coverage, cell lines
-"$PY" scripts/15_shortlist.py          # top 10 + PubMed + topical
+# Track A primary (local CMap WTCS); 22 needs ~55 GB free under data/raw/LINCS/level5 (a junction/symlink to a
+# larger drive is fine) and ~30 min at ~20 MB/s; 23 takes ~45 min
+"$PY" scripts/22_lincs_level5_download.py  # GSE92742 + GSE70138 Level 5 gctx, SHA-512 checked
+"$PY" scripts/23_trackA_wtcs.py            # WTCS -> NCS -> compound scores, random-query FDR, proliferation checks
+"$PY" scripts/24_trackA_combine.py         # + L1000CDS2, agent-run iLINCS/L2S2; KIT/ABL class; both-tracks flag
+"$PY" scripts/25_kit_literature.py         # PubMed: KIT/ABL inhibitors x hair, pigmentation, mast cells
+"$PY" scripts/15_shortlist.py              # top 10 + PubMed + topical (runs after 24: uses its both-tracks flag)
 
 # phase 3b: single-cell dataset search (search only; cached in data/raw/sc_search/)
 "$PY" scripts/16_sc_dataset_search.py  # GEO, CELLxGENE, PubMed/Europe PMC, SRA run info, curated table

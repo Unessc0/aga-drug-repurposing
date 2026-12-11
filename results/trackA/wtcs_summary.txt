@@ -1,0 +1,16 @@
+Local WTCS (CMap-style), run 2026-12-10
+BING genes in matrix: 10174; query genes in BING: main up 150 / down 150; cc_removed up 150 / down 146; stable up 103 / down 110
+cell-cycle genes removed: up 0, down 4 (Hallmark E2F Targets, G2-M Checkpoint, Mitotic Spindle)
+proliferation score genes (Hallmark E2F + G2-M, BING): 298
+signatures scored: 312438 (GSE92742 205034, GSE70138 107404); compounds (pert_iname) 20547 from 21299 pert_ids; cell lines 83
+Spearman rho(WTCS main, proliferation score) over all signatures: 0.105 (positive = signatures that lower proliferation genes tend to score as reversers); random queries: median -0.011, 2.5-97.5% -0.219 to 0.229; share of random queries >= observed 0.17
+main: compounds with reversal q<0.05: 0 of 20547
+ccrm: compounds with reversal q<0.05: 0 of 20547
+stable: compounds with reversal q<0.05: 0 of 20547
+prolifadj: compounds with reversal q<0.05: 0 of 20547
+tas02: compounds with reversal q<0.05: 4 of 12384
+top 100 main reversers: median proliferation score of reversing signatures -0.05 (all compound signatures: median -0.00, 5th percentile -0.71); 3 of 100 below the 5th percentile
+Spearman compound scores main vs ccrm: 0.948; top-100 overlap 88
+Spearman compound scores main vs stable: 0.742; top-100 overlap 58
+Spearman compound scores main vs prolifadj: 0.854; top-100 overlap 53
+Spearman compound scores main vs tas02: 0.454; top-100 overlap 12

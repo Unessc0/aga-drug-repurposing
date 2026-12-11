@@ -28,13 +28,24 @@ Scripts `08`–`10`; outputs in `results/gwas/`.
 - Genes linked only through skin eQTLs are not enriched.
 
 ### 3. Drug ranking
-Scripts `11`–`15`; outputs in `results/trackA/`, `results/trackB/`, `results/shortlist.csv`.
+Scripts `11`–`15` and `22`–`25`; outputs in `results/trackA/`, `results/trackB/`, `results/shortlist.csv`.
 - **Target-based** (Open Targets, ChEMBL, DGIdb):
   - Approved drugs whose action opposes the direction of their target gene: 34 drugs.
   - AR antagonists (bicalutamide, clascoterone) rank 2nd of 34. AR was added to the gene set on purpose, so this
     checks the pipeline; it does not validate it independently.
-- **Signature reversal** (LINCS L1000 via L1000CDS2): HDAC inhibitors dominate the top hits.
-- The 7-drug shortlist is weak and is labelled as such in the log.
+- **Signature reversal** (LINCS L1000):
+  - Primary analysis: CMap-style connectivity scores (WTCS → NCS), computed locally for all 312,438 compound
+    signatures in GEO GSE92742 + GSE70138, with 200 random gene-set queries as the null.
+  - **No compound reverses the balding signature more than random queries do.** 0 of 20,547 compounds pass FDR
+    < 0.05. The same holds with cell-cycle genes removed, with stable genes only, and after adjusting for
+    proliferation.
+  - Web tools (L1000CDS2; iLINCS and L2S2, run by a separate agent) return top lists dominated by antimitotic,
+    kinase, proteasome and HDAC inhibitors. All of them use the same LINCS data, so agreement between them is not
+    independent evidence, and most of their hits score poorly in the local run.
+  - **KIT/ABL inhibitors:** imatinib tops iLINCS, and KIT is a Track B target. As a class, these drugs do not
+    reverse the signature locally (one-sided p = 0.88). In patients, their main hair and skin effect is a change in
+    pigment; no study tests them in AGA.
+- **Shortlist:** 7 drugs, weak and labelled as such in the log. None is supported by both tracks.
 
 ### 3b. Single-cell context
 Scripts `16`–`21`; outputs in `results/sc_datasets/`, `results/deconv/`.
@@ -55,6 +66,8 @@ Not started.
 - **Requirements:** R 4.6 with renv (`renv.lock`); Python 3.12 (`requirements.txt`).
 - **Run:** `RSCRIPT=/path/to/Rscript PY=/path/to/python bash scripts/run_all.sh`
 - Raw data is downloaded by the scripts into `data/raw/` (not tracked).
+- Scripts `22`–`23` (LINCS Level 5) need ~55 GB of free disk under `data/raw/LINCS/level5` (a symlink to another
+  drive works) and about 1.5 hours.
 - API responses are cached there too, so reruns are deterministic. Delete the caches to re-query live databases.
 
 ## Repository map
@@ -72,7 +85,9 @@ All data are public:
 - **Expression:** GEO (GSE36169, GSE90594, GSE78722, GSE212447).
 - **Genetics:** NHGRI-EBI GWAS Catalog; GENCODE; GTEx.
 - **Drugs:** ChEMBL (CC BY-SA 3.0), Open Targets, DGIdb.
-- **Signatures:** LINCS L1000 / L1000CDS2.
+- **Signatures:** LINCS L1000 Level 5 (GEO GSE92742, GSE70138); L1000CDS2. iLINCS and L2S2 results come from a
+  separate agent run; file checksums are in `results/trackA/web_methods_provenance.csv`.
+- **Gene sets:** MSigDB Hallmark (via Enrichr).
 - **Literature:** PubMed.
 
 Please cite the original datasets when reusing derived results.
