@@ -976,3 +976,12 @@ AGA, KIT/SCF and hair, TKIs and hair.
 - Track A done with CLUE skipped: primary = local WTCS (no FDR hits), secondary = web methods.
 - Shortlist unchanged.
 - Phase 4 not started.
+
+## 2026-12-10 — Project status and git history (user)
+- **Status:** bulk-data phase closed with a null LINCS result (Track A: 0 compounds at FDR < 0.05). Waiting for
+  human AGA single-cell data with dermal papilla cells. The only candidate found, Li 2026, is under GSA-Human
+  controlled access. README gets a "Current status" section.
+- **Phase 4 (validation) not started**, per the user.
+- **Git history rewritten (user request):** the 14 commits authored and committed as "Unessc0" now show
+  "Youness Enattah". The e-mail (GitHub noreply), dates, messages and file contents are unchanged. Commit hashes
+  changed and the branch was force-pushed. No file in the repository refers to a commit hash.

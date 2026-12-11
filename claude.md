@@ -13,7 +13,9 @@ I'm a software developer, not a biologist: explain biology briefly when it matte
    Track A = local CMap WTCS on LINCS Level 5 (scripts 22–24); web methods (L1000CDS2, agent-run iLINCS/L2S2) secondary
 3b. Single-cell scalp data: search done (`results/sc_datasets/datasets.csv`); Luo 2026 dropped. Fallback done:
    deconvolution of GSE36169 + GSE90594 with the GSE212447 healthy reference (scripts 17–21, `results/deconv/`)
-4. **Validate (minoxidil/finasteride-like hits should rank well), check PubMed/ClinicalTrials.gov — not started, needs go-ahead**
+   **Status 2026-12-10: bulk-data phase closed (null LINCS result); waiting for AGA single-cell data with dermal
+   papilla cells (Li 2026, GSA-Human controlled access).**
+4. Validate (minoxidil/finasteride-like hits should rank well), check PubMed/ClinicalTrials.gov — not started, needs go-ahead
 5. Write up (GitHub + bioRxiv preprint)
 
 Results and decisions so far: `RESEARCH_LOG.md`.

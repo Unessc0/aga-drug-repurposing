@@ -7,6 +7,20 @@ Every decision, dead end and deviation is dated in [`RESEARCH_LOG.md`](RESEARCH_
 **Status: exploratory.** This work is not peer-reviewed and has no wet-lab validation. Sample sizes are small, and
 results are reported with effect sizes, confidence intervals and their limitations.
 
+## Current status (2026-12-10)
+
+- **Bulk-data phase closed.** The bulk signature, the GWAS cross-check, both drug tracks and the deconvolution
+  fallback are done (sections 1–3b below).
+- **The LINCS result is null.** Local CMap-style scoring of all 20,547 LINCS compounds found no reversal at
+  FDR < 0.05. Removing cell-cycle genes or adjusting for proliferation did not change this. Track A therefore gives
+  no FDR-backed candidate, and no drug is supported by both tracks.
+  - The Track B shortlist (target-based) stands as exploratory.
+- **Awaiting single-cell data.** The next step needs human AGA single-cell data that include dermal papilla cells,
+  from balding and haired scalp.
+  - The only such dataset found (Li 2026) is under controlled access (GSA-Human).
+  - Without dermal papilla cells, the bulk data cannot give cell-type-specific signatures.
+- Validation (phase 4) has not started.
+
 ## Pipeline and main results
 
 ### 1. Bulk balding signature
