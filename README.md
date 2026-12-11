@@ -76,3 +76,8 @@ All data are public:
 - **Literature:** PubMed.
 
 Please cite the original datasets when reusing derived results.
+
+## License
+
+Code: [MIT](LICENSE). Tables in `results/` derived from third-party databases keep their sources' terms (for
+example ChEMBL-derived tables: CC BY-SA 3.0).
